@@ -1,0 +1,251 @@
+@S1.4
+q A Fabry–Pérot laser has L = 400 µm, R_1 = R_2 = 0.3 (ln(1/0.3) ≃ 1.2) and internal losses α = 10 cm^{−1}. The threshold gain is:
+w \f{1}{2L} ln\f{1}{R_1R_2} = \f{2.4}{0.08 cm} = 30 cm^{−1}, so g_{th} = 10 + 30 = 40 cm^{−1}.
+@S1.6
+w τ_{ph} = \f{n}{c α_{TOT}} = \f{3.5}{3 × 10^8 · 3500} = 3.3 × 10^{−12} s.
+@S1.7
+w V_{DS,SAT} = V_{GS} − V_{bi} + V_P = −1 + 4 = 3 V; I_{DS}^{SAT} = g_0 [\f{V_P}{3} − 1 + \f{2·1}{3\r{V_P}}] = 12 · (\f{4}{3} − 1 + \f{1}{3}) = 8 mA.
+@S1.8
+c Q_π^{NET}/q, the value that compensates the net polarization charge
+w n_s = \f{Q_π^{NET} d_{AlGaN} − ε(φ_s − ∆E_C/q)}{qD} with D = ∆d + d_{AlGaN} → d_{AlGaN}: the second term vanishes for a thick barrier.
+@S1.13
+q A cell has R_{CH} = 80 mΩ. A solder joint adds a series resistance of 8 mΩ. The fill factor decreases (relative change) by about:
+@S2.3
+w g(ν_0) = (N_2 − N_1) B_{21} \f{hν_0 n}{∆ν c} ∝ 1/∆ν.
+@S2.4
+w I_{TH} = q \f{n_{th}}{τ_{sp}} dLW ∝ L. (In practice n_{th} also decreases with L, since g_{th} decreases.)
+@S2.11
+w Q = \f{q}{L} [(L − ℓ) + ℓ] = q for any ℓ.
+@S2.14
+w ∆V_{oc} = \f{k_BT}{q} ln 1000 = 26 mV · 6.9 ≃ 180 mV.
+@S2.15
+w R = (\f{1 − 3.5}{1 + 3.5})^2 = (2.5/4.5)^2 = 0.31.
+@S3.3
+q For g_1 = g_2, the ratio R_{st,2→1}/R_{sp,2→1} = \f{c^3}{8πhν^3} ρ(ν). If the radiation energy density ρ(ν) at the transition frequency doubles (same ν), the ratio:
+@S3.4
+q A laser has R_1 = 1, R_2 = 0.7 (ln(1/0.7) ≃ 0.36), L = 300 µm and α = 14 cm^{−1}. The threshold gain is:
+w \f{1}{2L} ln\f{1}{R_1R_2} = \f{0.36}{0.06 cm} = 6 cm^{−1}; g_{th} = 14 + 6 = 20 cm^{−1}.
+@S3.7
+w µεE_{crit}^3: \f{900}{1400} · \f{10}{11.7} · 10^3 ≃ 0.64 · 0.85 · 1000 ≃ 550. The critical field counts most, because it is cubed.
+@S3.10
+w The field is very high in the p layer at the interface with n^+: there impact ionization starts the avalanche. Photogeneration happens mostly in the quasi-intrinsic π layer.
+@S3.11
+w CCD: MOS structures, the charge trapped under the gates is shifted along the chip. CMOS: a photodiode per pixel, read by 3 transistors (reset, buffer, select).
+@S3.12
+a twice as large, because L = \r{Dτ} doubles
+w L ∝ \r{τ}, so multiplying τ by 4 doubles L. (The approximation holds for cells thick enough to collect all the generated carriers.)
+@S3.13
+a 10 mΩ
+c 3 mΩ
+d 100 mΩ
+@S3.15
+w In high injection radiative (n^2) and Auger (n^3) recombination stop the efficiency from growing: the benefit is the smaller cell area, hence the lower cost.
+@H8.6
+w The CCT is the temperature of the blackbody whose perceived colour is closest to that of the source: the nearest point of the Planckian locus in the u, v diagram.
+@H8.7
+w Phosphor LEDs have a broad spectrum with some gaps (typically in the red): CRI 70–90. The value 100 belongs to incandescent lamps and D65, 60–80 to RGB LEDs.
+@HM.1
+w g_{th} = γ + \f{1}{2L} ln\f{1}{R_1R_2} = 10 + \f{2}{2 · 0.05 cm} = 30 cm^{−1}.
+@HM.2
+w Gain clamping: at steady state g cannot exceed g_{th}. The extra pumping increases the stimulated emission rate, hence the optical power.
+@HM.3
+w ∆V_{oc} = \f{k_BT}{q} ln X = 26 mV · 4.6 ≃ 120 mV.
+@HM.8
+w The spacer keeps the ionized donors physically away from the 2-DEG: less impurity scattering, higher mobility.
+@N8.21
+d 0.25
+@N8.22
+q With u′ = \f{4x}{−2x + 12y + 3}, the equal-energy source (x = y = 1/3) has u′ equal to:
+w u′ = \f{4/3}{−2/3 + 4 + 3} = \f{4/3}{19/3} = \f{4}{19} ≃ 0.21 (and v′ = 9/19 ≃ 0.47).
+@N8.16
+w ȳ(λ) = V(λ), so Y = ∫ȳ S dλ is proportional to the luminous flux.
+@N8.27
+w Procedure: measure the spectrum, compute the CCT, choose the reference (blackbody or daylight) with the same CCT, compute the colour shift ∆E_i of samples R1–R8, then R_i = 100 − 4.6∆E_i and R_a = \f{1}{8} Σ R_i.
+@N8.14
+w CLC = phosphor deposited directly on the ThinGaN chip, for a more uniform and efficient conversion.
+@N8.21
+w ∆u′v′ = \r{0.03^2 + 0.04^2} = \r{0.0025} = 0.05.
+@N9.4
+w From N_1B_{12}ρ = N_2B_{21}ρ + N_2A_{21} and N_1/N_2 = (g_1/g_2)e^{hν/kT}, compared with Planck’s ρ(ν) = \f{8πhν^3}{c^3} \f{1}{e^{hν/kT} − 1}.
+@N9.6
+a N_2/N_1
+b \f{8πhν^3}{c^3} ρ(ν)
+c \f{c^3}{8πhν^3} ρ(ν)
+d 1/ρ(ν)
+w R_{st}/R_{sp} = B_{21}ρ/A_{21} = \f{c^3}{8πhν^3} ρ. The other ratio, R_{st,2→1}/R_{st,1→2} = N_2/N_1, compares emission and absorption.
+@N9.17
+w The light transmitted by the mirrors is accounted for separately by the term \f{1}{2L} ln\f{1}{R_1R_2} in the threshold condition.
+@N9.19
+a g(ν_0) = (N_2 + N_1) B_{21} \f{hν_0 n}{∆ν c}
+b g(ν_0) = (N_2 − N_1) A_{21} \f{c}{hν_0 n}
+c g(ν_0) = (N_2 − N_1) B_{21} \f{hν_0 n}{∆ν c}
+d g(ν_0) = N_2 B_{21} \f{∆ν c}{hν_0 n}
+w From dN_{ph}/dt = (N_2 − N_1)B_{21}ρ with ρ = hν_0N_{ph}/∆ν and g = \f{1}{N_{ph}} \f{dN_{ph}}{dx} = \f{n}{c} \f{1}{N_{ph}} \f{dN_{ph}}{dt}. The gain is proportional to the inversion and inversely proportional to the linewidth.
+@N9.20
+w g ∝ 1/∆ν: the same inversion concentrated in a narrower line gives a higher peak.
+@N9.21
+a g_{th} = α + \f{1}{2L} ln\f{1}{R_1R_2}
+b g_{th} = α − \f{1}{2L} ln\f{1}{R_1R_2}
+c g_{th} = α + \f{1}{L} ln(R_1R_2)
+d g_{th} = α R_1R_2/2L
+w Round-trip gain G = R_1R_2e^{(g−α)2L} = 1 gives g_{th} = α + \f{1}{2L} ln\f{1}{R_1R_2}: internal losses plus mirror losses.
+@N9.22
+w \f{1}{2L} ln\f{1}{R_1R_2} = \f{2}{2 · 0.1 cm} = 10 cm^{−1}; g_{th} = 5 + 10 = 15 cm^{−1}.
+@N9.33
+q The threshold current of a laser diode is, in the piecewise approximation, I_{TH} ≃ q \f{n_{th}}{τ_{sp}} dLW. To reduce it one should:
+@N9.36
+q In the expression P_{OPT} = \f{hc^2τ_{ph}W(1 − R)}{2qnλ} (J − J_{TH}) the factor 1/2 comes from:
+@N9.44
+a τ_{ph} = \f{c α_{TOT}}{n}
+b τ_{ph} = \f{n}{c α}, without mirror losses
+c τ_{ph} = \f{n}{c α_{TOT}}, with α_{TOT} = α + \f{1}{2L} ln\f{1}{R_1R_2}
+d τ_{ph} = \f{2L}{c} always
+w The round-trip loss is R_1R_2e^{−2αL} = e^{−2α_{TOT}L}; with x = ct/n, e^{−α_{TOT}x} = e^{−t/τ_{ph}}.
+@N10.1
+w In all FETs a gate potential controls the conductivity of the channel between source and drain; the gate contact must be insulated from the channel: oxide (MOSFET), Schottky barrier (MESFET), reverse-biased pn junction (JFET) or heterojunction (HFET).
+@N10.6
+w I_D = qN_DZ(h − W(x))µ_n dV/dx with W(x) = \r{2ε(V(x) − V_{GS} + V_{bi})/qN_D}; I_D is constant along the channel, so it can be integrated from 0 to L.
+@N10.7
+a V_P = \f{qN_Dh}{2ε}
+b V_P = \f{qN_Dh^2}{2ε}
+c V_P = \f{2ε}{qN_Dh^2}
+d V_P = \f{qN_Dh^3}{ε}
+w It is the voltage that makes the depletion width W = h (channel completely depleted): h = \r{2εV_P/qN_D}.
+@N10.9
+a g_0 = \f{qN_Dµ_nZh}{L}
+b g_0 = \f{qN_Dµ_nL}{Zh}
+c g_0 = \f{εZh}{L}
+d g_0 = qN_Dµ_nZhL
+@N10.10
+q A MESFET has g_0 = 10 mS, V_P = 3 V and, at V_{GS} = V_{bi} (the depletion width is negligible), it is in saturation. The saturation current is, using I_{DS}^{SAT} = g_0 [\f{V_P}{3} − (V_{bi} − V_{GS}) + \f{2(V_{bi} − V_{GS})^{3/2}}{3V_P^{1/2}}]:
+@N10.11
+w g_0 [V_P/3 − V_P + 2V_P/3] = 0: the channel is closed along its whole length.
+@N10.12
+w g_m grows with g_0 = qN_Dµ_nZh/L: a shorter channel or a higher mobility increases it.
+@N10.13
+a g_m′ = g_m [1 + (R_{sc} + R_s)g_m], larger than g_m
+b g_m′ = g_m − R_{sc} − R_s
+c g_m′ = \f{g_m}{1 + (R_{sc} + R_s)g_m}, smaller than g_m
+d g_m′ = g_m(R_{sc} + R_s)
+w Part of V_{GS} drops on the series resistance, reducing the effective gate control. Example: g_m = 100 mS, R_{sc} + R_s = 5 Ω: g_m′ = 100/1.5 = 67 mS.
+@N10.14
+q In the saturation regime the transconductance of the MESFET is g_{m,sat} = g_0 [1 − \r{(V_{bi} − V_{GS})/V_P}]. It is therefore:
+w It is the derivative of I_{DS}^{SAT} with respect to V_{GS}: it equals g_0 at V_{GS} = V_{bi} and 0 when V_{bi} − V_{GS} = V_P.
+@N10.17
+q The Johnson figure of merit is JFoM = f_T · V_{DS,max} = \f{v_sE_{crit}}{2π}. It is therefore:
+@N10.29
+w Doping the channel lowers the mobility, and in WBG materials donors and acceptors cannot both be shallow. In MODFETs and polar FETs the carriers reach an undoped channel.
+@N10.31
+w Physical distance between ionized donors and electrons means less impurity scattering, hence high mobility in the 2-DEG.
+@N10.35
+q The sheet density of the 2-DEG as a function of gate voltage is n_s(V_G) = \f{qN_Dd′ + ε(V_G − φ_B + ∆E_C/q)}{qD}, with D = d + ∆d. In this formula, ∆d is:
+@N10.37
+w ∆n_s = \f{ε}{qD} ∆V_G, so ∆Q_{2DEG} = C_G∆V_G: the AlGaAs behaves as the dielectric of a capacitor.
+@N10.39
+q The pinch-off voltage of a MODFET is V_P = φ_B − \f{∆E_C}{q} − \f{qN_Dd′}{ε}. It is the gate voltage for which:
+@N10.47
+w In the polar HEMT the electrons come from ionized surface donors and the bands are bent by the polarization charge; in the MODFET they come from an added, doped donor layer.
+@N10.49
+b µεE_{crit}^3, for power switching
+w V_{br} = \f{1}{2}E_{crit}W_D and R_D ∝ \f{W_D}{µN_D} ∝ \f{W_D^2}{µεE_{crit}} ∝ \f{4V_{br}^2}{µεE_{crit}^3}. The JFoM, in contrast, applies to high-frequency devices.
+@N10.50
+w R_D ∝ 1/E_{crit}^3: 10^3 = 1000.
+@N11.4
+w α (in cm^{−1}) depends on the material and on λ: near the gap it drops, and for λ > hc/E_G the light is not absorbed.
+@N11.8
+q The photocurrent of a photoconductor of area A and length ℓ with bias V is I_{PH} ≃ qµ_nGτ_n \f{V}{ℓ} A. It increases if:
+w E = V/ℓ and ∆n = Gτ_n: a longer lifetime gives more carriers, a shorter bar a higher field.
+@N11.11
+a i_e = qv_e and i_h = qv_h
+b i_e = q/(v_eL) and i_h = q/(v_hL)
+c i_e(t) = \f{qv_e}{L} for t < t_e and i_h(t) = \f{qv_h}{L} for t < t_h
+d i_e = qL/v_e for all t
+w They follow from imposing that the work done by the field equals the work of the generator: qE dx = V i dt, with E = V/L. The transit times are t_e = (L − ℓ)/v_e and t_h = ℓ/v_h.
+@N11.12
+w Q = ∫i_e dt + ∫i_h dt = \f{q}{L}(v_et_e + v_ht_h) = \f{q}{L}[(L − ℓ) + ℓ] = q, independent of the position of absorption.
+@N11.13
+w t_e = \f{L − ℓ}{µ_eE}, t_h = \f{ℓ}{µ_hE}: for the same distance, the higher the mobility the shorter the transit time.
+@N11.15
+a I = I_0(e^{qV/k_BT} − 1) + I_{PH}e^{qV/k_BT}
+b I = I_0(e^{qV/k_BT} − 1) − I_{PH}, i.e. the dark curve shifted down by I_{PH}
+c I = I_{PH}(e^{qV/k_BT} − 1)
+d I = I_0e^{qV/k_BT} I_{PH}
+@N11.18
+a R_λ = \f{hc η_{EQE}}{qλ}
+b R_λ = \f{qη_{EQE}}{hλc}
+c R_λ = \f{i_{ph}}{P_λ} = \f{qλη_{EQE}}{hc} [A/W]
+d R_λ = η_{EQE}λ/q
+w The photon flux is ϕ = P_λ/(A hc/λ) and i_{ph} = qη_{EQE}ϕA. Dividing by P_λ gives qλη_{EQE}/hc.
+@N11.20
+w R_λ = qλη_{EQE}/hc: with constant η it is a straight line. The real curve departs from the ideal one at short and at long wavelengths (dead zones).
+@N11.27
+w The avalanche takes place in the p layer next to n^+, where the field is very high; photogeneration occurs mostly in the quasi-intrinsic π layer.
+@N12.4
+a J_L = q ∫_0^W G(x) dx whatever the recombination
+b J_L = q G(0) CP(W)
+c J_L(λ) = q ∫_0^W G(x, λ) CP(x) dx
+d J_L = q ∫_0^W CP(x) dx/G(x)
+@N12.7
+a I = I_{PH} − I_0(e^{qV/k_BT} − 1), with the photocurrent opposite to the dark diode current
+b I = I_{PH} + I_0(e^{qV/k_BT} − 1)
+c I = I_0e^{qV/k_BT}
+d I = I_{PH}e^{qV/k_BT}
+@N12.9
+q Since L = \r{Dτ}, to have a large L_n + L_p (hence large I_{sc}) a solar cell needs:
+w Pairs must not recombine before being collected: the opposite of a LED. Silicon, with its indirect gap, has a large τ. Its drawback is the low α: a large thickness is required.
+@N12.11
+w J_{sc,max} ≃ 30 mA/cm^2 for the best gaps under AM1.5. A larger gap reduces I_0 and so increases V_{oc} = \f{k_BT}{q} ln(\f{I_{PH}}{I_0} + 1), but a wide-gap material is not convenient because I_{sc} would drop.
+@N12.12
+a V_{oc} = \f{k_BT}{q} ln(\f{I_0}{I_{PH}} + 1)
+b V_{oc} = \f{k_BT}{q} \f{I_{PH}}{I_0}
+c V_{oc} = \f{k_BT}{q} ln(\f{I_{PH}}{I_0} + 1)
+d V_{oc} = I_{PH}R_{CH}
+w From I = I_{PH} − I_0(e^{qV_{oc}/k_BT} − 1) = 0.
+@N12.14
+w ∆V_{oc} = \f{k_BT}{q} ln 10 = 26 · 2.3 ≃ 60 mV.
+@N12.15
+a FF = \f{V_{oc}I_{sc}}{V_{MP}I_{MP}}
+b FF = \f{V_{MP}}{V_{oc}} + \f{I_{MP}}{I_{sc}}
+c FF = P_{in}/P_{MP}
+d FF = \f{V_{MP}I_{MP}}{V_{oc}I_{sc}}
+w It is the ratio between the area of the rectangle at the maximum power point and that of the rectangle V_{oc} × I_{sc}. FF ≤ 1, P_{MP} = V_{oc}I_{sc}FF and η = P_{MP}/P_{in}.
+@N12.16
+w FF = \f{0.5 · 9}{0.6 · 10} = 0.75; R_{CH} = V_{MP}/I_{MP} = 0.5/9 = 56 mΩ (while V_{oc}/I_{sc} = 60 mΩ is the approximation).
+@N12.22
+w Matching: maximum power goes to the load when its resistance equals R_{CH}. A typical cell has 0.6 V/9 A ≃ 67 mΩ, so even a solder joint matters.
+@N12.23
+w V_{oc} = \f{k_BT}{q} ln(I_{PH}/I_0 + 1) with I_0 ∝ n_i^2: T ↑ ⇒ n_i ↑ ⇒ I_0 ↑ ⇒ V_{oc} ↓. E_G decreases with T: more photons can generate pairs and I_{sc} rises slightly.
+@N12.25
+w \f{1}{P_{MP}} \f{dP_{MP}}{dT} ≃ −0.5 %/°C; 40 × 0.5 = 20 %.
+@N12.36
+a R = \f{n_a − n_s}{n_a + n_s}
+b R = (\f{n_a + n_s}{n_a − n_s})^2
+c R = (\f{n_a − n_s}{n_a + n_s})^2
+d R = \f{n_an_s}{(n_a + n_s)^2}
+@N12.39
+w A rough surface reduces the reflection also for various angles of incidence: useful because the Sun moves during the day.
+@N12.40
+b J_{sc} ∝ X, V_{oc} ∝ ln X (increase of \f{k_BT}{q} ln X), efficiency ∝ ln X
+w V_{oc}(X) = \f{k_BT}{q} ln(\f{XJ_{sc}}{J_0} + 1); the power grows as X ln X while the incident power grows as X.
+@N12.44
+w Poly-Si has defects at the boundaries between the crystals, which act as recombination centres: cheaper, but less efficient.
+@S3.2
+d the second has a lower radiance in the blue
+@HM.5
+d B_{12} ≠ B_{21} even when g_1 = g_2
+@N9.32
+d the two types differ only for the type of substrate
+@N9.35
+d J_{TH} − J
+@N10.16
+d 800 MHz
+@N10.38
+d 2 × 10^{12} cm^{−2}
+@N12.8
+d the photon number but not the area
+@N10.23
+a the mobility drops and the velocity saturates, because of the larger scattering
+@N11.13
+a for the same distance, the more mobile carrier reaches its contact first
+@S3.13
+q A cell has V_{MP} = 0.55 V and I_{MP} = 5.5 A. The characteristic resistance R_{CH}, equal to the load for maximum power transfer, is:

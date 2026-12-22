@@ -1,0 +1,19 @@
+SOGLIA per iPhone e iPad
+
+1. Apri SOGLIA.xcodeproj con Xcode.
+2. A sinistra seleziona SOGLIA (icona blu), poi la scheda Signing & Capabilities.
+   In Team scegli il tuo Apple ID. Se Xcode dice che l'identificativo è già usato,
+   cambia com.orenso.soglia in qualcosa di tuo, per esempio com.orenso.soglia.lorenzo.
+3. Collega iPhone o iPad con il cavo, sceglilo in alto e premi il triangolo (Cmd+R).
+4. La prima volta sul dispositivo: Impostazioni > Privacy e sicurezza > Modalità sviluppatore,
+   e Impostazioni > Generali > VPN e gestione dispositivi per autorizzare il tuo Apple ID.
+
+Con un Apple ID gratuito l'app va reinstallata ogni 7 giorni: basta premere di nuovo Cmd+R.
+I progressi restano, purché tu non cancelli l'app.
+
+I progressi di iPhone, iPad e browser sono separati. Per spostarli:
+Impostazioni > Copia codice su un dispositivo, Incolla codice sull'altro.
+
+Con il tasto silenzioso attivo i suoni non si sentono.
+
+Per aggiornare l'app sostituisci SOGLIA/index.html e premi di nuovo Cmd+R.

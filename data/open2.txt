@@ -1,0 +1,267 @@
+@S1.17|10.4.3
+i MODFET. (a) Perché si introduce il drogaggio di modulazione nei semiconduttori a gap largo? Descrivi la struttura (strato donore, spacer, canale), il 2-DEG, vantaggi e problemi. (b) Ricava n_s(V_G) della struttura con δ-doping e la tensione di pinch-off. (c) Con N_D = 4 × 10^{12} cm^{−2}, d′ = D/2 e V_G = φ_B − ∆E_C/q, quanto vale n_s? Con C_G = 3,2 × 10^{−7} F/cm^2, quanto vale ∆n_s per ∆V_G = 0,25 V?
+e MODFET. (a) Why is modulation doping introduced for wide-bandgap semiconductors? Describe the structure (donor layer, spacer, channel), the 2-DEG and the advantages and problems. (b) Derive n_s(V_G) of the δ-doped structure and the pinch-off voltage. (c) With N_D = 4 × 10^{12} cm^{−2}, d′ = D/2 and V_G = φ_B − ∆E_C/q, what is n_s? With C_G = 3.2 × 10^{−7} F/cm^2, what is ∆n_s for ∆V_G = 0.25 V?
+- (a) WBG: corrente alta → n alta → drogaggio pesante → µ bassa; ∆E_d e ∆E_a non entrambe piccole. || (a) WBG: high current → high n → heavy doping → low µ; ∆E_d and ∆E_a not both small.
+- n^+-AlGaAs / spacer non drogato / GaAs non drogato: gli elettroni cadono nel gap minore, buca triangolare, 2-DEG di pochi nm. || n^+-AlGaAs / undoped spacer / undoped GaAs: electrons fall into the lower gap, triangular well, 2-DEG of a few nm.
+- Pro: µ alta, niente freeze-out, densità legata a ∆E_C. Contro: carica moderata, canale parassita nell’AlGaAs → δ-doping. || Pros: high µ, no freeze-out, density set by ∆E_C. Cons: moderate charge, parasitic channel in the AlGaAs → δ-doping.
+- (b) N_D = n_m + n_s; giro sul profilo di banda: −V_G + φ_B − V_1 + V_2 − ∆E_C/q + V_{∆d} = 0. || (b) N_D = n_m + n_s; around the band profile: −V_G + φ_B − V_1 + V_2 − ∆E_C/q + V_{∆d} = 0.
+= n_s(V_G) = \f{qN_Dd′ + ε(V_G − φ_B + ∆E_C/q)}{qD}, V_P = φ_B − \f{∆E_C}{q} − \f{qN_Dd′}{ε}
+- (c) Termine di gate nullo: n_s = N_D/2 = 2 × 10^{12} cm^{−2}. ∆n_s = C_G∆V_G/q = 5 × 10^{11} cm^{−2}. || (c) Gate term zero: n_s = N_D/2 = 2 × 10^{12} cm^{−2}. ∆n_s = C_G∆V_G/q = 5 × 10^{11} cm^{−2}.
+@S2.17|10.1.2
+i MESFET. (a) Descrivi principio di funzionamento e i due regimi. (b) Ricava I_D(V_{DS}) in approssimazione di canale graduale, con le ipotesi, e ottieni V_P, V_{DS,SAT}, I_{DS}^{SAT}. (c) Definisci g_m e f_T; calcola f_T per L = 0,5 µm e v_s = 1 × 10^7 cm/s; un dispositivo ha f_T = 32 GHz e V_{max} = 20 V: calcola la JFoM e la V_{max} sostenibile dallo stesso materiale con f_T = 64 GHz.
+e MESFET. (a) Describe the operating principle and the two regimes. (b) Derive I_D(V_{DS}) in the gradual channel approximation, stating the hypotheses, and obtain V_P, V_{DS,SAT}, I_{DS}^{SAT}. (c) Define g_m and f_T; compute f_T for L = 0.5 µm and v_s = 1 × 10^7 cm/s; a device has f_T = 32 GHz and V_{max} = 20 V: compute its JFoM and the V_{max} that a device of the same material with f_T = 64 GHz can sustain.
+- (a) Il gate Schottky in inversa cambia W(x): conduce h − W(x). V_{DS} piccola: resistore; V_{DS} > V_{DS,SAT}: pinch-off al drain. || (a) The reverse-biased Schottky gate changes W(x): h − W(x) conducts. Small V_{DS}: resistor; V_{DS} > V_{DS,SAT}: pinch-off at the drain.
+- (b) Ipotesi: v = µE con µ costante, canale graduale. || (b) Hypotheses: v = µE with constant µ, gradual channel.
+= I_D = qN_DZ(h − W(x))µ_n \f{dV}{dx}, W(x) = \r{\f{2ε(V(x) − V_{GS} + V_{bi})}{qN_D}}
+- Si integra da 0 a L. || Integrate from 0 to L.
+= I_D = g_0 [V_{DS} − 2 \f{(V_{DS} − V_{GS} + V_{bi})^{3/2} − (V_{bi} − V_{GS})^{3/2}}{3V_P^{1/2}}]
+= g_0 = \f{qN_Dµ_nZh}{L}, V_P = \f{qN_Dh^2}{2ε}, V_{DS,SAT} = V_{GS} − V_{bi} + V_P
+= I_{DS}^{SAT} = g_0 [\f{V_P}{3} − (V_{bi} − V_{GS}) + \f{2(V_{bi} − V_{GS})^{3/2}}{3V_P^{1/2}}]
+- (c) t_{tr} = 5 × 10^{−5}/10^7 = 5 ps → f_T = 1/(2π · 5 ps) ≃ 32 GHz. || (c) t_{tr} = 5 × 10^{−5}/10^7 = 5 ps → f_T = 1/(2π · 5 ps) ≃ 32 GHz.
+- JFoM = 32 · 20 = 640 GHz V, indipendente dalla geometria → a 64 GHz V_{max} = 10 V. || JFoM = 32 · 20 = 640 GHz V, independent of the geometry → at 64 GHz V_{max} = 10 V.
+@S3.17|10.5
+i Polar FET e dispositivi di potenza. (a) Spiega polarizzazione spontanea e piezoelettrica nei III–N e perché il dipolo è schermato (spessore critico, natura della carica). (b) Perché all’interfaccia AlGaN/GaN si forma un 2-DEG senza drogaggio? Dai n_s con e senza tensione di gate. (c) Confronta con il MODFET. (d) Ricava la figura di merito di Baliga da R_{on} = R_{CH} + R_D e spiega perché il GaN è interessante per gli interruttori di potenza.
+e Polar FET and power devices. (a) Explain spontaneous and piezoelectric polarization in III–N materials and why the polarization dipole is screened (critical thickness, nature of the screening charge). (b) Explain why a 2-DEG forms at the AlGaN/GaN interface without doping and give n_s with and without gate voltage. (c) Compare with the MODFET. (d) Derive the Baliga figure of merit from R_{on} = R_{CH} + R_D and explain why GaN is attractive for power switches.
+- (a) P_{SP}: sempre, elettronegatività Ga/N, lungo [0001]. P_{PZ}: solo con strain (AlGaN su GaN: trazione). || (a) P_{SP}: always, Ga/N electronegativity, along [0001]. P_{PZ}: only with strain (AlGaN on GaN: tensile).
+- Il dipolo ±Q_π è schermato per d > d_{crit}: la VB attraversa E_F (lacune) o i donori superficiali si ionizzano (E_{DD} = E_F). || The dipole ±Q_π is screened for d > d_{crit}: the VB crosses E_F (holes) or the surface donors ionize (E_{DD} = E_F).
+= d_{crit} = \f{E_G}{qE_π}, Q_{scr} = Q_π − \f{εE_G}{qd} → Q_π
+- (b) Q_π^{NET} = Q_{AlGaN} − Q_{GaN} > 0 va compensata da n_s: 2-DEG “gratis”. || (b) Q_π^{NET} = Q_{AlGaN} − Q_{GaN} > 0 must be compensated by n_s: 2-DEG “for free”.
+= n_s = \f{Q_π^{NET}d_{AlGaN} − ε(φ_s − ∆E_C/q)}{qD}, D = ∆d + d_{AlGaN}
+= n_s(V_G) = \f{Q_π^{NET}d_{AlGaN} + ε[V_G − (φ_B − ∆E_C/q)]}{qD}
+- (c) MODFET: elettroni da uno strato donore aggiunto. Polar FET: elettroni dai donori superficiali, bande curvate dalla polarizzazione. || (c) MODFET: electrons from an added donor layer. Polar FET: electrons from surface donors, bands bent by the polarization.
+= (d) V_{br} = \f{1}{2}E_{crit}W_D, R_D ∝ \f{W_D}{µN_D} ∝ \f{4V_{br}^2}{µεE_{crit}^3}
+- GaN: E_{crit} alto (al cubo) e µ altissima del 2-DEG → R_{on} competitiva con il Si a V_{br} molto più grande. || GaN: high E_{crit} (cubed) and very high 2-DEG µ → R_{on} competitive with Si at a much larger V_{br}.
+@N10.52|10.1.2
+i Ricava la corrente di drain I_D(V_{DS}) di un MESFET in approssimazione di canale graduale. Enuncia le ipotesi, definisci g_0 e V_P, ottieni la condizione di pinch-off, V_{DS,SAT} e I_{DS}^{SAT} e descrivi i regimi lineare e di saturazione.
+e Derive the drain current I_D(V_{DS}) of a MESFET in the gradual channel approximation. State the hypotheses, define g_0 and V_P, obtain the pinch-off condition, V_{DS,SAT} and I_{DS}^{SAT}, and describe the linear and saturation regimes.
+- Ipotesi: µ costante; campo lungo il canale ≪ campo gate–canale (problema 1D). || Hypotheses: constant µ; field along the channel ≪ gate–channel field (1D problem).
+= W(x) = \r{\f{2ε(V(x) − V_{GS} + V_{bi})}{qN_D}}, I_D = qN_DZ(h − W(x))µ_n \f{dV}{dx}
+- I_D costante lungo il canale → si integra da x = 0 (V = 0) a x = L (V = V_{DS}). || I_D constant along the channel → integrate from x = 0 (V = 0) to x = L (V = V_{DS}).
+= I_D = g_0 [V_{DS} − 2 \f{(V_{DS} − V_{GS} + V_{bi})^{3/2} − (V_{bi} − V_{GS})^{3/2}}{3V_P^{1/2}}]
+= g_0 = \f{qN_Dµ_nZh}{L}, V_P = \f{qN_Dh^2}{2ε}
+- Pinch-off: W(L) = h. || Pinch-off: W(L) = h.
+= V_{DS,SAT} = V_{GS} − V_{bi} + V_P
+= I_{DS}^{SAT} = g_0 [\f{V_P}{3} − (V_{bi} − V_{GS}) + \f{2(V_{bi} − V_{GS})^{3/2}}{3V_P^{1/2}}]
+- Lineare: I_D ≃ g_0[1 − \r{(V_{bi} − V_{GS})/V_P}]V_{DS}, pendenza minore se V_{GS} è più negativa. Saturazione: I_D quasi costante. || Linear: I_D ≃ g_0[1 − \r{(V_{bi} − V_{GS})/V_P}]V_{DS}, smaller slope for more negative V_{GS}. Saturation: I_D almost constant.
+@N10.53|10.1.4
+i Definisci transconduttanza e figure di merito di un MESFET: g_m (ohmica e in saturazione), effetto delle resistenze parassite, f_T e figura di merito di Johnson. Perché la JFoM è indipendente dalla geometria e quale trade-off mostra? Calcola f_T per L = 0,2 µm e v_s = 1 × 10^7 cm/s.
+e Define the transconductance and the figures of merit of a MESFET: g_m (ohmic and saturation), the effect of the parasitic resistances, f_T and the Johnson figure of merit. Why is the JFoM independent of the geometry, and what trade-off does it show? Compute f_T for L = 0.2 µm and v_s = 1 × 10^7 cm/s.
+- g_m = ∂I_D/∂V_{GS} a V_{DS} costante: controllo del gate su I_D. L ↓, µ ↑ → g_m ↑. || g_m = ∂I_D/∂V_{GS} at constant V_{DS}: control of the gate on I_D. L ↓, µ ↑ → g_m ↑.
+= g_{m,sat} = g_0 [1 − \r{(V_{bi} − V_{GS})/V_P}], g_{m,ohmic} ∝ \f{1}{(V_{bi} − V_{GS})^{1/2}}
+= g_m′ = \f{g_m}{1 + (R_{sc} + R_s)g_m} < g_m
+= f_T = \f{1}{2πt_{tr}} = \f{v_s}{2πL}
+= JFoM = f_TV_{DS,max} = \f{v_s}{2πL} E_{crit}L = \f{v_sE_{crit}}{2π}
+- L si semplifica → dipende solo dal materiale. A JFoM fissa f_T e V_{max} sono inversamente proporzionali. || L cancels → it depends only on the material. At fixed JFoM f_T and V_{max} are inversely proportional.
+- Numeri: t_{tr} = 2 ps → f_T ≃ 80 GHz. || Numbers: t_{tr} = 2 ps → f_T ≃ 80 GHz.
+@N10.54|10.2.1
+i Spiega il trasporto dei portatori nei semiconduttori per FET: mobilità e tempo di scattering, regola di Matthiessen, le tre cause di scattering (fononi, impurità, lega), il comportamento ad alto campo (saturazione della velocità, picco del GaAs, effetto Gunn) e nei dispositivi ultra-scalati.
+e Explain carrier transport in semiconductors for FETs: mobility and scattering time, Matthiessen’s rule, the three causes of scattering (phonons, impurities, alloy), the behaviour at high field (velocity saturation, GaAs peak, Gunn effect) and in ultra-scaled devices.
+= v = µE, µ = \f{qτ_{sc}}{m^∗}, \f{1}{τ_{sc}} = \f{1}{τ_{imp}} + \f{1}{τ_{latt}}
+- Fononi: quanti ℏω di vibrazione (ottici, acustici), dominanti ad alta T e alto campo; emissione solo se energia > ℏω. T ↑ → µ ↓. || Phonons: vibration quanta ℏω (optical, acoustic), dominant at high T and field; emission only if energy > ℏω. T ↑ → µ ↓.
+- Impurità ionizzate: N_D ↑ → µ ↓, schermate solo in parte dalla nuvola di portatori. || Ionized impurities: N_D ↑ → µ ↓, only partially screened by the carrier cloud.
+- Lega: atomi in posizioni casuali → fluttuazioni del potenziale. || Alloy: atoms in random positions → potential fluctuations.
+- Alto campo, Si: energia ↑ → scattering ↑ → la velocità satura a v_s. || High field, Si: energy ↑ → scattering ↑ → the velocity saturates at v_s.
+- GaAs: gli elettroni saltano in una valle con massa maggiore → picco e poi calo (diodi Gunn). || GaAs: electrons jump into a valley with larger mass → peak and then decrease (Gunn diodes).
+- Sub-µm: trasporto balistico, la mobilità perde significato. || Sub-µm: ballistic transport, mobility is no longer meaningful.
+@N10.55|10.4.1
+i Discuti pro e contro dei semiconduttori a gap largo per i FET e spiega perché si introduce il drogaggio di modulazione. Descrivi la struttura MODFET (strato donore, spacer, canale, 2-DEG), i vantaggi e i problemi (canale parassita); descrivi l’approccio δ-doping.
+e Discuss the pros and cons of wide-bandgap semiconductors for FETs and explain why modulation doping is introduced. Describe the MODFET structure (donor layer, spacer, channel, 2-DEG), its advantages and the problems (parasitic channel); describe the δ-doping approach.
+- Pro: E_{crit} alto, velocità alta, alta temperatura. || Pros: high E_{crit}, high velocity, high temperature.
+- Contro: J ≃ nqµE → n alta → drogaggio → µ ↓; ∆E_d e ∆E_a non entrambe piccole (accettori profondi → poche lacune). || Cons: J ≃ nqµE → high n → doping → µ ↓; ∆E_d and ∆E_a not both small (deep acceptors → few holes).
+- Soluzione: canale non drogato, separato dallo strato donore. || Solution: undoped channel, separated from the donor layer.
+- Gate / n^+-AlGaAs / spacer AlGaAs / GaAs: dipolo, CB curvata, buca triangolare, 2-DEG di pochi nm. || Gate / n^+-AlGaAs / AlGaAs spacer / GaAs: dipole, bent CB, triangular well, 2-DEG of a few nm.
+- Vantaggi: µ alta, bassa T senza freeze-out, materiali superiori nel canale, densità legata a ∆E_C. || Advantages: high µ, low T without freeze-out, superior channel materials, density tied to ∆E_C.
+- Problemi: carica del 2-DEG non altissima, canale parassita nell’AlGaAs se il drogaggio è sbagliato. || Problems: 2-DEG charge not very high, parasitic channel in the AlGaAs if the doping is wrong.
+- δ-doping: solo ∼ 1 nm drogato, migliore ma più costoso; N_D = n_m + n_{par} + n_s. || δ-doping: only ∼ 1 nm doped, better but more expensive; N_D = n_m + n_{par} + n_s.
+@N10.56|10.4.3
+i Ricava la densità del 2-DEG n_s(V_G) del MODFET con δ-doping e la tensione di pinch-off. Disegna il profilo di banda, scrivi neutralità di carica, campi e cadute di potenziale, fai il giro del profilo e risolvi. Spiega la lever rule e la capacità di gate. Calcola V_P per φ_B = 0,8 V, ∆E_C = 0,3 eV, qN_Dd′/ε = 0,9 V.
+e Derive the 2-DEG density n_s(V_G) of the δ-doped MODFET and the pinch-off voltage. Draw the band profile, write the charge neutrality, the fields and the potential drops, go around the band profile and solve. Explain the lever rule and the gate capacitance. Compute V_P for φ_B = 0.8 V, ∆E_C = 0.3 eV, qN_Dd′/ε = 0.9 V.
+- Neutralità: N_D = n_m + n_{par} + n_s ≃ n_m + n_s. || Neutrality: N_D = n_m + n_{par} + n_s ≃ n_m + n_s.
+- Gauss: E_2 = qn_s/ε fra strato δ e 2-DEG, E_1 = −qn_m/ε fra gate e strato δ. || Gauss: E_2 = qn_s/ε between the δ layer and the 2-DEG, E_1 = −qn_m/ε between gate and δ layer.
+= V_1 = \f{qn_m}{ε}d′, V_2 = \f{qn_s}{ε}d_s, V_{∆d} = \f{qn_s}{ε}∆d
+- Giro sul profilo: −V_G + φ_B − V_1 + V_2 − ∆E_C/q + V_{∆d} = 0, con n_m = N_D − n_s e d′ + d_s = d. || Around the profile: −V_G + φ_B − V_1 + V_2 − ∆E_C/q + V_{∆d} = 0, with n_m = N_D − n_s and d′ + d_s = d.
+= n_s(V_G) = \f{qN_Dd′ + ε(V_G − φ_B + ∆E_C/q)}{qD}, D = d + ∆d
+- Lever rule: N_Dd′/D va nel 2-DEG; d′ = D/2 → metà e metà. || Lever rule: N_Dd′/D goes to the 2-DEG; d′ = D/2 → half and half.
+- C_G = ε/D: l’AlGaAs è il dielettrico di un condensatore. || C_G = ε/D: the AlGaAs is the dielectric of a capacitor.
+- n_s(V_P) = 0 → V_P = φ_B − ∆E_C/q − qN_Dd′/ε = 0,8 − 0,3 − 0,9 = −0,4 V: normally on. || n_s(V_P) = 0 → V_P = φ_B − ∆E_C/q − qN_Dd′/ε = 0.8 − 0.3 − 0.9 = −0.4 V: normally on.
+@N10.57|10.5.1
+i Descrivi il polar FET: polarizzazione spontanea e piezoelettrica, dipolo di polarizzazione e sua schermatura (spessore critico, carica di schermo), formazione del 2-DEG in un’eterostruttura AlGaN/GaN. Dai n_s con e senza tensione di gate e confronta con il MODFET.
+e Describe the polar FET: spontaneous and piezoelectric polarization, the polarization dipole and its screening (critical thickness, charge of the screening), and the formation of the 2-DEG in an AlGaN/GaN heterostructure. Give n_s with and without gate voltage and compare with the MODFET.
+- Cristallo esagonale (wurtzite): strati alternati = serie di dipoli → campo intrinseco senza drogaggio. P = P_{SP} + P_{PZ}. || Hexagonal (wurtzite) crystal: alternating layers = series of dipoles → intrinsic field without doping. P = P_{SP} + P_{PZ}.
+- P_{SP}: sempre, elettronegatività Ga/N, asse [0001]. P_{PZ}: solo con strain, sempre presente nelle eterostrutture III–N. || P_{SP}: always, Ga/N electronegativity, [0001] axis. P_{PZ}: only with strain, always present in III–N heterostructures.
+- Alle estremità resta ±Q_π, schermato da ∓Q_{scr} oltre d_{crit} = E_G/(qE_π): lacune in superficie. || At the ends ±Q_π remains, screened by ∓Q_{scr} beyond d_{crit} = E_G/(qE_π): holes at the surface.
+- Nel GaN ci sono sempre donori superficiali: a E_{DD} = E_F si ionizzano e danno la carica; Q_π = N_{DD}^+ + N_Dw_d. || GaN always has surface donors: at E_{DD} = E_F they ionize and supply the charge; Q_π = N_{DD}^+ + N_Dw_d.
+- AlGaN sottile su GaN spesso: Q_π^{NET} > 0 compensata da n_s → 2-DEG gratis. || Thin AlGaN on thick GaN: Q_π^{NET} > 0 compensated by n_s → 2-DEG for free.
+= n_s = \f{Q_π^{NET}d_{AlGaN} − ε(φ_s − ∆E_C/q)}{qD}
+= n_s(V_G) = \f{Q_π^{NET}d_{AlGaN} + ε[V_G − (φ_B − ∆E_C/q)]}{qD}
+- MODFET: 2-DEG da uno strato donore drogato aggiunto. Polar: donori superficiali + polarizzazione. || MODFET: 2-DEG from an added doped donor layer. Polar: surface donors + polarization.
+@N10.58|10.6.1
+i Ricava la figura di merito di Baliga dalla struttura di un HEMT GaN di potenza (R_{on} = R_{CH} + R_D e regione di drift). Spiega la differenza con la figura di merito di Johnson. Mostra che R_D ∝ V_{br}^2/(µεE_{crit}^3) e discuti il confronto fra GaN e Si.
+e Derive the Baliga figure of merit starting from the structure of a GaN power HEMT (R_{on} = R_{CH} + R_D and the drift region). Explain the difference with the Johnson figure of merit. For a drift region, show that R_D ∝ V_{br}^2/(µεE_{crit}^3) and discuss the comparison between GaN and Si.
+- R_{CH} ∝ L_g; la regione di drift sostiene la tensione di drain: V_{br} ↑ → L_{GD} ↑ → R_D ↑. || R_{CH} ∝ L_g; the drift region sustains the drain voltage: V_{br} ↑ → L_{GD} ↑ → R_D ↑.
+- Campo triangolare: V_{br} = area del triangolo. || Triangular field: V_{br} = area of the triangle.
+= V_{br} = \f{1}{2}E_{crit}W_D, E_{crit} = \f{qN_DW_D}{ε}
+= R_D ∝ \f{W_D}{µN_D} ∝ \f{W_D^2}{µεE_{crit}} ∝ \f{4V_{br}^2}{µεE_{crit}^3}
+- Baliga µεE_{crit}^3: commutazione di potenza (R_{on} minima a V_{br} data). Johnson v_sE_{crit}/2π: alta frequenza. || Baliga µεE_{crit}^3: power switching (lowest R_{on} at given V_{br}). Johnson v_sE_{crit}/2π: high frequency.
+- E_{crit} 10 volte quello del Si → FoM ∼ 10^3 volte a pari µε; la µ del 2-DEG aiuta ancora. || E_{crit} 10 times that of Si → FoM ∼ 10^3 times at equal µε; the 2-DEG µ helps further.
+@S1.18|11.2
+i Fotorivelatori. (a) Ricava la fotoconduttività e la fotocorrente di un fotoconduttore e definisci EQE e IQE. (b) Ricava con Shockley–Ramo la carica raccolta per un fotone assorbito. (c) Descrivi il fotodiodo pn, la responsività e le zone morte, e come pin e APD lo migliorano.
+e Photodetectors. (a) Derive the photoconductivity and the photocurrent of a photoconductor, and define EQE and IQE. (b) Derive with the Shockley–Ramo argument the charge collected for one absorbed photon. (c) Describe the pn photodiode, its responsivity and dead zones, and say how the pin and the APD improve it.
+= (a) ∆σ = q(µ_n + µ_p)∆n, ∆n = Gτ_n, I_{PH} = q(µ_n + µ_p)Gτ_n \f{V}{ℓ} A
+- EQE = elettroni raccolti/fotoni incidenti = (I_{PH}/q)/(P_{OPT}/hν). IQE = fotogenerati/assorbiti. || EQE = collected electrons/incident photons = (I_{PH}/q)/(P_{OPT}/hν). IQE = photogenerated/absorbed.
+= (b) i_e = \f{qv_e}{L}, i_h = \f{qv_h}{L}, t_e = \f{L − ℓ}{v_e}, t_h = \f{ℓ}{v_h}
+- Q = (q/L)[(L − ℓ) + ℓ] = q, non 2q. || Q = (q/L)[(L − ℓ) + ℓ] = q, not 2q.
+= (c) I = I_0(e^{qV/k_BT} − 1) − I_{PH}, I_{PH} = qAG(L_n + L_p), R_λ = \f{qλη_{EQE}}{hc}
+- Zone morte: λ corta → superficie; λ lunga → oltre L_n + W_{SCR} + L_p. || Dead zones: short λ → surface; long λ → beyond L_n + W_{SCR} + L_p.
+- pin: strato intrinseco → responsività ↑, C = εA/W ↓. APD (n^+–p–π–p^+): ionizzazione da impatto nello strato p → η_{EQE} > 1. || pin: intrinsic layer → responsivity ↑, C = εA/W ↓. APD (n^+–p–π–p^+): impact ionization in the p layer → η_{EQE} > 1.
+@N11.31|11.2
+i Definisci coefficiente di assorbimento e profondità di penetrazione. Ricava la fotoconduttività di una barretta illuminata, la fotocorrente a regime e definisci EQE e IQE. Perché η_{EQE} < η_{IQE}?
+e Define the absorption coefficient and the penetration depth. Derive the photoconductivity of a semiconductor bar under illumination, the steady-state photocurrent and define EQE and IQE. Why is η_{EQE} < η_{IQE}?
+- I(x) = I_0e^{−αx}, α in cm^{−1}, dipende da materiale e λ; 63 % assorbito entro 1/α. || I(x) = I_0e^{−αx}, α in cm^{−1}, depends on material and λ; 63 % absorbed within 1/α.
+- Barretta p, E_{ph} > E_G, bassa iniezione ∆n = ∆p, uniforme e polarizzata → solo drift. || p-type bar, E_{ph} > E_G, low injection ∆n = ∆p, uniform and biased → drift only.
+= J = q(µ_nn + µ_pp)E = σE
+= ∆σ = σ_{OPT} − σ_{DARK} = q(µ_n + µ_p)∆n
+- Regime: G = ∆n/τ_n → ∆n = Gτ_n; E = V/ℓ. || Steady state: G = ∆n/τ_n → ∆n = Gτ_n; E = V/ℓ.
+= I_{PH} = q(µ_n + µ_p)Gτ_n \f{V}{ℓ} A ≃ qµ_nGτ_n \f{V}{ℓ} A
+= η_{EQE} = \f{I_{PH}/q}{P_{OPT}/hν}
+- IQE = elettroni fotogenerati/fotoni assorbiti. || IQE = photogenerated electrons/absorbed photons.
+- EQE < IQE: riflessione e trasmissione, e ricombinazione prima dei terminali. || EQE < IQE: reflection and transmission, and recombination before the terminals.
+@N11.32|11.3
+i Enuncia e ricava il risultato di Shockley–Ramo per un fotone assorbito in un dispositivo di lunghezza L con tensione V (corrente al buio nulla). Calcola le correnti indotte e i tempi di transito e mostra che la carica totale raccolta è q e non 2q. Qual è il significato fisico?
+e State and derive the Shockley–Ramo result for a photon absorbed in a device of length L with voltage V (dark current zero). Compute the induced currents, the transit times, and show that the total collected charge is q and not 2q. What is the physical meaning?
+- Il generatore non inietta corrente, aiuta la raccolta: E = V/L. Fotone assorbito a distanza ℓ dal terminale destro. || The generator does not inject current, it helps the collection: E = V/L. Photon absorbed at distance ℓ from the right terminal.
+= t_e = \f{L − ℓ}{v_e}, t_h = \f{ℓ}{v_h}
+- Bilancio di energia: qE dx = V i dt, con dx = v dt. || Energy balance: qE dx = V i dt, with dx = v dt.
+= i_e = \f{qv_e}{L} (t < t_e), i_h = \f{qv_h}{L} (t < t_h)
+= Q = ∫i_{ph} dt = \f{qv_et_e}{L} + \f{qv_ht_h}{L} = \f{q}{L}[(L − ℓ) + ℓ] = q
+- Due portatori, ma ognuno percorre solo una parte: le due parti sommano a L. || Two carriers, but each crosses only a part: the two parts add up to L.
+@N11.33|11.4.1
+i Descrivi il fotodiodo pn: struttura, funzionamento in inversa, caratteristica I–V con I_{PH} e la sua dipendenza da G, L_n, L_p. Definisci e ricava la responsività, disegna quella ideale e reale in funzione di λ e spiega le zone morte. Calcola la responsività per η_{EQE} = 0,8 a 1,24 µm.
+e Describe the pn photodiode: structure, operation under reverse bias, I–V characteristic with the photocurrent I_{PH} and its dependence on G, L_n, L_p. Define and derive the current responsivity, sketch the ideal and real responsivity versus wavelength and explain the dead zones at short and long wavelengths. Compute the responsivity for η_{EQE} = 0.8 at 1.24 µm.
+- In inversa la SCR si allarga e il campo separa le coppie generate lì. || In reverse bias the SCR widens and the field separates the pairs generated there.
+= I = I_0(e^{qV/k_BT} − 1) − I_{PH}, I_{PH} = qAG(L_n + L_p)
+- Flusso di fotoni P_λ/(hνA) → i_{ph} = qη_{EQE}P_λ/hν. || Photon flux P_λ/(hνA) → i_{ph} = qη_{EQE}P_λ/hν.
+= R_λ = \f{i_{ph}}{P_λ} = \f{qλη_{EQE}}{hc} [A/W]
+- Ideale: retta λ[nm]/1240 fino al taglio hc/E_G. || Ideal: straight line λ[nm]/1240 up to the cut-off hc/E_G.
+- λ corta: α grande, assorbimento in superficie. λ lunga: oltre L_n + W_{SCR} + L_p o non assorbita. || Short λ: large α, absorption at the surface. Long λ: beyond L_n + W_{SCR} + L_p or not absorbed.
+- Problemi: volume attivo piccolo, diffusione lenta, ritardo RC. || Problems: small active volume, slow diffusion, RC delay.
+- Numero: R = 0,8 × 1240/1240 = 0,8 A/W. || Number: R = 0.8 × 1240/1240 = 0.8 A/W.
+@N11.34|11.6
+i Confronta i fotodiodi pn, pin e a valanga: struttura, principio, vantaggi e limiti. Spiega la ionizzazione da impatto e come l’EQE può superare 1. In quali situazioni useresti ciascuno?
+e Compare pn, pin and avalanche photodiodes: structure, operating principle, advantages and limits. Explain impact ionization and how the EQE can exceed 1. In which situations would you use each device?
+- pn: SCR piccola, diffusione lenta, capacità grande. || pn: small SCR, slow diffusion, large capacitance.
+- pin: strato intrinseco → più assorbimento dove c’è campo, C = εA/W minore → anche più veloce. || pin: intrinsic layer → more absorption where there is field, smaller C = εA/W → also faster.
+- APD n^+–p–π–p^+: campo altissimo nello strato p; fotogenerazione soprattutto in π. || APD n^+–p–π–p^+: very high field in the p layer; photogeneration mostly in π.
+- Impatto: l’elettrone accelerato cede l’energia in eccesso e crea nuove coppie, a valanga → un fotone, più elettroni → EQE > 1. || Impact: the accelerated electron gives up its excess energy and creates new pairs, in an avalanche → one photon, several electrons → EQE > 1.
+- Limiti dell’APD: tensione più alta e più rumore (tipico, non nella dispensa). || APD limits: higher voltage and more noise (typical, not in the handbook).
+- Uso: pn se la velocità non conta (celle solari); pin per velocità e buona responsività; APD per luce molto debole. || Use: pn when speed does not matter (solar cells); pin for speed and good responsivity; APD for very low light.
+@N11.35|11.7
+i Descrivi le due principali tecnologie di sensori di immagine, active pixel CMOS (3T) e CCD: struttura, funzionamento e differenze. Perché non sono celle solari pur condividendo assorbimento e raccolta?
+e Describe the two main image sensor technologies, CMOS active pixel sensors (3T) and CCDs: structure, operation, and differences. Why are they not solar cells even if they share the same absorption–collection processes?
+- CMOS: fotodiodo + reset, buffer, select. Reset alla tensione di riferimento → la fotocorrente scarica la capacità → il buffer legge → select collega alla colonna. || CMOS: photodiode + reset, buffer, select. Reset to the reference voltage → the photocurrent discharges the capacitance → the buffer reads → select connects to the column.
+- CCD: strutture MOS. Con V_G gli elettroni restano in una buca sotto l’ossido; i gate spostano i pacchetti di carica verso l’uscita (registro a scorrimento). || CCD: MOS structures. With V_G the electrons stay in a well under the oxide; the gates move the charge packets to the output (shift register).
+- Differenze: CMOS legge ogni pixel singolarmente; CCD è un processo relativamente lento. || Differences: CMOS reads each pixel individually; CCD is a relatively slow process.
+- Non sono celle solari: misurano la luce (carica integrata), non forniscono potenza. || They are not solar cells: they measure light (integrated charge), they do not deliver power.
+@HM.12|12.5
+i Cella solare: scrivi l’equazione I–V, ricava I_{sc} e V_{oc}, definisci FF e PCE. Discuti l’effetto di R_s, R_{SH} e temperatura, con le formule.
+e Solar cell: write the I–V equation, derive I_{sc} and V_{oc}, define FF and PCE. Discuss the effect of R_s, R_{SH} and temperature, with the formulas.
+= I = I_{PH} − I_0(e^{qV/k_BT} − 1)
+= I_{sc} ≃ I_{PH} = qAG(L_n + L_p), V_{oc} = \f{k_BT}{q} ln(\f{I_{PH}}{I_0} + 1)
+= FF = \f{V_{MP}I_{MP}}{V_{oc}I_{sc}}, η = \f{V_{oc}I_{sc}FF}{P_{in}}
+- R_s: FF′ = FF(1 − r_s), V_{oc} intatta. || R_s: FF′ = FF(1 − r_s), V_{oc} not affected.
+- R_{SH}: FF′ = FF(1 − 1/r_{sh}), I_{sc} intatta; peggiora se R_{SH} cala. || R_{SH}: FF′ = FF(1 − 1/r_{sh}), I_{sc} not affected; worse when R_{SH} decreases.
+- Con r = R/R_{CH}, R_{CH} = V_{MP}/I_{MP}. || With r = R/R_{CH}, R_{CH} = V_{MP}/I_{MP}.
+- T ↑ → n_i ↑ → I_0 ↑ → V_{oc} ↓ (−2,2 mV/°C); I_{sc} appena ↑; P_{MP} −0,5 %/°C. || T ↑ → n_i ↑ → I_0 ↑ → V_{oc} ↓ (−2.2 mV/°C); I_{sc} slightly ↑; P_{MP} −0.5 %/°C.
+@S2.18|12.5.1
+i Cella solare con resistenze parassite. (a) Scrivi circuito equivalente ed equazione I–V; spiega l’origine di R_s e R_{SH}. (b) Mostra come influenzano I_{sc}, V_{oc}, FF. (c) Ricava FF′ = FF(1 − r_s) e FF′ = FF(1 − 1/r_{sh}). (d) Una cella ha V_{MP} = 0,5 V, I_{MP} = 5 A, FF = 0,8, R_s = 15 mΩ, R_{SH} = 5 Ω: calcola R_{CH}, r_s, r_{sh} e il nuovo FF se agisce solo R_s e se agisce solo R_{SH}.
+e Solar cell with parasitic resistances. (a) Write the equivalent circuit and the I–V equation; explain the origin of R_s and R_{SH}. (b) Show how they affect I_{sc}, V_{oc}, FF. (c) Derive FF′ = FF(1 − r_s) and FF′ = FF(1 − 1/r_{sh}). (d) A cell has V_{MP} = 0.5 V, I_{MP} = 5 A, FF = 0.8, R_s = 15 mΩ, R_{SH} = 5 Ω: compute R_{CH}, r_s, r_{sh}, the new FF if only R_s acts and if only R_{SH} acts.
+- (a) Generatore I_{PH}, diodo e R_{SH} in parallelo, R_s in serie. || (a) Generator I_{PH}, diode and R_{SH} in parallel, R_s in series.
+= I = I_{PH} − I_0(e^{q(V + IR_s)/k_BT} − 1) − \f{V + IR_s}{R_{SH}}
+- R_s: semiconduttore e soprattutto contatti. R_{SH}: perdite a bordi e difetti (edge isolation imperfetta). || R_s: semiconductor and especially contacts. R_{SH}: leakage at edges and defects (imperfect edge isolation).
+- (b) R_s non tocca V_{oc} (I = 0); R_{SH} non tocca I_{sc} (V = 0) ma abbassa V_{oc}; entrambe riducono FF e P_{MP}. || (b) R_s does not touch V_{oc} (I = 0); R_{SH} does not touch I_{sc} (V = 0) but lowers V_{oc}; both reduce FF and P_{MP}.
+= (c) P_{MP}′ ≃ P_{MP} − R_sI_{MP}^2 = P_{MP}(1 − \f{R_s}{R_{CH}})
+= P_{MP}′ ≃ P_{MP} − \f{V_{MP}^2}{R_{SH}} = P_{MP}(1 − \f{R_{CH}}{R_{SH}})
+- (d) R_{CH} = 100 mΩ; r_s = 0,15 → FF′ = 0,68; r_{sh} = 50 → FF′ = 0,784. || (d) R_{CH} = 100 mΩ; r_s = 0.15 → FF′ = 0.68; r_{sh} = 50 → FF′ = 0.784.
+@S3.18|12.7
+i Celle solari: limiti di efficienza. (a) Definisci G(x), CP e J_L. (b) Ricava V_{oc} e l’effetto di temperatura e gap. (c) Spiega il limite di Shockley–Queisser e il massimo. (d) Spiega le celle tandem (4T/2T, current matching, giunzione tunnel) e la concentrazione (bassa e alta iniezione), calcolando ∆V_{oc} per X = 100.
+e Solar cells: efficiency limits. (a) Define G(x), CP and J_L. (b) Derive V_{oc} and the effect of the temperature and of the gap. (c) Explain the Shockley–Queisser limit and the maximum. (d) Explain tandem cells (4T/2T, current matching, tunnel junction) and light concentration (low and high injection), computing ∆V_{oc} for X = 100.
+= (a) G = N_0αe^{−αx}, J_L = q ∫_0^W G CP dx
+- CP = 1 nella SCR, fuori decade con L_n, L_p. || CP = 1 in the SCR, outside it decays with L_n, L_p.
+= (b) V_{oc} = \f{k_BT}{q} ln(\f{I_{PH}}{I_0} + 1)
+- T ↑ → I_0 ↑ → V_{oc} ↓ (−2,2 mV/°C). Gap ↑ → I_0 ↓ → V_{oc} ↑ ma J_{sc} ↓. || T ↑ → I_0 ↑ → V_{oc} ↓ (−2.2 mV/°C). Gap ↑ → I_0 ↓ → V_{oc} ↑ but J_{sc} ↓.
+= (c) η_{ULT} = \f{hν_gQ_s}{P_s}
+- Zero per x_g → 0 e x_g → ∞, massimo ≃ 44 % a ≃ 1,1 eV; limite superiore (perdite: sotto gap e termalizzazione). || Zero for x_g → 0 and x_g → ∞, maximum ≃ 44 % at ≃ 1.1 eV; upper limit (losses: sub-gap and thermalization).
+- (d) Gap maggiore sopra. 4T: qV_1N_1 + qV_2N_2. 2T: q(V_1 + V_2)N con correnti uguali; giunzione p^{++}/n^{++} fra le celle. || (d) Larger gap on top. 4T: qV_1N_1 + qV_2N_2. 2T: q(V_1 + V_2)N with matched currents; p^{++}/n^{++} junction between the cells.
+- Bassa iniezione: J_{sc} ∝ X, ∆V_{oc} = 26 mV · ln 100 ≃ 120 mV, efficienza ∝ ln X. || Low injection: J_{sc} ∝ X, ∆V_{oc} = 26 mV · ln 100 ≃ 120 mV, efficiency ∝ ln X.
+- Alta iniezione: radiativa (n^2) e Auger (n^3) → efficienza ↓; si concentra per ridurre l’area. Attenzione a calore e R_s. || High injection: radiative (n^2) and Auger (n^3) → efficiency ↓; concentration reduces the area. Mind heat and R_s.
+@N12.45|12.1
+i Ricava il tasso di generazione G(x) e la densità di corrente fotogenerata J_L di una cella. Definisci la probabilità di raccolta, spiega che cosa cambia con una passivazione buona o scadente e descrivi l’origine delle perdite nella EQE in funzione della lunghezza d’onda.
+e Derive the generation rate G(x) and the photogenerated current density J_L of a solar cell. Define the collection probability, explain what changes with a good or a poor surface passivation, and describe the origin of the losses in the EQE as a function of the wavelength.
+- Flusso N = I/hν = N_0e^{−αx}; ogni fotone assorbito → una coppia. || Flux N = I/hν = N_0e^{−αx}; each absorbed photon → one pair.
+= G(x) = −\f{dN}{dx} = N_0αe^{−αx}
+- CP(x): probabilità che un portatore generato in x sia raccolto. 1 nella SCR; e^{−(x_n−x)/L_p} lato n, e^{−(x−x_p)/L_n} lato p. || CP(x): probability that a carrier generated at x is collected. 1 in the SCR; e^{−(x_n−x)/L_p} on the n side, e^{−(x−x_p)/L_n} on the p side.
+= J_L(λ) = q ∫_0^W G(x, λ) CP(x) dx
+- Buona passivazione → meno ricombinazione superficiale → CP molto più alta ai bordi. || Good passivation → less surface recombination → much higher CP at the edges.
+- EQE = (I/q)/(P_{OPT}/(hc/λ)); nulla per λ > hc/E_G. || EQE = (I/q)/(P_{OPT}/(hc/λ)); zero for λ > hc/E_G.
+- Blu → superficie frontale; rosso → superficie posteriore; verde → bassa lunghezza di diffusione. || Blue → front surface; red → back surface; green → low diffusion length.
+@N12.46|12.3.2
+i Ricava I_{sc} e V_{oc} di una cella dal modello a diodo. Spiega la dipendenza da gap, tempo di vita e temperatura. Perché il silicio, a gap indiretto, va bene per le celle solari ma non per i LED? Definisci fill factor ed efficienza.
+e Derive I_{sc} and V_{oc} of a solar cell from the diode model. Explain their dependence on the gap, on the lifetime and on the temperature. Why is silicon, an indirect-gap material, good for solar cells while it is not good for LEDs? Define the fill factor and the efficiency.
+= I = I_{PH} − I_0(e^{qV/k_BT} − 1)
+- V = 0 → I_{sc} ≃ I_{PH} = AqG(L_n + L_p). || V = 0 → I_{sc} ≃ I_{PH} = AqG(L_n + L_p).
+- L = \r{Dτ} grande → τ lungo: gap indiretto → bassa ricombinazione → bene per la cella, male per il LED. Svantaggio: α basso, cella spessa. || Large L = \r{Dτ} → long τ: indirect gap → low recombination → good for the cell, bad for the LED. Drawback: low α, thick cell.
+- I = 0 → V_{oc}. || I = 0 → V_{oc}.
+= V_{oc} = \f{k_BT}{q} ln(\f{I_{PH}}{I_0} + 1)
+- Gap ↑ → I_{sc} ↓ e V_{oc} ↑ (quasi lineare). J_{sc,max} ≃ 30 mA/cm^2 (AM1.5). || Gap ↑ → I_{sc} ↓ and V_{oc} ↑ (almost linear). J_{sc,max} ≃ 30 mA/cm^2 (AM1.5).
+- T ↑ → I_{sc} appena ↑, V_{oc} ↓ (−2,2 mV/°C), FF ↓, P_{MP} −0,5 %/°C. || T ↑ → I_{sc} slightly ↑, V_{oc} ↓ (−2.2 mV/°C), FF ↓, P_{MP} −0.5 %/°C.
+= FF = \f{V_{MP}I_{MP}}{V_{oc}I_{sc}}, η = \f{V_{oc}I_{sc}FF}{P_{in}}
+@N12.47|12.5.1
+i Descrivi il circuito equivalente di una cella con R_s e R_{SH}. Scrivi l’equazione I–V. Spiega l’origine fisica delle due resistenze e l’effetto su I_{sc}, V_{oc}, FF e P_{MP}. Definisci R_{CH}, ricava FF′ = FF(1 − r_s) e FF′ = FF(1 − 1/r_{sh}) e calcolali per FF = 0,8, R_{CH} = 100 mΩ, R_s = 10 mΩ, R_{SH} = 10 Ω.
+e Describe the equivalent circuit of a solar cell with R_s and R_{SH}. Write the I–V equation. Explain the physical origin of the two resistances and their effect on I_{sc}, V_{oc}, FF and P_{MP}. Define the characteristic resistance R_{CH}, derive FF′ = FF(1 − r_s) and FF′ = FF(1 − 1/r_{sh}) and compute them for FF = 0.8, R_{CH} = 100 mΩ, R_s = 10 mΩ, R_{SH} = 10 Ω.
+= I = I_{PH} − I_0(e^{q(V + IR_s)/k_BT} − 1) − \f{V + IR_s}{R_{SH}}
+- R_s: materiale e contatti. R_{SH}: bordi, difetti, ablazione laser imperfetta. Ideale: 0 e ∞. || R_s: material and contacts. R_{SH}: edges, defects, imperfect laser ablation. Ideal: 0 and ∞.
+- R_s ↑ → FF ↓, P_{MP} ↓; V_{oc} intatta, I_{sc} intatta se R_s non è enorme. || R_s ↑ → FF ↓, P_{MP} ↓; V_{oc} untouched, I_{sc} untouched unless R_s is very large.
+- R_{SH} ↓ → FF ↓, P_{MP} ↓, V_{oc} ↓; I_{sc} intatta. || R_{SH} ↓ → FF ↓, P_{MP} ↓, V_{oc} ↓; I_{sc} untouched.
+- R_{CH} = V_{MP}/I_{MP} ≃ V_{oc}/I_{sc}: resistenza d’uscita alla massima potenza (∼ 67 mΩ). || R_{CH} = V_{MP}/I_{MP} ≃ V_{oc}/I_{sc}: output resistance at maximum power (∼ 67 mΩ).
+= P_{MP}′ ≃ P_{MP} − R_sI_{MP}^2 = P_{MP}(1 − r_s), P_{MP}′ ≃ P_{MP} − \f{V_{MP}^2}{R_{SH}} = P_{MP}(1 − \f{1}{r_{sh}})
+- Numeri: r_s = 0,1 → 0,72; r_{sh} = 100 → 0,79. || Numbers: r_s = 0.1 → 0.72; r_{sh} = 100 → 0.79.
+@N12.48|12.7
+i Spiega il limite di Shockley–Queisser: ipotesi, definizione di η_{ULT}, perché ha un massimo e quanto vale. Quali materiali sono vicini all’ottimo? Discuti le perdite intrinseche di una cella a giunzione singola e come le celle multi-gap migliorano l’efficienza.
+e Explain the Shockley–Queisser limit: assumptions, definition of η_{ULT}, why it has a maximum and its value. Which materials are close to the optimum? Discuss the intrinsic losses of a single-junction cell and how multi-gap cells improve the efficiency.
+- Ipotesi: ogni fotone con E_{ph} > E_G = hν_g dà una carica q a V = hν_g/q; Sole = corpo nero a T_s. || Assumptions: every photon with E_{ph} > E_G = hν_g gives one charge q at V = hν_g/q; Sun = blackbody at T_s.
+= η_{ULT} = \f{hν_gQ_s}{P_s}
+- Q_s = fotoni con E_{ph} > E_G per area e tempo; P_s = potenza totale. || Q_s = photons with E_{ph} > E_G per area and time; P_s = total power.
+- Numeratore nullo per x_g → 0 (V → 0) e x_g → ∞ (nessun fotone) → massimo ≃ 44 % a ≃ 1,1 eV. || Numerator zero for x_g → 0 (V → 0) and x_g → ∞ (no photon) → maximum ≃ 44 % at ≃ 1.1 eV.
+- Si quasi ideale (limite: α basso); GaAs e CdTe gap poco più grande ma α alto. È un limite superiore. || Si almost ideal (limit: low α); GaAs and CdTe slightly larger gap but high α. It is an upper limit.
+- Perdite: E_{ph} < E_G non assorbiti; E_{ph} > E_G termalizzazione. || Losses: E_{ph} < E_G not absorbed; E_{ph} > E_G thermalization.
+- Multi-gap: ogni fotone nella cella col gap adatto; in pratica tandem con 3–4 gap. || Multi-gap: each photon in the cell with the right gap; in practice tandem with 3–4 gaps.
+@N12.49|12.9
+i Descrivi le celle tandem: l’idea, le configurazioni 4T e 2T, le espressioni della potenza massima, la condizione di current matching e il ruolo della giunzione tunnel. Quale cella sta sopra? In un 2T la cella superiore dà 18 mA/cm^2 a 1,0 V e quella inferiore 12 mA/cm^2 a 0,6 V, FF = 0,8 per entrambe: calcola la densità di potenza.
+e Describe tandem solar cells: the idea, the 4T and 2T configurations, the expressions of the maximum power in each case, the current matching condition, and the role of the tunnel junction. Which cell is on top? For a 2T cell, the top cell gives 18 mA/cm^2 at 1.0 V and the bottom one 12 mA/cm^2 at 0.6 V, FF = 0.8 for both: compute the power density.
+- Idea: dividere lo spettro e usare una cella ottimizzata per ogni porzione (3–4 gap). || Idea: split the spectrum and use a cell optimised for each portion (3–4 gaps).
+- Sopra: gap maggiore (blu, violetto). Sotto: gap minore (arancione, rosso). || Top: larger gap (blue, violet). Bottom: smaller gap (orange, red).
+= P_{4T} = qV_{1MAX}N_1 + qV_{2MAX}N_2, P_{2T} = q(V_1 + V_2)N
+- 4T: celle indipendenti, migliore ma difficile. 2T: serie, più pratica, correnti uguali o limita la minore. || 4T: independent cells, better but difficult. 2T: series, more practical, matched currents or the smaller one limits.
+- Fra le celle c’è una p/n^+ che blocca; la p^{++}/n^{++} degenere lascia passare per tunneling con R quasi nulla. || Between the cells a p/n^+ junction blocks; the degenerate p^{++}/n^{++} lets electrons tunnel with almost zero R.
+- Numeri: 12 mA/cm^2 · 1,6 V · 0,8 ≃ 15,4 mW/cm^2 (6 mA/cm^2 persi). || Numbers: 12 mA/cm^2 · 1.6 V · 0.8 ≃ 15.4 mW/cm^2 (6 mA/cm^2 lost).
+@N12.50|12.10
+i Gestione della luce nelle celle solari: definisci la frazione di fotoni assorbiti e trasmessi, discuti il rivestimento antiriflesso (spessore, indice, riflettività), la testurizzazione e la concentrazione in bassa e alta iniezione (andamenti di J_{sc}, V_{oc}, potenza, efficienza; riscaldamento; resistenza serie). Perché usare i concentratori?
+e Light management in solar cells: define the fraction of photons absorbed and transmitted, discuss the antireflection coating (thickness, index, reflectivity formula), surface texturing, and light concentration in low and in high injection (scalings of J_{sc}, V_{oc}, power, efficiency; heating; series resistance). Why use concentrators?
+= F_{ABS} = (1 − R)(1 − e^{−αw}), F_{TRANS} = (1 − R)e^{−αw}
+- αw piccolo → fotoni persi: serve α alto per evitare celle spesse. || Small αw → photons lost: a high α is needed to avoid thick cells.
+= R = (\f{n_a − n_s}{n_a + n_s})^2 ≃ 31 % (aria–Si · air–Si)
+- ARC: n_0 < n_{ARC} < n_s, spessore λ/4, interferenza distruttiva; λ al centro dell’intervallo utile. || ARC: n_0 < n_{ARC} < n_s, thickness λ/4, destructive interference; λ in the middle of the useful range.
+- Testurizzazione: meno riflessione anche ad angoli diversi (il Sole si muove). || Texturing: less reflection at different angles too (the Sun moves).
+- Bassa iniezione: J_{sc} ∝ X, ∆V_{oc} = (k_BT/q) ln X, potenza ∝ X ln X, efficienza ∝ ln X. || Low injection: J_{sc} ∝ X, ∆V_{oc} = (k_BT/q) ln X, power ∝ X ln X, efficiency ∝ ln X.
+- Alta iniezione: radiativa (n^2) e Auger (n^3) → efficienza ↓. || High injection: radiative (n^2) and Auger (n^3) → efficiency ↓.
+- Calore: T ↑ → J_0 ↑ → V_{oc} ↓. Corrente altissima → contatti ben progettati (R_s). || Heat: T ↑ → J_0 ↑ → V_{oc} ↓. Very high current → well-designed contacts (R_s).
+- Perché: area di cella minore → costo minore. || Why: smaller cell area → lower cost.
+@N12.51|12.11
+i Confronta celle in silicio mono- e policristallino e descrivi la struttura di una cella (contatto frontale, ARC, emettitore n^+, base p poco drogata). Dove deve estendersi la SCR e perché? Riassumi i principali limiti di efficienza di una cella Si standard e le contromisure.
+e Compare mono- and polycrystalline silicon cells and describe the structure of a solar cell (front contact, ARC, n^+ emitter, lightly doped p base). Where should the SCR extend and why? Summarise the main efficiency limits of a standard Si cell and the corresponding countermeasures.
+- Contatto frontale / ARC / emettitore n^+ sottile / base p poco drogata / contatto posteriore. || Front contact / ARC / thin n^+ emitter / lightly doped p base / back contact.
+- SCR soprattutto nella base: è lì che avviene quasi tutto l’assorbimento. || SCR mostly in the base: that is where most of the absorption occurs.
+- Mono: meno difetti, efficienza alta, costoso. Poly: economico, difetti ai bordi di grano → efficienza minore. || Mono: fewer defects, high efficiency, expensive. Poly: cheap, grain-boundary defects → lower efficiency.
+- Riflessione → ARC e testurizzazione. α basso → spessore. Ricombinazione → passivazione, τ e L lunghi. || Reflection → ARC and texturing. Low α → thickness. Recombination → passivation, long τ and L.
+- Termalizzazione e fotoni sotto gap (S–Q ≃ 44 %) → multi-gap, tandem. || Thermalization and sub-gap photons (S–Q ≃ 44 %) → multi-gap, tandem.
+- R_s, R_{SH} → contatti ben progettati, edge isolation. Temperatura (−0,5 %/°C) → raffreddamento. J_{sc,max} ≃ 30 mA/cm^2 → concentrazione. || R_s, R_{SH} → well-designed contacts, edge isolation. Temperature (−0.5 %/°C) → cooling. J_{sc,max} ≃ 30 mA/cm^2 → concentration.

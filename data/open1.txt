@@ -1,0 +1,184 @@
+@H8.8|8.4
+i Calcola x e y di una sorgente con X = 0,4, Y = 0,4, Z = 0,2, e ∆u′v′ se un secondo punto ha (u′, v′) = (0,25; 0,52) e il primo (0,22; 0,50).
+e Compute x and y of a source with X = 0.4, Y = 0.4, Z = 0.2, and ∆u′v′ if a second point has (u′, v′) = (0.25, 0.52) and the first has (0.22, 0.50).
+- Somma X + Y + Z = 1 → x = 0,40, y = 0,40 (z = 0,20). || Sum X + Y + Z = 1 → x = 0.40, y = 0.40 (z = 0.20).
+- Distanza: ∆u′v′ = \r{0,03^2 + 0,02^2} = \r{0,0013} ≃ 0,036. || Distance: ∆u′v′ = \r{0.03^2 + 0.02^2} = \r{0.0013} ≃ 0.036.
+@H8.9|8.6
+i Descrivi la procedura di calcolo del CRI e spiega perché due sorgenti con la stessa CCT possono avere CRI molto diverso.
+e Describe the procedure to compute the CRI and explain why two sources with the same CCT can have a very different CRI.
+- Misura lo spettro → CCT → riferimento (corpo nero o luce diurna) con la stessa CCT. || Measure the spectrum → CCT → reference (blackbody or daylight) with the same CCT.
+- Per gli 8 campioni calcola lo scostamento ∆E_i; R_i = 100 − 4,6∆E_i, R_a = \f{1}{8} Σ R_i. || For the 8 samples compute the shift ∆E_i; R_i = 100 − 4.6∆E_i, R_a = \f{1}{8} Σ R_i.
+- La CCT dice solo che il punto bianco è vicino allo stesso punto del luogo di Planck. || The CCT only says that the white point is close to the same point of the Planckian locus.
+- Il CRI dipende dalla forma dello spettro: lacune nel rosso o nel verde e picchi RGB stretti abbassano gli R_i. || The CRI depends on the shape of the spectrum: gaps in the red or green and narrow RGB peaks lower the R_i.
+- Esempio: incandescenza R_a = 100, sorgente RGB a tre righe molto meno, a pari CCT. || Example: incandescent R_a = 100, a three-line RGB source much less, at the same CCT.
+@H8.10|8.3
+i Spiega come si misura il flusso luminoso di un LED e perché si usa la funzione V(λ).
+e Explain how the luminous flux of a LED is measured and why the function V(λ) is used.
+- Sfera integratrice (4π o 2π) + spettroradiometro calibrato → si misura Φ_{e,λ}. || Integrating sphere (4π or 2π) + calibrated spectroradiometer → Φ_{e,λ} is measured.
+= Φ_v = K_m ∫Φ_{e,λ} V(λ) dλ, K_m = 683 lm/W
+- V(λ) serve perché il lumen misura la luce percepita dall’occhio fotopico, non la potenza. || V(λ) is needed because the lumen measures the light perceived by the photopic eye, not the power.
+@N8.34|8.3
+i Distingui le grandezze radiometriche da quelle fotometriche. Definisci flusso luminoso, intensità luminosa e illuminamento con le unità, definisci la candela e spiega perché 10 kW di infrarosso sono invisibili. Una sorgente isotropa di 100 cd è a 2 m da una superficie perpendicolare ai raggi: calcola flusso totale e illuminamento.
+e Distinguish radiometric from photometric quantities. Define luminous flux, luminous intensity and illuminance with their units, define the candela and explain why 10 kW of infrared radiation is invisible. An isotropic source of 100 cd is at 2 m from a surface perpendicular to the rays: compute its total flux and the illuminance.
+- Radiometriche (W, numero di fotoni): fisiche, non dicono quanto la luce è percepita. Fotometriche: potenza pesata con la risposta dell’occhio. || Radiometric (W, photon number): physical, they do not say how much light is perceived. Photometric: power weighted with the eye response.
+= Φ_v = K_m ∫Φ_{e,λ} V(λ) dλ [lm]
+= I_v = \f{dΦ_v}{dΩ} [cd = lm/sr], E_v = \f{dΦ_v}{dA} [lux = lm/m^2]
+- Candela: sorgente a 555 nm che emette 1/683 W per steradiante. || Candela: a 555 nm source emitting 1/683 W per steradian.
+- Infrarosso: V(λ) = 0 oltre ∼ 780 nm → Φ_v = 0. || Infrared: V(λ) = 0 beyond ∼ 780 nm → Φ_v = 0.
+- Numeri: Φ_v = 4π · 100 ≃ 1260 lm; E_v = 100/2^2 = 25 lux. || Numbers: Φ_v = 4π · 100 ≃ 1260 lm; E_v = 100/2^2 = 25 lux.
+@N8.35|8.3
+i L’emissione di un LED si approssima con tre righe: 3 mW a 450 nm (V = 0,04), 5 mW a 530 nm (V = 0,86) e 4 mW a 620 nm (V = 0,38). Calcola potenza radiante, flusso luminoso ed efficacia luminosa della radiazione. Quale riga contribuisce di più ai lumen?
+e A LED has an emission that can be approximated by three lines: 3 mW at 450 nm (V = 0.04), 5 mW at 530 nm (V = 0.86) and 4 mW at 620 nm (V = 0.38). Compute the radiant power, the luminous flux and the luminous efficacy of radiation. Which line contributes most to the lumens?
+- Potenza radiante: Φ_e = 3 + 5 + 4 = 12 mW. || Radiant power: Φ_e = 3 + 5 + 4 = 12 mW.
+- Flusso: Φ_v = 683 (0,00012 + 0,0043 + 0,00152) = 683 × 0,00594 ≃ 4,1 lm. || Flux: Φ_v = 683 (0.00012 + 0.0043 + 0.00152) = 683 × 0.00594 ≃ 4.1 lm.
+- Efficacia: 4,06/0,012 ≃ 340 lm/W. || Efficacy: 4.06/0.012 ≃ 340 lm/W.
+- Verde: 2,9 lm (≃ 72 %) con solo il 42 % della potenza; rosso 1,0 lm; blu 0,08 lm. Conta V(λ), non la potenza. || Green: 2.9 lm (≃ 72 %) with only 42 % of the power; red 1.0 lm; blue 0.08 lm. V(λ) matters, not the power.
+@N8.36|8.4
+i Descrivi lo spazio colore CIE XYZ: come si ottengono X, Y, Z da uno spettro, le coordinate di cromaticità, il significato del diagramma (bordo, linea dei porpora, punto bianco), la miscela di sorgenti e la gamut. Poi spiega perché è stato introdotto il diagramma u′, v′ e calcola x, y, u′, v′ per X = 0,2, Y = 0,6, Z = 0,2.
+e Describe the CIE XYZ colour space: how X, Y, Z are obtained from a spectrum, the chromaticity coordinates, the meaning of the diagram (boundary, line of purples, white point), the mixing of sources and the gamut. Then explain why the u′, v′ diagram was introduced and compute x, y, u′, v′ for X = 0.2, Y = 0.6, Z = 0.2.
+- Tre funzioni di corrispondenza dei colori integrate con lo spettro; ȳ = V, quindi Y ∝ luminosità. || Three colour-matching functions integrated with the spectrum; ȳ = V, so Y ∝ luminosity.
+= X = ∫x̄ S dλ, Y = ∫ȳ S dλ, Z = ∫z̄ S dλ
+= x = \f{X}{X + Y + Z}, y = \f{Y}{X + Y + Z}, z = 1 − x − y
+- Bordo curvo = colori spettrali (380–780 nm); lato retto = porpora; bianco al centro (x = y = 1/3). || Curved boundary = spectral colours (380–780 nm); straight side = purples; white at the centre (x = y = 1/3).
+- Due sorgenti → segmento; tre → triangolo (gamut). || Two sources → segment; three → triangle (gamut).
+- Ellissi di MacAdam piccole nel blu e grandi nel verde → distanza in x, y non proporzionale alla differenza percepita → u′, v′ (1976). || MacAdam ellipses small in the blue and large in the green → distance in x, y not proportional to the perceived difference → u′, v′ (1976).
+- Numeri: x = 0,2, y = 0,6; denominatore −0,4 + 7,2 + 3 = 9,8 → u′ = 0,8/9,8 ≃ 0,08, v′ = 5,4/9,8 ≃ 0,55. || Numbers: x = 0.2, y = 0.6; denominator −0.4 + 7.2 + 3 = 9.8 → u′ = 0.8/9.8 ≃ 0.08, v′ = 5.4/9.8 ≃ 0.55.
+@N8.37|8.2
+i Descrivi i modi di ottenere luce bianca con i LED (RGB, blu + fosforo giallo, blu + fosfori verde/rosso, UV + tre fosfori, conversione a livello di chip) e confrontali per controllo del colore, CRI e perdite di conversione. Perché due sorgenti con la stessa CCT possono avere CRI molto diverso?
+e Describe the ways of making white light with LEDs (RGB, blue + yellow phosphor, blue + green/red phosphors, UV + three phosphors, chip-level conversion) and compare them in terms of colour control, CRI and conversion losses. Why can two sources with the same CCT have a very different CRI?
+- RGB: migliore regolazione del colore, ma tre bande strette → CRI 60–80. || RGB: best colour tuning, but three narrow bands → CRI 60–80.
+- Blu + fosforo giallo: il più diffuso, semplice ed efficiente, CRI 70–90 (rosso debole, R9 basso). || Blue + yellow phosphor: the most common, simple and efficient, CRI 70–90 (weak red, low R9).
+- Blu + fosfori verde/rosso o UV + R, G, B: resa migliore, maggiori perdite di conversione (Stokes), soprattutto con UV. || Blue + green/red phosphors or UV + R, G, B: better rendering, larger conversion (Stokes) losses, especially with UV.
+- CLC: fosforo depositato sul chip ThinGaN → conversione più uniforme ed efficiente. || CLC: phosphor deposited on the ThinGaN chip → more uniform and efficient conversion.
+- CCT = posizione del punto bianco; CRI = forma dello spettro. Stessa CCT, CRI diverso. || CCT = position of the white point; CRI = shape of the spectrum. Same CCT, different CRI.
+@N8.38|8.6
+i Descrivi passo per passo il calcolo del CRI. Per un campione lo scostamento è ∆E = 3,5: calcola R_i. Che relazione c’è fra CCT e CRI, e che cosa sono R9–R14?
+e Describe the calculation of the CRI step by step. For one sample the colour shift is ∆E = 3.5: compute R_i. Which relation exists between CCT and CRI, and what are R9–R14?
+- 1) Spettro della lampada e CCT (punto più vicino del luogo di Planck in u, v). || 1) Spectrum of the lamp and CCT (nearest point of the Planckian locus in u, v).
+- 2) Illuminante di riferimento con la stessa CCT (corpo nero o luce diurna). || 2) Reference illuminant with the same CCT (blackbody or daylight).
+- 3) Tristimoli degli 8 campioni R1–R8 sotto lampada e riferimento, trasformati in uno spazio uniforme. || 3) Tristimulus values of the 8 samples R1–R8 under lamp and reference, transformed into a uniform space.
+- 4) ∆E_i = distanza euclidea fra le due posizioni; R_i = 100 − 4,6∆E_i; R_a = media degli 8. || 4) ∆E_i = Euclidean distance between the two positions; R_i = 100 − 4.6∆E_i; R_a = mean of the 8.
+- Numeri: R_i = 100 − 16,1 = 83,9. || Numbers: R_i = 100 − 16.1 = 83.9.
+- Nessuna relazione diretta fra CCT e CRI. R9–R14 (rosso, giallo, verde, blu saturi, carnagione, fogliame) non sono in R_a; R9 è il punto debole dei LED a fosforo. || No direct relation between CCT and CRI. R9–R14 (saturated red, yellow, green, blue, skin, foliage) are not in R_a; R9 is the weak point of phosphor LEDs.
+@N8.39|8.7
+i Descrivi come si misurano in laboratorio le proprietà ottiche di un LED: sfera integratrice (4π e 2π), spettroradiometro (reticolo o prisma), correzione della sfera, regolazione PWM. Quali grandezze si ricavano dallo spettro misurato? Perché la legge di Planck conta per la CCT e per il Sole?
+e Describe how the optical properties of a LED are measured in the lab: integrating sphere (4π and 2π), spectroradiometer (grating versus prism), sphere correction, PWM dimming. Which quantities are obtained from the measured spectrum? Why does the Planck law matter for the CCT and for the Sun?
+- Sfera diffondente e riflettente, schermo davanti al rivelatore → segnale ∝ flusso totale. 4π per tutti i LED, 2π solo senza emissione all’indietro. || Diffusing, reflective sphere, baffle in front of the detector → signal ∝ total flux. 4π for all LEDs, 2π only without backward emission.
+- Reticolo: spettro lineare, risoluzione costante, alto throughput. Prisma: dispersione non lineare, risoluzione che dipende da λ, assorbimento. || Grating: linear spectrum, constant resolution, high throughput. Prism: non-linear dispersion, λ-dependent resolution, absorption.
+- La “sphere correction” dà lo spettro assoluto. || The “sphere correction” gives the absolute spectrum.
+- PWM (Arduino → MOSFET): il duty cycle fissa la luminosità media, non λ. || PWM (Arduino → MOSFET): the duty cycle sets the average brightness, not λ.
+- Dallo spettro: flusso luminoso, x, y, u, v, CCT, CRI. || From the spectrum: luminous flux, x, y, u, v, CCT, CRI.
+- Planck dà il luogo che definisce la CCT; T ↑ → picco verso il blu. Il Sole è un corpo nero a ∼ 5523 K, con bande di assorbimento di O_3, O_2, H_2O, CO_2 al livello del mare. || Planck gives the locus that defines the CCT; T ↑ → peak towards the blue. The Sun is a blackbody at ∼ 5523 K, with absorption bands of O_3, O_2, H_2O, CO_2 at sea level.
+@S3.16|8.3
+i Fotometria e colorimetria. (a) Definisci flusso luminoso, intensità luminosa, illuminamento con le unità e la candela; perché serve V(λ)? (b) Una sorgente emette 4 mW a 450 nm (V = 0,04), 6 mW a 530 nm (V = 0,86) e 5 mW a 620 nm (V = 0,38): calcola flusso luminoso ed efficacia. (c) Spiega il diagramma CIE x, y, le ellissi di MacAdam e il diagramma u′, v′; calcola x, y per X = 0,3, Y = 0,2, Z = 0,5. (d) Definisci CCT e CRI.
+e Photometry and colorimetry. (a) Define luminous flux, luminous intensity, illuminance with their units and the candela; why is V(λ) needed? (b) A source emits 4 mW at 450 nm (V = 0.04), 6 mW at 530 nm (V = 0.86) and 5 mW at 620 nm (V = 0.38): compute the luminous flux and the efficacy. (c) Explain the CIE x, y diagram, MacAdam ellipses and the u′, v′ diagram; compute x, y for X = 0.3, Y = 0.2, Z = 0.5. (d) Define CCT and CRI.
+= Φ_v = K_m ∫Φ_{e,λ} V(λ) dλ [lm], I_v = \f{dΦ_v}{dΩ} [cd], E_v = \f{dΦ_v}{dA} [lux]
+- (a) 1 cd = 1/683 W/sr a 555 nm. V(λ) pesa la potenza con l’occhio: il lumen misura luce percepita. || (a) 1 cd = 1/683 W/sr at 555 nm. V(λ) weights the power with the eye: the lumen measures perceived light.
+- (b) Φ_v = 683 (0,00016 + 0,00516 + 0,0019) = 683 × 0,00722 ≃ 4,9 lm; Φ_e = 15 mW → ≃ 330 lm/W. || (b) Φ_v = 683 (0.00016 + 0.00516 + 0.0019) = 683 × 0.00722 ≃ 4.9 lm; Φ_e = 15 mW → ≃ 330 lm/W.
+- (c) x = 0,3, y = 0,2 (z = 0,5). Bordo = colori spettrali, linea dei porpora, bianco al centro; le miscele stanno sui segmenti. || (c) x = 0.3, y = 0.2 (z = 0.5). Boundary = spectral colours, line of purples, white in the centre; mixtures lie on segments.
+- (c) MacAdam: ellissi piccole nel blu, grandi nel verde; in u′, v′ la distanza ≈ differenza percepita. || (c) MacAdam: ellipses small in the blue, large in the green; in u′, v′ distance ≈ perceived difference.
+- (d) CCT: temperatura del radiatore di Planck più vicino in u, v. CRI: scostamento di 8 campioni rispetto a un riferimento con la stessa CCT, R_i = 100 − 4,6∆E_i. || (d) CCT: temperature of the nearest Planckian radiator in u, v. CRI: shift of 8 samples with respect to a reference of the same CCT, R_i = 100 − 4.6∆E_i.
+@HM.11|9.4.2
+i Diodo laser: dal giro completo in una cavità Fabry–Pérot ricava il guadagno di soglia. Scrivi l’equazione di bilancio, la corrente di soglia, la densità di fotoni e la potenza ottica sopra soglia. Come cambiano I_{TH} e la lunghezza d’onda di emissione con la temperatura?
+e Laser diode: from the round trip in a Fabry–Pérot cavity derive the threshold gain. Write the balance equation, the threshold current, the photon density and the optical power above threshold. How do I_{TH} and the emission wavelength change with temperature?
+- Giro completo: P_f = P_i a soglia. || Round trip: P_f = P_i at threshold.
+= R_1R_2e^{2(g−α)L} = 1 ⇒ g_{th} = α + \f{1}{2L} ln\f{1}{R_1R_2}
+- Bilancio per unità di volume (SRH e Auger trascurate): iniettati = spontanea + stimolata. || Balance per unit volume (SRH and Auger neglected): injected = spontaneous + stimulated.
+= \f{I}{qdLW} = \f{n}{τ_{sp}} + CN_{ph}n
+- Soglia (N_{ph} ≃ 0). || Threshold (N_{ph} ≃ 0).
+= I_{TH} = q \f{n_{th}}{τ_{sp}} dLW
+- Sopra soglia n = n_{th} = 1/(Cτ_{ph}). || Above threshold n = n_{th} = 1/(Cτ_{ph}).
+= N_{ph} = τ_{ph} \f{J − J_{TH}}{qd}, P_{OPT} = \f{hc^2τ_{ph}W(1 − R)}{2qnλ} (J − J_{TH})
+- T ↑ → I_{TH} = I_{TH,300}e^{(T−300)/T_0} ↑, P_{OPT} ↓; λ_0 ↑ a salti (mode hopping), perché il guadagno si sposta più in fretta dei modi. || T ↑ → I_{TH} = I_{TH,300}e^{(T−300)/T_0} ↑, P_{OPT} ↓; λ_0 ↑ in jumps (mode hopping), because the gain curve moves faster than the modes.
+@S1.16|9.2
+i Diodo laser. (a) Definisci i tre processi luce–materia e ricava A_{21}/B_{21} e g_1B_{12} = g_2B_{21}; spiega perché serve l’inversione di popolazione. (b) Ricava il guadagno di soglia di una cavità Fabry–Pérot. (c) Calcola g_{th}, il tempo di vita del fotone e la spaziatura dei modi a 850 nm per L = 500 µm, n = 3,5, R_1R_2 = e^{−2}, α = 10 cm^{−1}.
+e Laser diode. (a) Define the three light–matter processes and derive A_{21}/B_{21} and g_1B_{12} = g_2B_{21}; explain why population inversion is needed. (b) Derive the threshold gain of a Fabry–Pérot cavity. (c) Compute g_{th}, the photon lifetime and the mode spacing at 850 nm for L = 500 µm, n = 3.5, R_1R_2 = e^{−2}, α = 10 cm^{−1}.
+- (a) Tassi: R_{sp} = N_2A_{21}, R_{st,1→2} = N_1B_{12}ρ, R_{st,2→1} = N_2B_{21}ρ. All’equilibrio N_1B_{12}ρ = N_2B_{21}ρ + N_2A_{21}. || (a) Rates: R_{sp} = N_2A_{21}, R_{st,1→2} = N_1B_{12}ρ, R_{st,2→1} = N_2B_{21}ρ. At equilibrium N_1B_{12}ρ = N_2B_{21}ρ + N_2A_{21}.
+- Boltzmann N_1/N_2 = (g_1/g_2)e^{hν/kT}, poi confronto con Planck. || Boltzmann N_1/N_2 = (g_1/g_2)e^{hν/kT}, then comparison with Planck.
+= \f{A_{21}}{B_{21}} = \f{8πhν^3}{c^3}, g_1B_{12} = g_2B_{21}
+- Per g_1 = g_2: R_{st,2→1}/R_{st,1→2} = N_2/N_1 → amplificare richiede N_2 > N_1, impossibile all’equilibrio. || For g_1 = g_2: R_{st,2→1}/R_{st,1→2} = N_2/N_1 → amplification needs N_2 > N_1, impossible at equilibrium.
+= (b) G = R_1R_2e^{(g−α)2L} = 1 ⇒ g_{th} = α + \f{1}{2L} ln\f{1}{R_1R_2}
+- (c) 2L = 0,1 cm → specchi 20 cm^{−1} → g_{th} = α_{TOT} = 30 cm^{−1}. || (c) 2L = 0.1 cm → mirrors 20 cm^{−1} → g_{th} = α_{TOT} = 30 cm^{−1}.
+- τ_{ph} = n/(cα_{TOT}) = 3,5/(3 × 10^8 · 3000) ≃ 3,9 ps. ∆λ = λ^2/2nL = 7,2 × 10^5/3,5 × 10^6 ≃ 0,21 nm. || τ_{ph} = n/(cα_{TOT}) = 3.5/(3 × 10^8 · 3000) ≃ 3.9 ps. ∆λ = λ^2/2nL = 7.2 × 10^5/3.5 × 10^6 ≃ 0.21 nm.
+@S2.16|9.9
+i Corrente di soglia e potenza in uscita del diodo laser. (a) Scrivi il bilancio fra elettroni iniettati e che ricombinano per unità di volume e ricava I_{TH}. (b) Ricava la densità di fotoni e la potenza ottica sopra soglia. (c) Discuti la dipendenza dalla temperatura (T_0) e calcola I_{TH} a 350 K per I_{TH}(300) = 10 mA, T_0 = 50 K. (d) Spiega il mode hopping.
+e Laser diode threshold current and output power. (a) Write the balance between the injected and the recombining electrons per unit volume and derive I_{TH}. (b) Derive the photon density and the optical power above threshold. (c) Discuss the dependence on temperature (T_0) and compute I_{TH} at 350 K for I_{TH}(300) = 10 mA, T_0 = 50 K. (d) Explain mode hopping.
+= (a) \f{I}{qdLW} = \f{n}{τ_{sp}} + CN_{ph}n
+- A soglia N_{ph} ≃ 0 → I_{TH} = q n_{th} dLW/τ_{sp}: volume piccolo e T bassa la riducono. || At threshold N_{ph} ≃ 0 → I_{TH} = q n_{th} dLW/τ_{sp}: small volume and low T reduce it.
+- (b) n = n_{th} e N_{ph}/τ_{ph} = CN_{ph}n_{th} → n_{th} = 1/(Cτ_{ph}). || (b) n = n_{th} and N_{ph}/τ_{ph} = CN_{ph}n_{th} → n_{th} = 1/(Cτ_{ph}).
+= N_{ph} = τ_{ph} \f{J − J_{TH}}{qd}
+- Metà dei fotoni va allo specchio 2, ognuno con energia hc/λ, esce la frazione 1 − R. || Half of the photons go to mirror 2, each with energy hc/λ, a fraction 1 − R exits.
+= P_{OPT} = \f{hc^2τ_{ph}W(1 − R)}{2qnλ} (J − J_{TH})
+- (c) T ↑ → diffusione, SRH e fuga ↑ → I_{TH} ↑, P_{OPT} ↓. I_{TH}(350) = 10 e^1 ≃ 27 mA. || (c) T ↑ → diffusion, SRH and escape ↑ → I_{TH} ↑, P_{OPT} ↓. I_{TH}(350) = 10 e^1 ≃ 27 mA.
+- (d) T ↑ → E_0 ↓, λ_0 ↑ ma a salti: la curva di guadagno si sposta finché un altro modo λ_m = 2nL/m diventa il più amplificato. || (d) T ↑ → E_0 ↓, λ_0 ↑ but in jumps: the gain curve shifts until another mode λ_m = 2nL/m becomes the most amplified.
+@N9.47|9.2
+i Ricava le relazioni di Einstein per un sistema a due livelli all’equilibrio termico: definisci i tre processi e i tassi, imponi il bilancio dettagliato, usa Boltzmann e confronta con Planck per ottenere A_{21}/B_{21} e g_1B_{12} = g_2B_{21}. Che significato hanno i rapporti R_{st}/R_{sp} e R_{st,2→1}/R_{st,1→2} e perché serve l’inversione di popolazione?
+e Derive the Einstein relations for a two-level system at thermal equilibrium: define the three processes and the rates, impose detailed balance, use Boltzmann statistics and compare with Planck’s law to obtain A_{21}/B_{21} and g_1B_{12} = g_2B_{21}. What is the meaning of the ratios R_{st}/R_{sp} and R_{st,2→1}/R_{st,1→2} and why is population inversion required?
+- Tassi: R_{sp} = N_2A_{21} (A_{21} = 1/τ_{21}); R_{st,1→2} = N_1B_{12}ρ(ν); R_{st,2→1} = N_2B_{21}ρ(ν). || Rates: R_{sp} = N_2A_{21} (A_{21} = 1/τ_{21}); R_{st,1→2} = N_1B_{12}ρ(ν); R_{st,2→1} = N_2B_{21}ρ(ν).
+- Bilancio: salite = discese. || Balance: upward = downward rates.
+= ρ = \f{A_{21}/B_{21}}{\f{N_1B_{12}}{N_2B_{21}} − 1}
+- Boltzmann: N_1/N_2 = (g_1/g_2)e^{hν/kT}. || Boltzmann: N_1/N_2 = (g_1/g_2)e^{hν/kT}.
+- Planck deve valere per ogni T. || Planck must hold for any T.
+= ρ(ν) = \f{8πhν^3}{c^3} \f{1}{e^{hν/kT} − 1} ⇒ \f{A_{21}}{B_{21}} = \f{8πhν^3}{c^3}, g_1B_{12} = g_2B_{21}
+- R_{st}/R_{sp} = c^3ρ/(8πhν^3): ad alta ν domina la spontanea. || R_{st}/R_{sp} = c^3ρ/(8πhν^3): spontaneous emission dominates at high ν.
+- R_{st,2→1}/R_{st,1→2} = N_2/N_1: per amplificare N_2 > N_1, ma all’equilibrio N_2/N_1 = e^{−hν/kT} < 1 → serve una pompa. || R_{st,2→1}/R_{st,1→2} = N_2/N_1: to amplify N_2 > N_1, but at equilibrium N_2/N_1 = e^{−hν/kT} < 1 → a pump is required.
+@N9.48|9.4.1
+i Ricava il coefficiente di guadagno ottico g in funzione dell’inversione N_2 − N_1 e della larghezza della forma di riga. Spiega i tre meccanismi di allargamento (Doppler, collisionale, smorzamento naturale) e di’ quale è omogeneo, quale dipende dalla temperatura e quale è tipico dei laser a gas.
+e Derive the optical gain coefficient g in terms of the inversion N_2 − N_1 and of the lineshape width. Explain the three broadening mechanisms of the lineshape (Doppler, collisional, natural damping) and say which one is homogeneous, which one depends on the temperature and which one is typical of gas lasers.
+- Definizione, con dx/dt = c/n. || Definition, with dx/dt = c/n.
+= g = \f{1}{N_{ph}} \f{dN_{ph}}{dx} = \f{n}{c} \f{1}{N_{ph}} \f{dN_{ph}}{dt}
+- dN_{ph}/dt = (N_2 − N_1)B_{21}ρ, con ρ = hν_0N_{ph}/∆ν. || dN_{ph}/dt = (N_2 − N_1)B_{21}ρ, with ρ = hν_0N_{ph}/∆ν.
+= g(ν_0) = (N_2 − N_1) B_{21} \f{hν_0 n}{∆ν c}
+- g ∝ inversione, g ∝ 1/∆ν; se g < α nessuna amplificazione netta. || g ∝ inversion, g ∝ 1/∆ν; if g < α no net amplification.
+- Doppler: disomogeneo, laser a gas, dipende da T. || Doppler: inhomogeneous, gas lasers, depends on T.
+- Collisionale: omogeneo, urti con i fononi che cambiano la fase, dipende da T. || Collisional: homogeneous, collisions with phonons change the phase, depends on T.
+- Naturale: Heisenberg ∆E ∆t ≳ ℏ, indipendente da T; vita più lunga → riga più stretta. || Natural: Heisenberg ∆E ∆t ≳ ℏ, independent of T; longer lifetime → narrower line.
+@N9.49|9.4.2
+i Descrivi la cavità Fabry–Pérot di un laser edge-emitting. Ricava le lunghezze d’onda risonanti e la condizione di soglia dal guadagno di giro G = R_1R_2e^{(g−α)2L}, spiegando ogni termine. Calcola g_{th}, il numero del modo a 900 nm e la spaziatura per L = 250 µm, n = 3,6, R_1R_2 = e^{−1} e α = 20 cm^{−1}.
+e Describe the Fabry–Pérot cavity of an edge-emitting laser. Derive the resonant wavelengths and the threshold condition from the round-trip gain G = R_1R_2e^{(g−α)2L}, giving the meaning of every term. Compute g_{th}, the number of the mode at 900 nm and the mode spacing for L = 250 µm, n = 3.6, R_1R_2 = e^{−1} and α = 20 cm^{−1}.
+- Mezzo con guadagno fra due specchi (es. R_1 = 100 %, R_2 = 80 %: esce il 20 %). || Gain medium between two mirrors (e.g. R_1 = 100 %, R_2 = 80 %: 20 % comes out).
+- Interferenza costruttiva L = mλ/2n → λ_m = 2nL/m; la curva di guadagno sceglie i modi. || Constructive interference L = mλ/2n → λ_m = 2nL/m; the gain curve selects the modes.
+- g = guadagno da emissione stimolata; α = perdite interne, senza specchi (quelli sono in R_1R_2). || g = gain from stimulated emission; α = internal losses, without mirrors (those are in R_1R_2).
+= G_{th} = 1 ⇒ g_{th} = α + \f{1}{2L} ln\f{1}{R_1R_2}
+- Numeri: 2L = 0,05 cm → 20 cm^{−1} → g_{th} = 40 cm^{−1}. || Numbers: 2L = 0.05 cm → 20 cm^{−1} → g_{th} = 40 cm^{−1}.
+- 2nL = 1,8 × 10^6 nm → m = 2000; ∆λ ≃ λ^2/2nL = 0,45 nm. || 2nL = 1.8 × 10^6 nm → m = 2000; ∆λ ≃ λ^2/2nL = 0.45 nm.
+@N9.50|9.5
+i Spiega le caratteristiche L–I e I–V di un diodo laser. Che cosa succede a inversione n, guadagno g e potenza in uscita per I < I_{TH} e per I > I_{TH}? Perché il guadagno resta bloccato alla soglia? Che forma ha la I–V ideale e quella misurata sopra soglia?
+e Explain the L–I and I–V characteristics of a laser diode. What happens to the population inversion n, to the gain g and to the output power for I < I_{TH} and for I > I_{TH}? Why does the gain remain clamped at threshold? What is the shape of the ideal and of the measured I–V above threshold?
+- I < I_{TH}: n < n_{th}, g < g_{th}, “modo LED”: luce spontanea, n cresce con I. || I < I_{TH}: n < n_{th}, g < g_{th}, “LED mode”: spontaneous light, n grows with I.
+- I > I_{TH}: n = n_{th}, g = g_{th}. || I > I_{TH}: n = n_{th}, g = g_{th}.
+- Clamping: n e g salgono un attimo oltre, i fotoni crescono, la stimolata (processo più veloce) li riporta alla soglia, come in un oscillatore elettronico. || Clamping: n and g rise briefly above, photons grow, stimulated emission (the fastest process) brings them back to threshold, as in an electronic oscillator.
+- La corrente in più diventa fotoni: P_{OPT} ∝ J − J_{TH}; spettro stretto, λ_m = 2nL/m. || The extra current becomes photons: P_{OPT} ∝ J − J_{TH}; narrow spectrum, λ_m = 2nL/m.
+- I–V ideale verticale: n = n_{th} fissa i quasi-livelli di Fermi e quindi V. || Ideal I–V vertical: n = n_{th} fixes the quasi-Fermi levels and hence V.
+- Misurata: non verticale, per la resistenza serie di contatti e strati. || Measured: not vertical, because of the series resistance of contacts and layers.
+@N9.51|9.9
+i Ricava I_{TH} e P_{OPT} di un diodo laser nell’approssimazione a tratti. Scrivi il bilancio fra elettroni iniettati e che ricombinano, trova I_{TH}, la densità di fotoni sopra soglia e la potenza in uscita, e discuti la dipendenza da volume attivo e temperatura (T_0).
+e Derive I_{TH} and P_{OPT} of a laser diode with the piecewise (rate-equation) approximation. Write the balance between injected and recombining electrons, find I_{TH}, the photon density above threshold and the output power, and discuss the dependence on the active volume and on temperature (T_0).
+= \f{I}{qdLW} = \f{n}{τ_{sp}} + CN_{ph}n
+- Soglia: N_{ph} ≃ 0. || Threshold: N_{ph} ≃ 0.
+= I_{TH} ≃ q \f{n_{th}}{τ_{sp}} dLW
+- Sopra soglia, a regime: perdite di fotoni = emissione stimolata → n_{th} = 1/(Cτ_{ph}). || Above threshold, at steady state: photon losses = stimulated emission → n_{th} = 1/(Cτ_{ph}).
+= \f{I − I_{TH}}{qdLW} = \f{N_{ph}}{τ_{ph}} ⇒ N_{ph} = τ_{ph} \f{J − J_{TH}}{qd}
+- Fattore 1/2 (specchio 2), energia hc/λ, frazione (1 − R), volume per unità di lunghezza dW, velocità c/n. || Factor 1/2 (mirror 2), energy hc/λ, fraction (1 − R), volume per unit length dW, velocity c/n.
+= P_{OPT} = \f{hc^2τ_{ph}W(1 − R)}{2qnλ} (J − J_{TH})
+- I_{TH} piccola ⇐ dLW piccolo e T bassa. I_{TH}(T) = I_{TH}(300 K)e^{(T−300)/T_0}: T_0 grande = meglio. || Small I_{TH} ⇐ small dLW and low T. I_{TH}(T) = I_{TH}(300 K)e^{(T−300)/T_0}: large T_0 = better.
+@N9.52|9.7
+i Confronta i laser a omogiunzione e a doppia eterostruttura e introduci il fattore di confinamento. Descrivi la struttura SCH con buche quantiche e la differenza fra laser gain-guided e index-guided. Perché l’eterostruttura riduce la corrente di soglia?
+e Compare homojunction and double-heterostructure lasers and introduce the confinement factor. Describe the SCH structure with quantum wells and the difference between gain-guided and index-guided lasers. Why does the heterostructure reduce the threshold current?
+- Omogiunzione: inversione solo su d ≃ L_{diff}, ∆n ≃ 0,5 % → luce persa, Γ ≪ 1, I_{TH} alta. || Homojunction: inversion only over d ≃ L_{diff}, ∆n ≃ 0.5 % → light lost, Γ ≪ 1, high I_{TH}.
+- DH: n_{GaAs} > n_{AlGaAs} confina i fotoni (∆n ≃ 5 %); E_{g,GaAs} < E_{g,AlGaAs} confina i portatori ed evita il riassorbimento. || DH: n_{GaAs} > n_{AlGaAs} confines photons (∆n ≃ 5 %); E_{g,GaAs} < E_{g,AlGaAs} confines carriers and avoids reabsorption.
+= Γ = \f{V}{V_P} < 1
+- I_{TH} ∝ dLW: d_{het} < d_{homo} e Γ maggiore → meno volume da invertire e meno fotoni persi. || I_{TH} ∝ dLW: d_{het} < d_{homo} and larger Γ → less volume to invert and fewer photons lost.
+- SCH: buche troppo sottili per guidare la luce → guida d’onda attorno (ottico) + buche (elettrico). || SCH: wells too thin to guide light → surrounding waveguide (optical) + wells (electrical).
+- Gain-guided: contatto a striscia, nessun confinamento laterale. Index-guided: discontinuità laterali di indice. || Gain-guided: stripe contact, no lateral confinement. Index-guided: lateral index discontinuities.
+@N9.53|9.11
+i Descrivi la risposta nel tempo e la modulazione di un diodo laser. Ricava il tempo di vita del fotone e calcolalo per n = 3,5, α_{TOT} = 50 cm^{−1}. Confronta modulazione diretta ed esterna, spiega le oscillazioni di rilassamento e il mode hopping con la temperatura.
+e Describe the time response and the modulation of a laser diode. Derive the photon lifetime and compute it for n = 3.5, α_{TOT} = 50 cm^{−1}. Compare direct and external modulation, explain relaxation oscillations and explain mode hopping with temperature.
+= t_r ≃ 2.2τ, BW = \f{0.35}{t_r}
+- Laser τ_{st} ≃ 1 ns → 159 MHz; LED τ_{sp} ≃ 10 ns → 15,9 MHz. || Laser τ_{st} ≃ 1 ns → 159 MHz; LED τ_{sp} ≃ 10 ns → 15.9 MHz.
+- Un giro: R_1R_2e^{−2αL} = e^{−2α_{TOT}L}; con x = ct/n il decadimento è e^{−t/τ_{ph}}. || One round trip: R_1R_2e^{−2αL} = e^{−2α_{TOT}L}; with x = ct/n the decay is e^{−t/τ_{ph}}.
+= τ_{ph} = \f{n}{c α_{TOT}}
+- Numeri: 3,5/(3 × 10^8 · 5000) ≃ 2,3 ps. || Numbers: 3.5/(3 × 10^8 · 5000) ≃ 2.3 ps.
+- Diretta: banda limitata da t_r (max ∼ 3,5 GHz) + deriva in frequenza. Esterna: laser a regime + modulatore, ∼ 10 GHz. || Direct: bandwidth limited by t_r (max ∼ 3.5 GHz) + frequency drift. External: laser at steady state + modulator, ∼ 10 GHz.
+- Oscillazioni: n sale a n_{th}, il primo lampo la porta sotto, si ripete smorzandosi → limita la frequenza massima. || Oscillations: n rises to n_{th}, the first burst takes it below, it repeats with damping → limits the maximum frequency.
+- Mode hopping: T ↑ → λ_0 ↑ a salti, perché cambia il modo più amplificato. || Mode hopping: T ↑ → λ_0 ↑ in jumps, because the most amplified mode changes.

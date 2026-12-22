@@ -1,0 +1,3782 @@
+{
+ "H8.1": {
+  "id": "H8.1",
+  "sec": "8.3",
+  "why": "Φ_{v} = 683 · V (555) · 0.010 = 6.83 lm.",
+  "q": "A monochromatic LED at 555 nm emits 10 mW. Its luminous flux is:",
+  "o": [
+   "683 lm",
+   "6.83 lm",
+   "68.3 lm",
+   "0.683 lm"
+  ],
+  "a": 1
+ },
+ "H8.2": {
+  "id": "H8.2",
+  "sec": "8.3",
+  "why": "Flux = K_{m}Φ_{e}V : V (530) ≃ 0.86, V (450) ≃ 0.04. The cones do respond to blue; K_{m} is a constant; blue photons are in fact more energetic.",
+  "q": "Why, for the same optical power, does a green LED (530 nm) give more lumens than a blue one (450 nm)?",
+  "o": [
+   "green has more energetic photons",
+   "V (530 nm) ≫ V (450 nm)",
+   "the cones do not respond to blue",
+   "K_{m} depends on the colour"
+  ],
+  "a": 1
+ },
+ "H8.3": {
+  "id": "H8.3",
+  "sec": "8.3",
+  "why": "E = I/d^{2} = 100/4 = 25 lux.",
+  "q": "An isotropic source of 100 cd illuminates a surface normal to the rays at 2 m. The illuminance is:",
+  "o": [
+   "25 lux",
+   "50 lux",
+   "200 lux",
+   "400 lux"
+  ],
+  "a": 0
+ },
+ "H8.4": {
+  "id": "H8.4",
+  "sec": "8.3, §8.7",
+  "why": "The 4π geometry (LED at the centre) works for every LED; the 2π one only for LEDs without backward emission.",
+  "q": "Which integrating-sphere geometry is suitable for LEDs that emit backwards?",
+  "o": [
+   "2π",
+   "4π",
+   "both",
+   "neither"
+  ],
+  "a": 1
+ },
+ "H8.5": {
+  "id": "H8.5",
+  "sec": "8.4",
+  "why": "In the x, y diagram the MacAdam ellipses (regions of indistinguishable colours) have very different sizes; in u^{′}, v^{′} they are more uniform.",
+  "q": "The u^{′}, v^{′} diagram is preferred to the x, y diagram because:",
+  "o": [
+   "it is simpler to compute",
+   "the geometric distance is approximately proportional to the perceived colour difference",
+   "it also represents the brightness",
+   "the MacAdam ellipses are larger"
+  ],
+  "a": 1
+ },
+ "H8.6": {
+  "id": "H8.6",
+  "sec": "8.5",
+  "why": "",
+  "q": "The CCT of a source is:",
+  "o": [
+   "the temperature of the filament",
+   "the temperature of the Planckian radiator closest to the source in the u, v diagram",
+   "the temperature of the junction",
+   "the peak of the spectrum"
+  ],
+  "a": 1
+ },
+ "H8.7": {
+  "id": "H8.7",
+  "sec": "8.6",
+  "why": "[§8.6] √ √",
+  "q": "Which CRI value is expected for a phosphor-converted white LED?",
+  "o": [
+   "100",
+   "70–90",
+   "30",
+   "0"
+  ],
+  "a": 1
+ },
+ "H8.8": {
+  "id": "H8.8",
+  "sec": "8.4",
+  "why": "x = 0.4/1.0 = 0.40, y = 0.40 (and z = 0.20). ∆u^{′}v^{′} = 0.03^{2} + 0.02^{2} = 0.0013 ≃ 0.036.",
+  "open": 1,
+  "q": "Compute x and y of a source with X = 0.4, Y = 0.4, Z = 0.2, and ∆u^{′}v^{′} if a second point has (u^{′}, v^{′}) = (0.25, 0.52) and the first has (0.22, 0.50)."
+ },
+ "H8.9": {
+  "id": "H8.9",
+  "sec": "8.6",
+  "why": "See §8.6: the same CCT only means that the white point lies close to the same point of the Planckian locus; the CRI depends on the shape of the spectrum (gaps in the red or in the green, narrow RGB peaks reduce the R_{i}). A continuous spectrum (incandescent lamp) has R_{a} = 100, a three-line RGB source has a much lower CRI at the same CCT. Procedure: measure the spectrum, find the CCT, choose the reference illuminant of the same CCT, compute for each _{1} P R of the 8 samples the colour shift ∆E_{i}, R_{i} = 100 − 4.6∆E_{i}, R_{a} =_{8 i}.",
+  "open": 1,
+  "q": "Describe the procedure to compute the CRI and explain why two sources with the same CCT can have a very different CRI."
+ },
+ "H8.10": {
+  "id": "H8.10",
+  "sec": "8.3, §8.7",
+  "why": "Integrating sphere (4π or 2π) plus a calibrated spectroradiometer: one measures R Φ_{e,λ} and computes Φ_{v} = K_{m} Φ_{e,λ}V (λ)dλ. V (λ) is needed because the lumen measures the light perceived by the photopic eye, not the power.",
+  "open": 1,
+  "q": "Explain how the luminous flux of a LED is measured and why the function V (λ) is used."
+ },
+ "HM.1": {
+  "id": "HM.1",
+  "sec": "9.4.2",
+  "why": "g_{th} = γ +_{2}^{1}_{L} ln_{R1}^{1}_{R2} = 10 +_{2·0}^{2}_{.05} = 30 cm^{−1}.",
+  "q": "Fabry–Pérot laser, L = 500 µm, R_{1} = R_{2} = e^{−1} ≃ 0.37, internal losses γ = 10 cm^{−1}. The threshold gain is:",
+  "o": [
+   "10 cm^{−1}",
+   "20 cm^{−1}",
+   "30 cm^{−1}",
+   "40 cm^{−1}"
+  ],
+  "a": 2
+ },
+ "HM.2": {
+  "id": "HM.2",
+  "sec": "9.4.2, §9.5",
+  "why": "Gain clamping.",
+  "q": "Above threshold, at steady state:",
+  "o": [
+   "the carrier density keeps growing with the current",
+   "the gain stays clamped at g_{th} and the additional current becomes photons",
+   "spontaneous emission dominates",
+   "the gain is lower than the losses"
+  ],
+  "a": 1
+ },
+ "HM.3": {
+  "id": "HM.3",
+  "sec": "12.10",
+  "why": "∆V_{oc} =^{kB}_{q}^{T} ln X = 26 mV · 4.6 ≃ 120 mV.",
+  "q": "A solar cell is concentrated X = 100 times in low injection. V_{oc} increases by about:",
+  "o": [
+   "26 mV",
+   "60 mV",
+   "120 mV",
+   "a factor 100"
+  ],
+  "a": 2
+ },
+ "HM.4": {
+  "id": "HM.4",
+  "sec": "12.6",
+  "why": "dV_{oc}/dT ≃−2.2 mV/^{◦}C, P_{MP} ≃−0.5 %/^{◦}C.",
+  "q": "Increasing the temperature of a Si solar cell:",
+  "o": [
+   "V_{oc} and P_{MP} increase",
+   "V_{oc} decreases a lot, I_{sc} increases slightly, P_{MP} decreases",
+   "I_{sc} decreases a lot",
+   "the fill factor does not change"
+  ],
+  "a": 1
+ },
+ "HM.5": {
+  "id": "HM.5",
+  "sec": "9.2",
+  "why": "At equilibrium N_{2} < N_{1}; amplification requires population inversion; A_{21}/B_{21} = 8πhν^{3}/c^{3}; g_{1}B_{12} = g_{2}B_{21}.",
+  "q": "In a two-level system at thermal equilibrium:",
+  "o": [
+   "R_{st,2→1}/R_{st,1→2} = N_{2}/N_{1} < 1, so absorption prevails",
+   "stimulated emission always prevails",
+   "A_{21}/B_{21} is independent of ν",
+   "B_{12}̸ = B_{21} even when g_{1} = g_{2}"
+  ],
+  "a": 0
+ },
+ "HM.6": {
+  "id": "HM.6",
+  "sec": "9.11",
+  "why": "t_{r} = 2.2 ns ⇒ 159 MHz; 22 ns ⇒ 16 MHz.",
+  "q": "A laser with τ_{st} ≃ 1 ns versus a LED with τ_{sp} ≃ 10 ns. The bandwidths (BW = 0.35/t_{r}, t_{r} ≃ 2.2τ) are about:",
+  "o": [
+   "160 MHz and 16 MHz",
+   "1.6 GHz and 160 MHz",
+   "16 MHz and 160 MHz",
+   "equal"
+  ],
+  "a": 0
+ },
+ "HM.7": {
+  "id": "HM.7",
+  "sec": "10.1.2",
+  "why": "V_{P} ∝ h^{2}.",
+  "q": "In a MESFET, doubling the channel thickness h (same doping) changes V_{P} = qN_{D}h^{2}/2ε by:",
+  "o": [
+   "×2",
+   "×4",
+   "×1/2",
+   "nothing"
+  ],
+  "a": 1
+ },
+ "HM.8": {
+  "id": "HM.8",
+  "sec": "10.4.1",
+  "why": "",
+  "q": "In a MODFET the undoped AlGaAs spacer:",
+  "o": [
+   "supplies the electrons of the 2-DEG",
+   "separates the ionized donors from the channel, reducing the impurity scattering",
+   "is the channel",
+   "is needed for the spontaneous polarization"
+  ],
+  "a": 1
+ },
+ "HM.9": {
+  "id": "HM.9",
+  "sec": "11.3",
+  "why": "Shockley–Ramo: the two carriers together travel the whole gap once.",
+  "q": "An electron–hole pair is generated inside a photoconductor between the contacts. The total charge in the external circuit is:",
+  "o": [
+   "2q",
+   "q",
+   "q/2",
+   "it depends on where the pair is generated"
+  ],
+  "a": 1
+ },
+ "HM.10": {
+  "id": "HM.10",
+  "sec": "11.4.1",
+  "why": "R_{λ} = η λ[µm]/1.24 = 0.8 A/W.",
+  "q": "A photodiode has η_{EQE} = 0.8 at λ = 1.24 µm. Its responsivity is:",
+  "o": [
+   "0.4 A/W",
+   "0.8 A/W",
+   "1.0 A/W",
+   "1.24 A/W 4"
+  ],
+  "a": 1
+ },
+ "HM.11": {
+  "id": "HM.11",
+  "sec": "9.4–9.10",
+  "why": "Round trip: P_{f} = P_{i}R_{1}R_{2}e^{2(g−α)L} = P_{i} ⇒ g_{th} = α +_{2}^{1}_{L} ln_{R1}^{1}_{R2} . Balance (per unit volume, SRH and Auger neglected):_{qdLW}^{I} =_{τ}^{n}_{sp} + CN_{ph}n. Threshold (N_{ph} ≃ 0): I_{TH} = qdLW n_{th}/τ_{sp2}. Above threshold n = n_{th} = 1/(Cτ_{ph}) and N_{ph} = τ_{ph}(J − J_{TH})/(qd); P_{OPT} = (J − J_{TH})^{hc τph}_{2qnλ}^{W(1−R)}. Temperature: T ↑⇒ I_{TH} = I_{TH,300}e^{(T−300)/T0} ↑ and P_{OPT} ↓; λ_{0} ↑ with discontinuous jumps (mode hopping) because the gain curve moves faster than the modes. [§9.4–9.10] \u0010 \u0011 \u0010 \u0011",
+  "open": 1,
+  "q": "Laser diode: from the round trip in a Fabry–Pérot cavity derive the threshold gain. Write the balance equation, the threshold current, the photon density and the optical power above threshold. How do I_{TH} and the emission wavelength change with temperature?"
+ },
+ "HM.12": {
+  "id": "HM.12",
+  "sec": "12.3–12.6",
+  "why": "I = I_{PH} − I_{0} e^{qV/kBT} − 1 ; I_{sc} ≃ I_{PH} = qAG(L_{n} + L_{p}); V_{oc} =^{kB}_{q}^{T} ln^{IP H}_{I0} + 1 ; FF =^{VMP}_{Voc}^{ I}_{I}^{MP}_{sc} ; η = V_{oc}I_{sc}FF/P_{in}. R_{s}: FF^{′} = FF (1 − r_{s}), V_{oc} not affected; R_{SH}: FF^{′} = FF (1−1/r_{sh}), I_{sc} not affected (FF worsens when R_{SH} decreases); r = R/R_{CH}, R_{CH} = V_{MP} /I_{MP} . Temperature: T ↑⇒ n_{i} ↑⇒ I_{0} ↑⇒ V_{oc} ↓ (≃−2.2 mV/^{◦}C), I_{sc} slightly ↑, P_{MP} ≃−0.5 %/^{◦}C.",
+  "open": 1,
+  "q": "Solar cell: write the I–V equation, derive I_{sc} and V_{oc}, define FF and PCE. Discuss the effect of R_{s}, R_{SH} and temperature, with the formulas."
+ },
+ "S1.1": {
+  "id": "S1.1",
+  "sec": "8.3",
+  "why": "Φ_{v} = 683 · 0.86 · 0.020 ≃ 11.7 lm; I_{v} = Φ_{v}/4π ≃ 11.7/12.6 ≃ 0.93 cd (not 12: that is the flux in lm).",
+  "q": "An isotropic green LED (530 nm, V = 0.86) emits 20 mW. Its luminous intensity is about:",
+  "o": [
+   "12 cd",
+   "0.07 cd",
+   "147 cd",
+   "0.9 cd"
+  ],
+  "a": 3
+ },
+ "S1.2": {
+  "id": "S1.2",
+  "sec": "8.5–8.6",
+  "why": "R_{i} = 100 − 4.6∆E_{i}: R_{a} = 95 means ∆E ≃ 1, R_{a} = 65 means ∆E ≃ 7.6. The CCT only locates the white point.",
+  "q": "Two white LEDs have the same CCT (4000 K); LED A has R_{a} = 95, LED B has R_{a} = 65. The most correct statement is:",
+  "o": [
+   "B must have a different CCT from A",
+   "the spectrum of B differs more from the reference, so its samples shift more",
+   "A has a larger luminous flux",
+   "B has a higher junction temperature"
+  ],
+  "a": 1
+ },
+ "S1.3": {
+  "id": "S1.3",
+  "sec": "9.2",
+  "why": "A_{21}/B_{21} = 8πhν^{3}/c^{3} ∝ ν^{3} ∝ λ^{−3}, so 2^{3} = 8: spontaneous emission becomes relatively more important at short wavelength.",
+  "q": "The wavelength of a laser transition is halved. At the same ρ(ν) the ratio A_{21}/B_{21} becomes:",
+  "o": [
+   "2 times larger",
+   "2 times smaller",
+   "8 times larger",
+   "unchanged"
+  ],
+  "a": 2
+ },
+ "S1.4": {
+  "id": "S1.4",
+  "sec": "9.4.2",
+  "why": "_{2}^{1}_{L} ln_{R1}^{1}_{R2} =_{0.08 cm}^{2.4} = 30 cm^{−1}, g_{th} = 10 + 30 = 40 cm^{−1}.",
+  "q": "A Fabry–Pérot laser has L = 400 µm, R_{1} = R_{2} = 0.3 (ln_{0}^{1}_{.3} ≃ 1.2) and internal losses α = 10 cm^{−1}. The threshold gain is:",
+  "o": [
+   "40 cm^{−1}",
+   "30 cm^{−1}",
+   "70 cm^{−1}",
+   "22 cm^{−1}"
+  ],
+  "a": 0
+ },
+ "S1.5": {
+  "id": "S1.5",
+  "sec": "9.9",
+  "why": "I_{TH} = 20 e^{30/100} = 20 · 1.35 = 27 mA. [§9.9] n 3.5 −12 s.",
+  "q": "A laser has I_{TH} = 20 mA at 300 K and T_{0} = 100 K. At 330 K (e^{0.3} ≃ 1.35) the threshold current is about:",
+  "o": [
+   "20 mA",
+   "27 mA",
+   "15 mA",
+   "54 mA"
+  ],
+  "a": 1
+ },
+ "S1.6": {
+  "id": "S1.6",
+  "sec": "9.11.1",
+  "why": "τ_{ph} =_{cαT OT} =_{3×108·3500} = 3.3 × 10 [§9.11.1] h i h i",
+  "q": "A laser has n = 3.5 and total loss coefficient α_{TOT} = 35 cm^{−1}. Its photon lifetime is about:",
+  "o": [
+   "3.3 ps",
+   "33 ps",
+   "0.33 ps",
+   "3.3 ns"
+  ],
+  "a": 0
+ },
+ "S1.7": {
+  "id": "S1.7",
+  "sec": "10.1.2",
+  "why": "V_{DS,SAT} = V_{GS}−V_{bi}+V_{P} = −1+4 = 3 V; I^{SAT} = g_{0}^{V}_{3}^{P} − 1 +_{3}√^{2·}_{V}^{1}_{P} = 12^{4}_{3} − 1 +_{3}^{1} = 12 ·^{2}_{3} = 8 mA.",
+  "q": "A MESFET has V_{P} = 4 V, g_{0} = 12 mS and is biased with V_{bi} − V_{GS} = 1 V. The saturation drain voltage and current are:",
+  "o": [
+   "5 V and 8 mA",
+   "3 V and 16 mA",
+   "4 V and 4 mA",
+   "3 V and 8 mA"
+  ],
+  "a": 3
+ },
+ "S1.8": {
+  "id": "S1.8",
+  "sec": "10.5.1",
+  "why": "n_{s} =^{QNETπ dAlGaN}_{qD}^{−ε(φs−∆EC/q)} with D = ∆d + d_{AlGaN} → d_{AlGaN}.",
+  "q": "In an AlGaN/GaN HEMT, for a very thick AlGaN barrier (d_{AlGaN} →∞) the sheet density of the 2-DEG tends to:",
+  "o": [
+   "zero",
+   "N_{D}, the donor density of the barrier",
+   "Q^{NET}_{π} /q, the value that compensates the net polarization charge",
+   "εV_{G}/(qD)"
+  ],
+  "a": 2
+ },
+ "S1.9": {
+  "id": "S1.9",
+  "sec": "11.4.1",
+  "why": "R = ηλ[nm]/1240 = 0.5 · 800/1240 = 0.32 A/W.",
+  "q": "A photodiode has η_{EQE} = 0.5 at λ = 800 nm. The responsivity is about:",
+  "o": [
+   "0.5 A/W",
+   "0.64 A/W",
+   "0.32 A/W",
+   "0.16 A/W"
+  ],
+  "a": 2
+ },
+ "S1.10": {
+  "id": "S1.10",
+  "sec": "11.1",
+  "why": "αw = 2 × 10^{3} · 10^{−3} = 2; 1 − e^{−2} ≃ 0.86.",
+  "q": "A semiconductor has α = 2 × 10^{3} cm^{−1} at 900 nm. The fraction of the (non-reflected) photons absorbed in a 10 µm layer is about:",
+  "o": [
+   "63 %",
+   "98 %",
+   "14 %",
+   "86 %"
+  ],
+  "a": 3
+ },
+ "S1.11": {
+  "id": "S1.11",
+  "sec": "11.2",
+  "why": "∆n = Gτ_{n} and I_{PH} = qµ_{n}Gτ_{n}(V/ℓ)A.",
+  "q": "In a photoconductor at low injection the generation rate is doubled and the minority-carrier lifetime is halved. The photocurrent (I_{PH} ∝ Gτ_{n} at fixed bias) is:",
+  "o": [
+   "unchanged",
+   "doubled",
+   "halved",
+   "four times larger"
+  ],
+  "a": 0
+ },
+ "S1.12": {
+  "id": "S1.12",
+  "sec": "12.4",
+  "why": "P_{MP} = 8 · 0.6 · 0.75 = 3.6 W; P_{in} = 0.1 · 200 = 20 W; η = 3.6/20.",
+  "q": "A solar cell of area 200 cm^{2} has I_{sc} = 8 A, V_{oc} = 0.6 V, FF = 0.75 and is illuminated with 100 mW/cm^{2}. The efficiency is:",
+  "o": [
+   "24 %",
+   "18 %",
+   "4.8 %",
+   "1.8 %"
+  ],
+  "a": 1
+ },
+ "S1.13": {
+  "id": "S1.13",
+  "sec": "12.5.1",
+  "why": "FF^{′} = FF (1 − r_{s}), r_{s} = 8/80 = 0.1.",
+  "q": "A cell has R_{CH} = 80 mΩ. A solder joint adds a series resistance of 8 mW. The fill factor decreases (relative change) by about:",
+  "o": [
+   "1 %",
+   "10 %",
+   "0.1 %",
+   "80 %"
+  ],
+  "a": 1
+ },
+ "S1.14": {
+  "id": "S1.14",
+  "sec": "12.9",
+  "why": "Current matching: the series current is limited by the cell that generates less.",
+  "q": "A 2T tandem cell has a top cell generating 20 mA/cm^{2} and a bottom cell generating 15 mA/cm^{2}. The current density of the series connection is about:",
+  "o": [
+   "17.5 mA/cm^{2}",
+   "35 mA/cm^{2}",
+   "20 mA/cm^{2}",
+   "15 mA/cm^{2}"
+  ],
+  "a": 3
+ },
+ "S1.15": {
+  "id": "S1.15",
+  "sec": "12.10",
+  "why": "d = λ/(4n_{ARC}) = 500/8 = 62.5 nm.",
+  "q": "A quarter-wave antireflection coating with n_{ARC} = 2.0 is designed for 500 nm. Its thickness is:",
+  "o": [
+   "62.5 nm",
+   "125 nm",
+   "250 nm",
+   "31 nm"
+  ],
+  "a": 0
+ },
+ "S1.16": {
+  "id": "S1.16",
+  "sec": "9.2, §9.4.2, §9.11.1",
+  "why": "(a) Spontaneous emission R_{sp} = N_{2}A_{21}; stimulated absorption R_{st,1→2} = N_{1}B_{12}ρ; stimulated emission R_{st,2→1} = N_{2}B_{21}ρ. At equilibrium N_{1}B_{12}ρ = N_{2}B_{21}ρ + N_{2}A_{21}, N_{1}/N_{2} = (g_{1}/g_{2})e^{hν/kT} ; comparison with Planck’s ρ(ν) =^{8πhν}_{c3}^{3}_{ehν/kT}^{1}_{−1} gives_{B}^{A21}_{21} =^{8πhν}_{c3}^{3} and g_{1}B_{12} = g_{2}B_{21}. For g_{1} = g_{2}, R_{st,2→1}/R_{st,1→2} = N_{2}/N_{1}: amplification needs N_{2} > N_{1}, impossible at thermal equilibrium. (b) After a round trip P_{f} = P_{i}R_{1}R_{2}e^{(g−α)2L}, threshold at G = 1: g_{th} = α+_{2}^{1}_{L} ln_{R1}^{1}_{R2} . (c) 2L = 0.1 cm:_{2}^{1}_{L} ln e^{2} = 20 cm^{−1}, g_{th} = α_{TOT} = 30 cm^{−1}; τ_{ph} =_{cαT OT}^{n} =_{3×10}^{3}_{8}^{.5}_{·3000} ≃ 3.9 ps; ∆λ =_{2}^{λ}_{nL}^{2} =^{7}_{3}^{.}_{.}^{2}_{5}^{×}_{×}^{10}_{10}^{5}_{6}^{ nm}_{nm}^{2} ≃ 0.21 nm.",
+  "open": 1,
+  "q": "Laser diode. (a) Define the three light–matter processes and derive A_{21}/B_{21} and g_{1}B_{12} = g_{2}B_{21}; explain why population inversion is needed. (b) Derive the threshold gain of a Fabry–Pérot cavity. (c) Compute g_{th}, the photon lifetime and the mode spacing at 850 nm for L = 500 µm, n = 3.5, R_{1}R_{2} = e^{−2}, α = 10 cm^{−1}."
+ },
+ "S1.17": {
+  "id": "S1.17",
+  "sec": "10.3–10.4.4",
+  "why": "(a) In WBG semiconductors a high current needs a high n, hence heavy doping, hence low µ (ionized-impurity scattering), and ∆E_{d}, ∆E_{a} cannot both be small. In a MODFET the channel (undoped GaAs) is separated from the donor layer (n^{+}-AlGaAs) by an undoped AlGaAs spacer; electrons fall into the lower-gap material and are trapped in a triangular quantum well (2-DEG, a few nm). Advantages: high µ (no impurity scattering), no freeze-out at low T , superior channel materials, density set by ∆E_{C}. Problems: moderate charge; a wrong doping creates a parasitic channel in the AlGaAs (hence the ω-doping of a ∼ 1 nm layer). (b) N_{D} = n_{m} + n_{s}; with the drops V_{1} =^{qn}_{ε}^{m} d^{′}, V_{2} =^{qn}_{ε}^{s} d_{s}, V_{∆d} =^{qn}_{ε}^{s} ∆d and −V_{G} + φ_{B} − V_{1} + V_{2} −^{∆E}_{q}^{C} + V_{∆d} = 0: n_{s}(V_{G}) =^{qNDd′+ε(VG}_{qD}^{−φB+∆EC/q)}, D = d + ∆d; n_{s}(V_{P} ) = 0 ⇒ V_{P} = φ_{B} −^{∆E}_{q}^{C} −^{qN}_{ε}^{Dd′} . (c) Gate term zero: n_{s} = N_{D}d^{′}/D = N_{D}/2 = 2 × 10^{12} cm^{−2} (lever rule: half of the charge on the gate, half in the 2-DEG). ∆n_{s} = C_{G}∆V_{G}/q = 3.2 × 10^{−7} · 0.25/1.6 × 10^{−19} = 5 × 10^{11} cm^{−2}.",
+  "open": 1,
+  "q": "MODFET. (a) Why is modulation doping introduced for wide-bandgap semiconductors? Describe the structure (donor layer, spacer, channel), the 2-DEG and the advantages and problems. (b) Derive n_{s}(V_{G}) of the ω-doped structure and the pinch-off voltage. (c) With N_{D} = 4 × 10^{12} cm^{−2}, d^{′} = D/2 and V_{G} = φ_{B} − ∆E_{C}/q, what is n_{s}? With C_{G} = 3.2 × 10^{−7} F/cm^{2}, what is ∆n_{s} for ∆V_{G} = 0.25 V?"
+ },
+ "S1.18": {
+  "id": "S1.18",
+  "sec": "11.2–11.6",
+  "why": "(a) σ = q[µ_{n}(n_{0} + ∆n) + µ_{p}(p_{0} + ∆n)], ∆σ = q(µ_{n} + µ_{p})∆n; at steady state ∆n = Gτ_{n} so I_{PH} = q(µ_{n} + µ_{p})Gτ_{n }^{V}_{ℓ} A. η_{EQE} =_{POP T}^{IP H}_{ /hν}^{/q} (collected electrons/incident photons); η_{IQE} = photogenerated electrons/absorbed photons. (b) With E = V/L, i_{e} = qv_{e}/L for t < t_{e}, i_{h} = qv_{h}/L for t < t_{h}, t_{e} = (L − ℓ)/v_{e}, t_{h} = ℓ/v_{h}: Q =_{L}^{q} [(L − ℓ) + ℓ] = q (not 2q). (c) Reversebiased pn junction, I = I_{0}(e^{qV/kBT} − 1) − I_{PH}, I_{PH} = qAG(L_{n} + L_{p}); R_{λ} =^{qλη}_{hc}^{EQE} , a straight line for η = const; at short λ the light is absorbed at the surface, at long λ deeper than L_{n}+W_{SCR}+L_{p}: dead zones. The pin (intrinsic layer) widens the high-field region, so higher responsivity and lower capacitance εA/W ; the APD (n^{+}–p–π–p^{+}) multiplies the carriers by impact ionization in the p layer (η_{EQE} > 1).",
+  "open": 1,
+  "q": "Photodetectors. (a) Derive the photoconductivity and the photocurrent of a photoconductor, and define EQE and IQE. (b) Derive with the Shockley–Ramo argument the charge collected for one absorbed photon. (c) Describe the pn photodiode, its responsivity and dead zones, and say how the pin and the APD improve it."
+ },
+ "S2.1": {
+  "id": "S2.1",
+  "sec": "8.3",
+  "why": "Φ_{v} = 683 · 0.38 · 0.050 ≃ 13 lm.",
+  "q": "A red LED emits 50 mW at 620 nm, where V = 0.38. Its luminous flux is about:",
+  "o": [
+   "130 lm",
+   "1.3 lm",
+   "13 lm",
+   "26 lm"
+  ],
+  "a": 2
+ },
+ "S2.2": {
+  "id": "S2.2",
+  "sec": "8.4",
+  "why": "The Planckian locus is a curve inside the diagram; white is in the centre.",
+  "q": "In the CIE 1931 diagram, the curved boundary of the horseshoe corresponds to:",
+  "o": [
+   "the blackbody radiators of increasing temperature",
+   "the white points of the standard illuminants",
+   "the monochromatic (spectral) colours, while the straight line closing the diagram (line of purples) corresponds to mixtures of red and violet that are not spectral",
+   "the colours with the largest luminance"
+  ],
+  "a": 2
+ },
+ "S2.3": {
+  "id": "S2.3",
+  "sec": "9.4.1",
+  "why": "g(ν_{0}) = (N_{2} − N_{1})B_{21}^{hν}_{∆ν c}^{0n} ∝ 1/∆ν.",
+  "q": "A laser medium has the same inversion N_{2} − N_{1} but its lineshape width ∆ν doubles. The peak gain g(ν_{0}):",
+  "o": [
+   "is halved",
+   "is doubled",
+   "is unchanged",
+   "becomes negative"
+  ],
+  "a": 0
+ },
+ "S2.4": {
+  "id": "S2.4",
+  "sec": "9.9",
+  "why": "I_{TH} =^{n}_{τsp}^{th} q dLW ∝ L. (In practice n_{th} also decreases with L, since g_{th} decreases.)",
+  "q": "A laser with L = 300 µm has I_{TH} = 15 mA. A new device has L = 600 µm and the same W and d. Assuming the same n_{th} and τ_{sp} (piecewise approximation), its threshold current is:",
+  "o": [
+   "15 mA",
+   "7.5 mA",
+   "60 mA",
+   "30 mA"
+  ],
+  "a": 3
+ },
+ "S2.5": {
+  "id": "S2.5",
+  "sec": "9.9",
+  "why": "P_{OPT} ∝ (I − I_{TH}): (3 − 1)/(2 − 1) = 2.",
+  "q": "A laser emits P_{0} at I = 2I_{TH}. In the piecewise approximation, at I = 3I_{TH} it emits:",
+  "o": [
+   "1.5P_{0}",
+   "2P_{0}",
+   "3P_{0}",
+   "P_{0}/2"
+  ],
+  "a": 1
+ },
+ "S2.6": {
+  "id": "S2.6",
+  "sec": "9.11",
+  "why": "t_{r} = 2.2 · 0.25 = 0.55 ns; BW = 0.35/0.55 ns = 0.64 GHz.",
+  "q": "A laser with τ_{st} = 0.25 ns is directly modulated. Using t_{r} ≃ 2.2τ and BW = 0.35/t_{r}, the bandwidth is about:",
+  "o": [
+   "640 MHz",
+   "64 MHz",
+   "6.4 GHz",
+   "320 MHz"
+  ],
+  "a": 0
+ },
+ "S2.7": {
+  "id": "S2.7",
+  "sec": "10.1.4",
+  "why": "JFoM = v_{s}E_{crit}/2π: (2 · 2)/(1 · 0.3) = 13.3.",
+  "q": "Material A has v_{s} = 2 × 10^{7} cm/s and E_{crit} = 2 MV/cm; material B has v_{s} = 1 × 10^{7} cm/s and E_{crit} = 0.3 MV/cm. The ratio of the Johnson figures of merit A/B is about:",
+  "o": [
+   "6.7",
+   "2",
+   "13",
+   "67"
+  ],
+  "a": 2
+ },
+ "S2.8": {
+  "id": "S2.8",
+  "sec": "10.4.3",
+  "why": "The gate term vanishes, n_{s} = N_{D}d^{′}/D = N_{D}/4 (lever rule).",
+  "q": "In a MODFET with sheet donor density N_{D} = 4 × 10^{12} cm^{−2}, d^{′} = D/4 and V_{G} = φ_{B} − ∆E_{C}/q, the 2-DEG density is:",
+  "o": [
+   "2 × 10^{12} cm^{−2}",
+   "1 × 10^{12} cm^{−2}",
+   "3 × 10^{12} cm^{−2}",
+   "4 × 10^{12} cm^{−2}"
+  ],
+  "a": 1
+ },
+ "S2.9": {
+  "id": "S2.9",
+  "sec": "11.5",
+  "why": "C = εA/W = 1.06 × 10^{−12} · 10^{−2}/10^{−3} = 1.06 × 10^{−11} F.",
+  "q": "A pin photodiode has area 1 mm^{2}, intrinsic layer thickness 10 µm and ε = 1.06×10^{−12} F/cm. Its junction capacitance is about:",
+  "o": [
+   "100 pF",
+   "1 pF",
+   "1 nF",
+   "10 pF"
+  ],
+  "a": 3
+ },
+ "S2.10": {
+  "id": "S2.10",
+  "sec": "11.2",
+  "why": "Absorbed fraction = 1 − 0.10 − 0.05 = 0.85; η_{EQE} = η_{IQE} · 0.85 = 0.765.",
+  "q": "A photodetector has η_{IQE} = 0.9, a reflectivity of 10 % and transmits 5 % of the incident photons. (IQE refers to the absorbed photons.) Its EQE is about:",
+  "o": [
+   "0.9",
+   "0.85",
+   "0.68",
+   "0.77"
+  ],
+  "a": 3
+ },
+ "S2.11": {
+  "id": "S2.11",
+  "sec": "11.3",
+  "why": "Q =_{L}^{q} [(L − ℓ) + ℓ] = q for any ℓ.",
+  "q": "In the Shockley–Ramo picture, if the photon is absorbed very close to one of the contacts:",
+  "o": [
+   "the collected charge is 2q",
+   "the collected charge is still q",
+   "the collected charge is almost zero",
+   "the pulse is shorter than for absorption in the middle, with charge q/2"
+  ],
+  "a": 1
+ },
+ "S2.12": {
+  "id": "S2.12",
+  "sec": "12.6",
+  "why": "∆V_{oc} = −2.2 · 30 = −66 mV; ∆P_{MP} /P_{MP} = −0.5 · 30 = −15 %.",
+  "q": "A Si solar cell has V_{oc} = 0.62 V at 25^{◦}C. At 55^{◦}C, using the handbook values for Si, the open-circuit voltage and the maximum power change to about:",
+  "o": [
+   "V_{oc} ≃ 0.69 V and P_{MP} higher by 15 %",
+   "V_{oc} ≃ 0.55 V and P_{MP} higher by 15 %",
+   "V_{oc} ≃ 0.55 V and P_{MP} lower by about 15 %",
+   "V_{oc} ≃ 0.62 V and P_{MP} unchanged"
+  ],
+  "a": 2
+ },
+ "S2.13": {
+  "id": "S2.13",
+  "sec": "12.5.1",
+  "why": "r_{sh} = 50; FF^{′} = 0.8(1 − 1/50) = 0.784.",
+  "q": "A cell has FF = 0.8, R_{CH} = 0.1 Ωand R_{SH} = 5 Ω(series resistance negligible). The fill factor becomes about:",
+  "o": [
+   "0.78",
+   "0.72",
+   "0.4",
+   "0.8"
+  ],
+  "a": 0
+ },
+ "S2.14": {
+  "id": "S2.14",
+  "sec": "12.10",
+  "why": "^{kB}_{q}^{T} ln 1000 = 26 mV · 6.9 ≃ 180 mV. [§12.10] \u0010 \u0011_{2}",
+  "q": "A cell operated at X = 1000 suns in low injection has, with respect to one sun, a short-circuit current density larger by ≃ 1000 and an open-circuit voltage larger by about:",
+  "o": [
+   "60 mV",
+   "180 mV",
+   "26 V",
+   "18 mV"
+  ],
+  "a": 1
+ },
+ "S2.15": {
+  "id": "S2.15",
+  "sec": "12.10",
+  "why": "R =^{1}_{1+3}^{−3.}_{.}^{5}_{5} = (2.5/4.5)^{2} = 0.31.",
+  "q": "The reflectivity of a bare air–silicon interface (n_{s} = 3.5) at normal incidence is about:",
+  "o": [
+   "31 %",
+   "56 %",
+   "11 %",
+   "3 %"
+  ],
+  "a": 0
+ },
+ "S2.16": {
+  "id": "S2.16",
+  "sec": "9.9–9.10",
+  "why": "(a)_{qdLW}^{I} =_{τ}^{n}_{sp} + CN_{ph}n (SRH and Auger neglected); at threshold N_{ph} ≃ 0: I_{TH} =^{n}_{τsp}^{th} q dLW : a small volume and a low temperature reduce it. (b) Above threshold n = n_{th} and N_{ph}/τ_{ph} = CN_{ph}n_{th} ⇒ n_{th} = 1/(Cτ_{ph}); then^{I}_{qdLW}^{−IT H} =^{N}_{τph}^{ph} , i.e. N_{ph} = τ_{ph}^{J−}_{qd}^{JT H} . Half of the photons_{2} go to mirror 2, each has energy hc/λ and a fraction 1 − R exits: P_{OPT} = (J − J_{TH})^{hc τph}_{2qnλ}^{W(1−R)} (valid piecewise, P = 0 at threshold). (c) T ↑: carrier diffusion, SRH and escape increase, so I_{TH} ↑ and P_{OPT} ↓; I_{TH}(T ) = I_{TH}(300)e^{(T−300)/T0} = 10 e^{1} ≃ 27 mA. (d) T ↑⇒ E_{0} ↓, λ_{0} ↑, but discontinuously: the gain curve moves to longer wavelengths and at some point another cavity mode λ_{m} = 2nL/m becomes the most amplified.",
+  "open": 1,
+  "q": "Laser diode threshold current and output power. (a) Write the balance between the injected and the recombining electrons per unit volume and derive I_{TH}. (b) Derive the photon density and the optical power above threshold. (c) Discuss the dependence on temperature (T_{0}) and compute I_{TH} at 350 K for I_{TH}(300) = 10 mA, T_{0} = 50 K. (d) Explain mode hopping."
+ },
+ "S2.17": {
+  "id": "S2.17",
+  "sec": "10.1.1–10.1.4",
+  "why": "(a) The gate voltage (reverse-biased Schottky contact) changes the depth of the depleted region and so the conducting thickness h − W (x); ohmic regime for small V_{DS} (resistor, more negative V_{GS} gives a larger depletion), saturation for V_{DS} > V_{DS,SAT} (pinch-off at the drain end). (b) Hypotheses: v = µE with constant µ, gradual channel approxiq mation. I_{D} = qN_{D}Z(h − W (x))µ_{n }^{dV} , W (x) =^{2ε(V (x)−VGS+Vbi)}, integrate from 0 to L: \u001a^{dx qN}\u001b^{D} h i_{2} I_{D} = g_{0} V_{DS} −^{2}_{1/2} (V_{DS} − V_{GS} + V_{bi})^{3/2} − (V_{bi} − V_{GS})^{3/2} with g_{0} =^{qND}_{L}^{µnZh}, V_{P} =^{qN}_{2}^{D}_{ε}^{h} ; ^{3V}P \u0014_{3/2} \u0015 pinch-off W (L) = h: V_{DS,SAT} = V_{GS} − V_{bi} + V_{P} , I_{DS}^{SAT} = g_{0}^{V}_{3}^{P} − (V_{bi} − V_{GS}) +^{2(Vbi−V}_{1}^{GS}_{/2}^{)} . p^{3VP} (c) g_{m} = ∂I_{D}/∂V_{GS}, g_{m,sat} = g_{0}[1 − (V_{bi} − V_{GS})/V_{P} ]; f_{T} =_{2πt}^{1}_{tr} , t_{tr} = L/v_{s} = 5 × 10^{−5} cm/1 × 10^{7} cm/s = 5 ps, f_{T} = 1/(2π · 5 ps) ≃ 32 GHz. JFoM = f_{T} V_{max} = v_{s}E_{crit}/2π is independent of the geometry: 32 GHz · 20 V = 640 GHz V; with f_{T} = 64 GHz the same material allows only V_{max} = 640/64 = 10 V (trade-off between high frequency and high power).",
+  "open": 1,
+  "q": "MESFET. (a) Describe the operating principle and the two regimes. (b) Derive I_{D}(V_{DS}) in the gradual channel approximation, stating the hypotheses, and obtain V_{P} , V_{DS,SAT} , I_{DS}^{SAT} . (c) Define g_{m} and f_{T} ; compute f_{T} for L = 0.5 µm and v_{s} = 1 × 10^{7} cm/s (π ≃ 3.14); a device of a given material has f_{T} = 32 GHz and V_{max} = 20 V: compute its JFoM and the V_{max} that a device of the same material with f_{T} = 64 GHz can sustain."
+ },
+ "S2.18": {
+  "id": "S2.18",
+  "sec": "12.5–12.5.1",
+  "why": "(a) I_{PH} generator, diode, R_{SH} in parallel, R_{s} in series: I = I_{PH} − h i I_{0} e^{q(V +IRs)/kBT} − 1 −^{V +}_{RSH}^{IRs} . R_{s}: resistance of the semiconductor and especially of the contacts; R_{SH}: leakage across the cell (edges, defects, imperfect laser edge isolation). (b) V_{oc} is not affected by R_{s} (I = 0), I_{sc} is not affected by R_{s} unless it is large; I_{sc} is not affected by R_{SH} (V = 0) but V_{oc} is (part of the current flows in R_{SH}); both reduce FF and P_{MP} . (c) P_{MP}^{′} ≃ P_{MP} − R_{s}I_{MP}^{2} = P_{MP} (1 − R_{s}/R_{CH}), R_{CH} = V_{MP} /I_{MP} ; and P_{MP}^{′} ≃ P_{MP} − V_{MP}^{2} /R_{SH} = P_{MP} (1 − R_{CH}/R_{SH}), with V_{oc}, I_{sc} unchanged. (d) R_{CH} = 0.5/5 = 100 mΩ; r_{s} = 0.15, r_{sh} = 50; FF^{′} = 0.8 · 0.85 = 0.68 (only R_{s}) and FF^{′} = 0.8 · (1 − 0.02) = 0.784 (only R_{SH}).",
+  "open": 1,
+  "q": "Solar cell with parasitic resistances. (a) Write the equivalent circuit and the I–V equation; explain the origin of R_{s} and R_{SH}. (b) Show how they affect I_{sc}, V_{oc}, FF. (c) Derive FF^{′} = FF (1 − r_{s}) and FF^{′} = FF (1 − 1/r_{sh}). (d) A cell has V_{MP} = 0.5 V, I_{MP} = 5 A, FF = 0.8, R_{s} = 15 mΩ, R_{SH} = 5 Ω: compute R_{CH}, r_{s}, r_{sh}, the new FF if only R_{s} acts and if only R_{SH} acts."
+ },
+ "S3.1": {
+  "id": "S3.1",
+  "sec": "8.3",
+  "why": "E = I/d^{2} = 100/9 ≃ 11 lux.",
+  "q": "An isotropic source of 100 cd is placed 3 m from a surface perpendicular to the rays. The illuminance is about:",
+  "o": [
+   "33 lux",
+   "300 lux",
+   "1.1 lux",
+   "11 lux"
+  ],
+  "a": 3
+ },
+ "S3.2": {
+  "id": "S3.2",
+  "sec": "8.5",
+  "why": "Planck’s law and Wien’s displacement: T ↑⇒ peak towards the blue; the CCT of a blackbody is its temperature.",
+  "q": "Comparing blackbodies at 3000 K and 6000 K:",
+  "o": [
+   "the first has a higher CCT and is bluer",
+   "the two have the same CCT but different CRI",
+   "the first has a lower CCT and a redder spectrum",
+   "the second has a lower radiance in the blue c^{3}"
+  ],
+  "a": 2
+ },
+ "S3.3": {
+  "id": "S3.3",
+  "sec": "9.2",
+  "why": "Stimulated emission is proportional to ρ, spontaneous emission is not.",
+  "q": "For g_{1} = g_{2}, the ratio R_{st,2→1}/R_{sp,2→1} = (ν). If the radiation energy density ρ(ν) at 3 ρ 8πhν the transition frequency doubles (same ν), the ratio:",
+  "o": [
+   "is halved",
+   "is multiplied by 8",
+   "doubles",
+   "does not change"
+  ],
+  "a": 2
+ },
+ "S3.4": {
+  "id": "S3.4",
+  "sec": "9.4.2",
+  "why": "_{2}^{1}_{L} ln_{R1}^{1}_{R2} =_{0.}^{0}_{06 cm}^{.36} = 6 cm^{−1}; g_{th} = 14 + 6 = 20 cm^{−1}.",
+  "q": "A laser has R_{1} = 1, R_{2} = 0.7 (ln_{0}^{1}_{.7} ≃ 0.36), L = 300 µm and α = 14 cm^{−1}. The threshold gain is:",
+  "o": [
+   "14.4 cm^{−1}",
+   "6 cm^{−1}",
+   "34 cm^{−1}",
+   "20 cm^{−1}"
+  ],
+  "a": 3
+ },
+ "S3.5": {
+  "id": "S3.5",
+  "sec": "9.9",
+  "why": "∆T = T_{0}, so the factor is e: 12 · 2.7 = 32 mA.",
+  "q": "A laser has T_{0} = 80 K and I_{TH} = 12 mA at 300 K. At 380 K (e ≃ 2.7) the threshold current is about:",
+  "o": [
+   "32 mA",
+   "19 mA",
+   "12 mA",
+   "97 mA"
+  ],
+  "a": 0
+ },
+ "S3.6": {
+  "id": "S3.6",
+  "sec": "9.6",
+  "why": "Γ = V/V_{P} = 30/300 = 0.1.",
+  "q": "In an SCH laser three quantum wells of 10 nm each form the active region, and the optical waveguide has an effective thickness of 300 nm (same lateral extension). The confinement factor is about:",
+  "o": [
+   "90 %",
+   "10 %",
+   "1 %",
+   "30 %"
+  ],
+  "a": 1
+ },
+ "S3.7": {
+  "id": "S3.7",
+  "sec": "10.6.1",
+  "why": "µεE_{crit}^{3} :_{1400}^{900} ·_{11}^{10}_{.7} · 10^{3} ≃ 0.64 · 0.85 · 1000 ≃ 550.",
+  "q": "SiC has E_{crit} = 3 MV/cm, µ = 900 cm^{2}/Vs, ε = 10ε_{0}; Si has E_{crit} = 0.3 MV/cm, µ = 1400 cm^{2}/Vs, ε = 11.7ε_{0}. The ratio of the Baliga figures of merit SiC/Si is about:",
+  "o": [
+   "55",
+   "550",
+   "5500",
+   "1.5"
+  ],
+  "a": 1
+ },
+ "S3.8": {
+  "id": "S3.8",
+  "sec": "10.5",
+  "why": "d_{crit} = E_{G}/(qE_{π}) = 3.4/(2 × 10^{6} V/cm) = 1.7 × 10^{−6} cm.",
+  "q": "GaN has E_{G} = 3.4 eV. If the polarization field is E_{π} = 2 MV/cm, the critical thickness for the screening of the polarization dipole is:",
+  "o": [
+   "1.7 nm",
+   "170 nm",
+   "6.8 nm",
+   "17 nm"
+  ],
+  "a": 3
+ },
+ "S3.9": {
+  "id": "S3.9",
+  "sec": "11.4.1",
+  "why": "λ_{c} = 1240/0.75 = 1653 nm.",
+  "q": "A photodiode has an energy gap E_{G} = 0.75 eV. Its cut-off wavelength is about:",
+  "o": [
+   "1.65 µm",
+   "0.93 µm",
+   "3.3 µm",
+   "0.55 µm"
+  ],
+  "a": 0
+ },
+ "S3.10": {
+  "id": "S3.10",
+  "sec": "11.6",
+  "why": "",
+  "q": "In an avalanche photodiode with structure n^{+}–p–π–p^{+}, the multiplication of the carriers occurs:",
+  "o": [
+   "in the π layer, where the field is almost zero",
+   "in the p^{+} contact layer, next to the metal",
+   "in the p layer next to the n^{+}, where the field is high",
+   "in the n^{+} region, where there are no electrons"
+  ],
+  "a": 2
+ },
+ "S3.11": {
+  "id": "S3.11",
+  "sec": "11.7",
+  "why": "[§11.7] √",
+  "q": "Which statement on image sensors is correct?",
+  "o": [
+   "CCD pixels are photodiodes, each read individually by 3 transistors",
+   "CMOS sensors use MOS capacitors that shift the charge along the chip",
+   "a CCD shifts charge under MOS gates, a CMOS pixel reads a photodiode with transistors",
+   "CCD and CMOS sensors use exactly the same readout"
+  ],
+  "a": 2
+ },
+ "S3.12": {
+  "id": "S3.12",
+  "sec": "12.3.1",
+  "why": "L ∝ τ. (The approximation holds for cells thick enough to collect all the generated carriers.)",
+  "q": "In a solar cell, the minority carrier lifetime is multiplied by 4 (same mobility, G and area). Using I_{sc} ≃ qAG(L_{n} + L_{p}) the short-circuit current becomes: √",
+  "o": [
+   "twice as large, because L = Dτ doubles",
+   "four times larger",
+   "unchanged",
+   "sixteen times larger"
+  ],
+  "a": 0
+ },
+ "S3.13": {
+  "id": "S3.13",
+  "sec": "12.5.1",
+  "why": "R_{CH} = V_{MP} /I_{MP} = 0.55/5.5 = 0.1 Ω; the load should be equal to R_{CH}.",
+  "q": "A cell has V_{MP} = 0.55 V and I_{MP} = 5.5 A. The characteristic resistance R_{CH} and the load for maximum power transfer are:",
+  "o": [
+   "10 mW",
+   "1 Ω",
+   "3 mW",
+   "100 mW"
+  ],
+  "a": 3
+ },
+ "S3.14": {
+  "id": "S3.14",
+  "sec": "12.9",
+  "why": "The series current is min(10, 20) = 10 mA/cm^{2} and V = 1.0 + 0.5 = 1.5 V: P = 15 mW/cm^{2} (a 4T arrangement with perfect splitting would give 1.0 · 10 + 0.5 · 20 = 20 mW/cm^{2}).",
+  "q": "A 2T tandem has V_{1} = 1.0 V, J_{1} = 10 mA/cm^{2} for the top cell and V_{2} = 0.5 V, J_{2} = 20 mA/cm^{2} for the bottom one (the same FF already included). The maximum power density of the series connection is:",
+  "o": [
+   "20 mW/cm^{2}",
+   "15 mW/cm^{2}",
+   "30 mW/cm^{2}",
+   "25 mW/cm^{2}"
+  ],
+  "a": 1
+ },
+ "S3.15": {
+  "id": "S3.15",
+  "sec": "12.10",
+  "why": "[§12.10] R",
+  "q": "Concentrators working in high injection are mainly useful because:",
+  "o": [
+   "they allow a much smaller cell area, hence a lower cost",
+   "the efficiency increases linearly with X",
+   "they eliminate the series resistance of the contacts",
+   "they decrease the temperature of the cell under concentration"
+  ],
+  "a": 0
+ },
+ "S3.16": {
+  "id": "S3.16",
+  "sec": "8.3–8.6",
+  "why": "(a) Φ_{v} = K_{m} Φ_{e,λ}V (λ)dλ (lm), K_{m} = 683 lm/W; I_{v} = dΦ_{v}/dΩ(cd = lm/sr); E_{v} = dΦ_{v}/dA (lux = lm/m^{2}); 1 cd = a 555 nm source emitting 1/683 W/sr. V (λ) (photopic, peak 555 nm) weights the power with the response of the eye, so that the lumen measures perceived light. (b) Φ_{v} = 683 (0.004 · 0.04 + 0.006 · 0.86 + 0.005 · 0.38) = 683 (0.00016 + 0.00516 + 0.0019) = 683 × 0.00722 ≃ 4.9 lm; Φ_{e} = 15 mW; efficacy = 4.9/0.015 ≃ 330 lm/W. (c) X, Y, Z are the integrals of the spectrum with the colour matching functions (¯y = V ); x = X/(X + Y + Z), y = Y/(X + Y + Z): here x = 0.3, y = 0.2 (z = 0.5). The horseshoe boundary holds the spectral colours, the line of purples closes it, white is in the centre; mixtures lie on segments joining the sources. MacAdam ellipses (regions of indistinguishable colours) are small in the blue and large in the green, so distances in x, y do not match perceived differences; in u^{′}, v^{′} (u^{′} =_{−2x+12}^{4x}_{y+3}, v^{′} =_{−2x+12}^{9y}_{y+3}) ∆u^{′}v^{′} is roughly proportional to the perceived difference. (d) CCT: temperature of the Planckian radiator nearest to the source in the u, v diagram. CRI: compare the shift ∆E_{i} of 8 samples under the test source and under a reference of the same CCT, R_{i} = 100 − 4.6∆E_{i}, _{1} P R R_{a} =_{8 i} (100 for incandescent and daylight, 70–90 for phosphor LEDs).",
+  "open": 1,
+  "q": "Photometry and colorimetry. (a) Define luminous flux, luminous intensity, illuminance with their units and the candela; why is V (λ) needed? (b) A source emits 4 mW at 450 nm (V = 0.04), 6 mW at 530 nm (V = 0.86) and 5 mW at 620 nm (V = 0.38): compute the luminous flux and the efficacy. (c) Explain the CIE x, y diagram, MacAdam ellipses and the u^{′}, v^{′} diagram; compute x, y for X = 0.3, Y = 0.2, Z = 0.5. (d) Define CCT and CRI."
+ },
+ "S3.17": {
+  "id": "S3.17",
+  "sec": "10.5–10.6.1",
+  "why": "(a) Wurtzite GaN/AlGaN: alternating layers form dipoles even without doping or bias. P_{SP} : always present, due to the difference of electronegativity between Ga and N, along [0001]; P_{PZ}: only in strained crystals (AlGaN on GaN: tensile strain), from the lattice constants. P = P_{SP} + P_{PZ}. A dipole ±Q_{π} is left at the two ends and is screened by ∓Q_{scr}: for d > d_{crit} = E_{G}/(qE_{π}) the valence band crosses E_{F} (holes accumulate at the surface); Q_{scr} = Q_{π} −^{εE}_{qd}^{G} → Q_{π}. In GaN there are always surface donors (N_{DD}^{+} = [1 − F_{D}(E_{DD})]N_{DD}, the screening charge comes from them once E_{DD} = E_{F} ). (b) Thin AlGaN on thick GaN: net polarization charge Q^{NET}_{π} = Q_{AlGaN} − Q_{GaN} > 0 must be_{NET}compensated by n_{s} (the 2-DEG forms “for free”); with E_{1} = E_{2} and the potential drops: n_{s} =^{Qπ dAlGaN}_{qD}^{−ε(φs−∆EC/q)}, D = ∆d + d_{AlGaN}; with the gate n_{s}(V_{G}) =^{QNETπ dAlGaN+ε}_{qD}^{[VG−(φB−∆EC/q)]}. (c) MODFET: 2-DEG from an added doped donor layer, bands bent by the dipole donor–2-DEG; polar FET: electrons from surface_{2} donors_{2} and bending due to the polarization charge. (d) V_{br} =^{1}_{2}E_{crit}W_{D}, R_{D} ∝_{µN}^{WD}_{D} ∝_{µεE}^{WD}_{crit} ∝_{µεE}^{4Vbr}_{crit3} ; the Baliga FoM µεE_{crit}^{3} measures how good the material is to lower R_{on} for a given V_{br}; GaN has a high E_{crit} (cubed) and the 2-DEG a very high µ, so R_{on} is competitive with Si for a much larger V_{br}.",
+  "open": 1,
+  "q": "Polar FET and power devices. (a) Explain spontaneous and piezoelectric polarization in III–N materials and why the polarization dipole is screened (critical thickness, nature of the screening charge). (b) Explain why a 2-DEG forms at the AlGaN/GaN interface without doping and give n_{s} with and without gate voltage. (c) Compare with the MODFET. (d) Derive the Baliga figure of merit from R_{on} = R_{CH} + R_{D} and explain why GaN is attractive for power switches."
+ },
+ "S3.18": {
+  "id": "S3.18",
+  "sec": "12.1–12.10",
+  "why": "(a) G(x) = N_{0}αe^{−αx}; CP = 1 in the SCR and decays as e^{−(x−xp)/Ln}, e^{−(xn−x)/Lp} \u0010 \u0011 R W_{k T I} outside; J_{L} = q_{0} G CP dx. (b) I = I_{PH} − I_{0}(e^{qV/kBT} − 1) = 0 ⇒ V_{oc} =^{B}_{q} ln^{P H}_{I0} + 1 . T ↑⇒ n_{i} ↑⇒ I_{0} ↑⇒ V_{oc} ↓ (Si: ≃−2.2 mV/^{◦}C, P_{MP} ≃−0.5 %/^{◦}C); a larger gap lowers I_{0} (V_{oc} ↑ almost linearly) but reduces J_{sc}. (c) Each photon with E_{ph} > E_{G} gives one charge at V = E_{G}/q; the Sun is a blackbody at T_{s}: η_{ULT} =^{hν}_{P}^{g}_{s}^{Qs} , zero for x_{g} → 0 and x_{g} →∞, with a maximum of ≃ 44 % at E_{G} ≃ 1.1 eV (Si, GaAs, CdTe); an upper limit; losses: photons below the gap and thermalization. (d) Tandem: the top cell has the larger gap; 4T: P_{MAX,4T} = qV_{1}N_{1} + qV_{2}N_{2}; 2T: P_{MAX,2T} = q(V_{1} + V_{2})N with matched currents; a p^{++}/n^{++} tunnel junction connects the two cells without blocking the current. Concentration X (low injection): J_{sc} ∝ X, ∆V_{oc} =^{kB}_{q}^{T} ln X = 26 mV · 4.6 ≃ 120 mV, power ∝ X ln X, efficiency ∝ ln X; in high injection radiative (n^{2}) and Auger (n^{3}) recombination reduce the efficiency, so concentrators are mainly used to reduce the area; heating (n_{i} ↑) and series resistance require careful design.",
+  "open": 1,
+  "q": "Solar cells: efficiency limits. (a) Define G(x), CP and J_{L}. (b) Derive V_{oc} and the effect of the temperature and of the gap. (c) Explain the Shockley–Queisser limit and the maximum. (d) Explain tandem cells (4T/2T, current matching, tunnel junction) and light concentration (low and high injection), computing ∆V_{oc} for X = 100."
+ },
+ "N8.1": {
+  "id": "N8.1",
+  "sec": "8.1",
+  "why": "The photopic curve defined by the CIE peaks at 555 nm and tends to zero below about 380 nm and above about 780 nm. 507 nm is the peak of the scotopic curve.",
+  "q": "The photopic eye sensitivity curve V (λ) has its maximum at:",
+  "o": [
+   "507 nm",
+   "555 nm (green-yellow)",
+   "450 nm (blue)",
+   "620 nm (red)"
+  ],
+  "a": 1
+ },
+ "N8.2": {
+  "id": "N8.2",
+  "sec": "8.1",
+  "why": "Cones (about 6 million per eye, three types sensitive to red, green and blue) sit at the centre of the retina and give colour vision in daylight; rods sit in the outer part, are more numerous and more sensitive, and mediate night vision without colour information.",
+  "q": "Which statement about cones and rods is correct?",
+  "o": [
+   "cones are responsible for night vision",
+   "there is a single type of cone, sensitive to green light",
+   "rods are located at the centre of the retina and cones in its outer part",
+   "rods are more numerous and more sensitive than cones"
+  ],
+  "a": 3
+ },
+ "N8.3": {
+  "id": "N8.3",
+  "sec": "8.1",
+  "why": "Photopic = daylight, high luminance, cones, curve V (λ); scotopic = low light, rods, curve V^{′}(λ) with peak near 507 nm, colour is lost; mesopic = intermediate.",
+  "q": "Photopic, mesopic and scotopic vision correspond, in this order, to luminances:",
+  "o": [
+   "> 10 cd/m^{2}, 0.1 cd/m^{2} to 10 cd/m^{2}, < 0.1 cd/m^{2}",
+   "< 0.1 cd/m^{2}, 0.1 cd/m^{2} to 10 cd/m^{2}, > 10 cd/m^{2}",
+   "> 1000 cd/m^{2}, 100 cd/m^{2} to 1000 cd/m^{2}, < 100 cd/m^{2}",
+   "the same luminance range, they differ only in the wavelength of the light"
+  ],
+  "a": 0
+ },
+ "N8.4": {
+  "id": "N8.4",
+  "sec": "8.1",
+  "why": "Rods dominate at low light; their curve V^{′}(λ) is shifted to shorter wavelengths (about 507 nm) with respect to the photopic one, and they carry no colour information.",
+  "q": "In scotopic vision (very low light level):",
+  "o": [
+   "vision is mediated by the cones, the sensitivity peaks at 555 nm and colours are preserved",
+   "vision is mediated by the rods, the sensitivity peaks at 555 nm and colours are preserved",
+   "vision is mediated by the rods, the sensitivity peaks near 507 nm and colours cannot be discriminated",
+   "vision is mediated by the ganglion cells, with maximum sensitivity at 650 nm"
+  ],
+  "a": 2
+ },
+ "N8.5": {
+  "id": "N8.5",
+  "sec": "8.3",
+  "why": "Φ_{v} = K_{m}Φ_{e}V (555) = 683 × 0.020 × 1 = 13.66 lm. At 555 nm 1 W corresponds to 683 lm (maximum efficacy).",
+  "q": "A monochromatic source at 555 nm emits 20 mW. Its luminous flux is (K_{m} = 683 lm/W):",
+  "o": [
+   "137 lm",
+   "1.37 lm",
+   "13.7 lm",
+   "683 lm"
+  ],
+  "a": 2
+ },
+ "N8.6": {
+  "id": "N8.6",
+  "sec": "8.3",
+  "why": "Φ_{v} = 683 × 0.04 × 0.010 = 0.27 lm: blue (and red) light, where V is small, contributes little to the lumens even if it carries power.",
+  "q": "A blue LED emits 10 mW at 450 nm, where V ≃ 0.04. Its luminous flux is about:",
+  "o": [
+   "0.27 lm",
+   "6.8 lm",
+   "27 lm",
+   "0.04 lm"
+  ],
+  "a": 0
+ },
+ "N8.7": {
+  "id": "N8.7",
+  "sec": "8.3",
+  "why": "I_{v} = Φ_{v}/Ωand a full sphere subtends 4π ≃ 12.6 sr, so Φ_{v} = 4π · 10 ≃ 126 lm (1 cd isotropic emits 4π ≃ 12.6 lm).",
+  "q": "An isotropic point source has a luminous intensity of 10 cd. Its total luminous flux is about:",
+  "o": [
+   "10 lm",
+   "31 lm",
+   "683 lm",
+   "126 lm"
+  ],
+  "a": 3
+ },
+ "N8.8": {
+  "id": "N8.8",
+  "sec": "8.3",
+  "why": "Definition of the candela: 1/683 W at 555 nm per steradian (cd = lm/sr).",
+  "q": "One candela is the luminous intensity of:",
+  "o": [
+   "a source emitting 1 W of any visible light in 1 sr",
+   "a monochromatic 555 nm source emitting 1/683 W in a solid angle of 1 sr",
+   "a monochromatic 555 nm source emitting 1/683 W in all directions",
+   "a source that gives 1 lm on a surface of 1 m^{2}"
+  ],
+  "a": 1
+ },
+ "N8.9": {
+  "id": "N8.9",
+  "sec": "8.3",
+  "why": "E_{v} = I_{v}/d^{2} = 50/25 = 2 lux.",
+  "q": "An isotropic source of 50 cd illuminates a surface perpendicular to the rays at a distance of 5 m. The illuminance is:",
+  "o": [
+   "2 lx",
+   "10 lx",
+   "250 lx",
+   "0.4 lx"
+  ],
+  "a": 0
+ },
+ "N8.10": {
+  "id": "N8.10",
+  "sec": "8.3",
+  "why": "E_{v} = I_{v}/d^{2}: inverse square law.",
+  "q": "The distance between a point source and a surface perpendicular to the rays is doubled. The illuminance becomes:",
+  "o": [
+   "one half",
+   "twice",
+   "one quarter",
+   "unchanged"
+  ],
+  "a": 2
+ },
+ "N8.11": {
+  "id": "N8.11",
+  "sec": "8.3",
+  "why": "Luminous flux Φ_{v}: lumen; luminous intensity I_{v} = dΦ_{v}/dΩ: cd = lm/sr; illuminance E_{v} = dΦ_{v}/dA: lux = lm/m^{2}.",
+  "q": "Which pairing of quantity and unit is correct?",
+  "o": [
+   "luminous intensity – lm/m^{2}",
+   "illuminance – lux = lm/m^{2}",
+   "luminous flux – cd",
+   "illuminance – cd/sr"
+  ],
+  "a": 1
+ },
+ "N8.12": {
+  "id": "N8.12",
+  "sec": "8.2",
+  "why": "Part of the blue light is converted into yellow by the phosphor; blue + yellow looks white. Blue LED + green and red phosphors, or UV LED + three phosphors, give better colour rendering but larger conversion losses.",
+  "q": "The most widespread way to produce white light with LEDs is:",
+  "o": [
+   "a UV LED with one red phosphor",
+   "mixing a red and an infrared LED",
+   "a green LED with a blue phosphor",
+   "a blue LED with a yellow phosphor"
+  ],
+  "a": 3
+ },
+ "N8.13": {
+  "id": "N8.13",
+  "sec": "8.2, §8.6",
+  "why": "Three narrow emission bands allow good colour control (white = R+G+B) but leave gaps in the spectrum, hence a low CRI.",
+  "q": "Compared with a phosphor-converted white LED, an RGB white source has:",
+  "o": [
+   "a higher CRI (90–100) because there is no phosphor",
+   "no possibility to change the colour",
+   "a continuous, broad spectrum",
+   "excellent colour tuning but a lower CRI (about 60–80)"
+  ],
+  "a": 3
+ },
+ "N8.14": {
+  "id": "N8.14",
+  "sec": "8.2",
+  "why": "CLC = phosphor deposited on the chip.",
+  "q": "In chip-level conversion (CLC) of ThinGaN LEDs:",
+  "o": [
+   "the chip converts the current directly into white light without phosphor",
+   "the phosphor is deposited directly on the chip",
+   "the colour is converted by the encapsulation lens",
+   "the LED chip is used as a colour sensor"
+  ],
+  "a": 1
+ },
+ "N8.15": {
+  "id": "N8.15",
+  "sec": "8.3",
+  "why": "The diffusing, highly reflective inner surface distributes the light uniformly; the shielded detector reads a signal proportional to Φ, compared with a standard source. The 2π geometry (LED on the wall) is recommended only for LEDs without backward emission. [§8.3] R",
+  "q": "In a 4π integrating-sphere measurement of a LED:",
+  "o": [
+   "the LED sits on the sphere wall and the detector looks directly at it",
+   "the inner wall is a mirror that sends all the light to the detector",
+   "the LED is at the centre and a baffle hides it from the detector",
+   "only the on-axis intensity is measured"
+  ],
+  "a": 2
+ },
+ "N8.16": {
+  "id": "N8.16",
+  "sec": "8.4",
+  "why": "y¯(λ) = V (λ), so Y = y S dλ¯ is proportional to the luminous flux.",
+  "q": "Which CIE tristimulus value is proportional to the luminance (luminous flux) of a source?",
+  "o": [
+   "Y",
+   "X",
+   "Z",
+   "X + Z"
+  ],
+  "a": 0
+ },
+ "N8.17": {
+  "id": "N8.17",
+  "sec": "8.4",
+  "why": "x = X/(X + Y + Z), y = Y/(X + Y + Z) with X + Y + Z = 1.0; z = 0.2.",
+  "q": "A source has X = 0.3, Y = 0.5, Z = 0.2. Its chromaticity coordinates (x, y) are:",
+  "o": [
+   "(0.30, 0.20)",
+   "(0.30, 0.50)",
+   "(0.60, 1.00)",
+   "(0.50, 0.20)"
+  ],
+  "a": 1
+ },
+ "N8.18": {
+  "id": "N8.18",
+  "sec": "8.4",
+  "why": "If X = Y = Z then x = y = z = 1/3: the white point of the equal-energy spectrum (CCT ≃ 5455 K).",
+  "q": "The point x = y = 1/3 of the CIE 1931 diagram corresponds to:",
+  "o": [
+   "the equal-energy source (X = Y = Z), white",
+   "monochromatic light at 555 nm",
+   "pure red",
+   "a point of the line of purples"
+  ],
+  "a": 0
+ },
+ "N8.19": {
+  "id": "N8.19",
+  "sec": "8.4",
+  "why": "Additive mixing gives points on the straight segment between the sources; three sources (R, G, B) give the triangle of reproducible colours (gamut).",
+  "q": "Mixing two light sources of different colours, the chromaticity of the mixture lies:",
+  "o": [
+   "on the curved boundary of the horseshoe, whatever the sources",
+   "outside the segment, farther from white than both sources",
+   "always at x = y = 1/3, whatever the sources",
+   "on the segment joining the two chromaticity points"
+  ],
+  "a": 3
+ },
+ "N8.20": {
+  "id": "N8.20",
+  "sec": "8.4",
+  "why": "Since the ellipses are not circles of constant size, the geometric distance in x, y is not proportional to the perceived colour difference: this is why the u^{′}, v^{′} diagram was introduced. [§8.4] p √",
+  "q": "MacAdam ellipses are:",
+  "o": [
+   "regions of indistinguishable colours, large in the blue and small in the green region",
+   "curves of constant CCT",
+   "regions of indistinguishable colours, small in the blue and large in the green",
+   "the boundary of the gamut of an RGB display"
+  ],
+  "a": 2
+ },
+ "N8.21": {
+  "id": "N8.21",
+  "sec": "8.4",
+  "why": "∆u^{′}v^{′} = (0.03)^{2} + (0.04)^{2} = 0.0025 = 0.05.",
+  "q": "Two sources have (u^{′}, v^{′}) = (0.20, 0.46) and (0.23, 0.50). The colour difference ∆u^{′}v^{′} is:",
+  "o": [
+   "0.07",
+   "0.01",
+   "0.05",
+   "0.25 _{′} 4x_{′}"
+  ],
+  "a": 2
+ },
+ "N8.22": {
+  "id": "N8.22",
+  "sec": "8.4",
+  "why": "u^{′} =_{−2/}^{4}_{3+4+3}^{/3} =_{19}^{4/}_{/}^{3}_{3} =_{19}^{4} ≃ 0.21 (and v^{′} = 9/19 ≃ 0.47).",
+  "q": "With u = , the equal-energy source (x = y = 1/3) has u equal to: −2x + 12y + 3",
+  "o": [
+   "0.33",
+   "9/19 ≃ 0.47",
+   "0.67",
+   "4/19 ≃ 0.21"
+  ],
+  "a": 3
+ },
+ "N8.23": {
+  "id": "N8.23",
+  "sec": "8.5",
+  "why": "Planck’s law: the radiance grows over the whole spectrum and the peak shifts to shorter wavelengths (Wien). At 3000 K the visible spectrum is rich in red, at 6000 K it is about flat.",
+  "q": "When the temperature of a blackbody increases:",
+  "o": [
+   "the radiance increases and the peak moves towards the blue",
+   "the peak moves towards the red as the radiance increases",
+   "the radiance decreases at long wavelengths and the peak is fixed",
+   "the spectrum does not change, only the total power changes"
+  ],
+  "a": 0
+ },
+ "N8.24": {
+  "id": "N8.24",
+  "sec": "8.5",
+  "why": "T ≃ 5523 K. Outside the atmosphere (AM0) the spectrum is close to the blackbody one; at sea level absorption bands of O_{3} (UV), O_{2}, H_{2}O and CO_{2} (IR) appear.",
+  "q": "The Sun can be approximated by a blackbody at about:",
+  "o": [
+   "3000 K",
+   "5500 K",
+   "10 000 K",
+   "800 K"
+  ],
+  "a": 1
+ },
+ "N8.25": {
+  "id": "N8.25",
+  "sec": "8.5",
+  "why": "It is defined for white sources close to the Planckian locus (calculated range 950 K– 50 000 K). In the u, v diagram the isotherms are perpendicular to the locus; in the x, y diagram they all meet in one point.",
+  "q": "The correlated colour temperature (CCT) of a source is:",
+  "o": [
+   "the temperature of the filament or of the junction of the source",
+   "the temperature of the Planckian radiator closest in colour to the source",
+   "the temperature corresponding to the peak wavelength of the spectrum",
+   "the temperature of the phosphor layer of the LED"
+  ],
+  "a": 1
+ },
+ "N8.26": {
+  "id": "N8.26",
+  "sec": "8.5",
+  "why": "A = incandescent lamp, D50/D55/D65 = daylight (D65 ≃ 6500 K), E = equal energy (≃ 5455 K). Typical white scales: 2700 K warm, 4500 K neutral, 6500 K daylight.",
+  "q": "Which pairing of reference illuminant and colour temperature is correct?",
+  "o": [
+   "A ≃ 6500 K (daylight); D65 ≃ 2856 K (incandescent lamp)",
+   "E (equal energy) ≃ 2856 K",
+   "D65 ≃ 2700 K (warm white)",
+   "A ≃ 2856 K (incandescent lamp); D65 ≃ 6500 K (daylight)"
+  ],
+  "a": 3
+ },
+ "N8.27": {
+  "id": "N8.27",
+  "sec": "8.6",
+  "why": "Procedure: measure the spectrum, compute the CCT, choose the reference (blackbody or daylight) with the same CCT, compute the colour shift ∆E_{i} of samples R1–R8, then R_{i} = _{1} P R 100 − 4.6∆E_{i} and R_{a} =_{8 i}.",
+  "q": "The colour rendering index (CRI):",
+  "o": [
+   "compares a test source with a reference of the same CCT using eight colour samples",
+   "compares any test source with D65, whatever its CCT and its spectrum",
+   "uses three samples, one red, one green and one blue",
+   "depends only on the CCT and not on the shape of the spectrum"
+  ],
+  "a": 0
+ },
+ "N8.28": {
+  "id": "N8.28",
+  "sec": "8.6",
+  "why": "R_{a} = 100 − 4.6 × 2.0 = 90.8 ≃ 91.",
+  "q": "Under a test lamp the eight CRI samples have a mean colour shift ∆E = 2.0. With R_{i} = 100 − 4.6∆E_{i}, the general index R_{a} is about:",
+  "o": [
+   "9",
+   "95",
+   "91",
+   "77"
+  ],
+  "a": 2
+ },
+ "N8.29": {
+  "id": "N8.29",
+  "sec": "8.6",
+  "why": "A continuous spectrum like blackbody/daylight renders colours as the reference does (R_{a} = 100); phosphor LEDs have gaps (70–90); RGB LEDs have three narrow bands (60–80).",
+  "q": "Typical CRI values are:",
+  "o": [
+   "100 for RGB LEDs, 70–90 for incandescent lamps, 60–80 for phosphor LEDs",
+   "100 for phosphor LEDs, 60–80 for incandescent lamps, 70–90 for RGB LEDs",
+   "100 for incandescent lamps and D65, 70–90 for phosphor LEDs, 60–80 for RGB LEDs",
+   "30 for phosphor LEDs and 0 for incandescent lamps"
+  ],
+  "a": 2
+ },
+ "N8.30": {
+  "id": "N8.30",
+  "sec": "8.6",
+  "why": "R9–R14 (saturated red, yellow, green, blue, skin, foliage) are not part of R_{a}.",
+  "q": "The special index R9 (saturated red):",
+  "o": [
+   "is not one of the eight samples of R_{a}",
+   "is included in R_{a} as the first sample",
+   "measures the CCT of the red LED",
+   "is always 100 for white LEDs"
+  ],
+  "a": 0
+ },
+ "N8.31": {
+  "id": "N8.31",
+  "sec": "8.7",
+  "why": "Prism: refraction gives a non-linear spectrum, a resolution that depends on λ and glass absorption. Grating: linear spectrum, constant resolution, high throughput, wide range (used in compact array spectrometers).",
+  "q": "Compared with a prism, a diffraction-grating spectroradiometer has:",
+  "o": [
+   "a non-linear spectrum with a wavelength-dependent resolution",
+   "absorption in the glass that reduces the spectral range",
+   "a lower throughput",
+   "a linear spectrum, constant resolution and high throughput"
+  ],
+  "a": 3
+ },
+ "N8.32": {
+  "id": "N8.32",
+  "sec": "8.7",
+  "why": "The duty cycle sets the average brightness (0 % off, 100 % always on) without changing the wavelength, since the LED is always driven at the same current when on.",
+  "q": "A LED is dimmed with PWM, changing the duty cycle from 100 % to 25 %. The emission:",
+  "o": [
+   "shifts to longer wavelengths as the duty cycle decreases",
+   "has a lower average luminous output at the same wavelength",
+   "shifts to lower CCT as the duty cycle decreases",
+   "is the same, because the eye integrates the light"
+  ],
+  "a": 1
+ },
+ "N8.33": {
+  "id": "N8.33",
+  "sec": "8.1",
+  "why": "Evening blue light suppresses melatonin and disturbs sleep, so “circadian-friendly” lighting increases the stimulation in the morning and reduces it in the evening.",
+  "q": "The ganglion cells discovered in 2002, involved in the circadian rhythm, have maximum sensitivity in the:",
+  "o": [
+   "blue (≃ 480 nm)",
+   "green-yellow (555 nm)",
+   "red (620 nm)",
+   "ultraviolet (380 nm)"
+  ],
+  "a": 0
+ },
+ "N8.34": {
+  "id": "N8.34",
+  "sec": "8.3",
+  "why": "Radiometric quantities (photon number, energy, power in W) are physical and do not say how much light is perceived; photometric ones weight the power with the eye response. R Φ_{v} = K_{m} Φ_{e,λ}V (λ)dλ, K_{m} = 683 lm/W (lumen); I_{v} = dΦ_{v}/dΩ(cd = lm/sr, Ω= A/r^{2}, 4π sr for the sphere); E_{v} = dΦ_{v}/dA (lux = lm/m^{2}). Candela: a 555 nm source emitting 1/683 W per steradian. Infrared lies where V (λ) = 0 (beyond about 780 nm), so Φ_{v} = 0. Numbers: Φ_{v} = 4π · 100 ≃ 1260 lm; E_{v} = I_{v}/d^{2} = 100/4 = 25 lux.",
+  "open": 1,
+  "q": "Distinguish radiometric from photometric quantities. Define luminous flux, luminous intensity and illuminance with their units, define the candela and explain why 10 kW of infrared radiation is invisible. An isotropic source of 100 cd is at 2 m from a surface perpendicular to the rays: compute its total flux and the illuminance."
+ },
+ "N8.35": {
+  "id": "N8.35",
+  "sec": "8.3",
+  "why": "Φ_{e} = 3 + 5 + 4 = 12 mW. Φ_{v} = 683 (0.003 · 0.04 + 0.005 · 0.86 + 0.004 · 0.38) = 683 (0.00012 + 0.0043 + 0.00152) = 683 × 0.00594 ≃ 4.1 lm. Efficacy of radiation = Φ_{v}/Φ_{e} = 4.06/0.012 ≃ 340 lm/W. The green line gives 683 · 0.0043 = 2.9 lm (≃ 72 %) with only 42 % of the power, the red one 1.0 lm, the blue one 0.08 lm: the lumens depend on V (λ), not on the power. [§8.3] R",
+  "open": 1,
+  "q": "A LED has an emission that can be approximated by three lines: 3 mW at 450 nm (V = 0.04), 5 mW at 530 nm (V = 0.86) and 4 mW at 620 nm (V = 0.38). Compute the radiant power, the luminous flux and the luminous efficacy of radiation. Which line contributes most to the lumens?"
+ },
+ "N8.36": {
+  "id": "N8.36",
+  "sec": "8.4",
+  "why": "Three colour-matching functions x,¯ ¯y, ¯z (standard observer): X = xS dλ¯ , Y = R R yS dλ¯ , Z = zS dλ¯ (in practice sums over the measured spectrum), with y¯ = V . Chromaticity removes the luminosity: x = X/(X + Y + Z), y = Y/(X + Y + Z), z = 1 − x − y. In the CIE 1931 horseshoe the pure spectral colours (about 380 nm to 780 nm) lie on the curved boundary, the line of purples closes the diagram, white is at the centre (x = y = 1/3 for equal energy). The mixture of two sources lies on the segment joining them; three sources give a triangle (gamut). MacAdam ellipses are small in the blue and large in the green, so distances in x, y do not match perceived differences; the CIE defined u^{′}, v^{′} (1976), u^{′} =^{4x} , v^{′} =^{9y} , where ∆u^{′}v^{′} = √^{−2x+12y+3 −2x+12y+3} ∆u^{′2} + ∆v^{′2} is roughly proportional to the perceived difference. Numbers: X + Y + Z = 1, so x = 0.2, y = 0.6; denominator −0.4+7.2+3 = 9.8, u^{′} = 0.8/9.8 ≃ 0.08, v^{′} = 5.4/9.8 ≃ 0.55.",
+  "open": 1,
+  "q": "Describe the CIE XYZ colour space: how X, Y, Z are obtained from a spectrum, the chromaticity coordinates, the meaning of the diagram (boundary, line of purples, white point), the mixing of sources and the gamut. Then explain why the u^{′}, v^{′} diagram was introduced and compute x, y, u^{′}, v^{′} for X = 0.2, Y = 0.6, Z = 0.2."
+ },
+ "N8.37": {
+  "id": "N8.37",
+  "sec": "8.2, §8.5–8.6",
+  "why": "RGB: three LEDs mixed, the best colour tuning but three narrow bands, CRI 60–80. Blue LED + one yellow phosphor: the most diffused, simple and efficient, CRI 70–90 (weak red, low R9). Blue LED + green and red phosphors or UV LED + R, G, B phosphors: better rendering but larger conversion (Stokes) losses, especially with UV. CLC: the phosphor is deposited directly on the ThinGaN chip, which gives a more uniform and efficient conversion. The CCT only says that the white point is near a given point of the Planckian locus (in u, v); the CRI depends on the shape of the spectrum (gaps in red or green, narrow peaks), because it compares the colour of eight samples under the test lamp and under the reference with the same CCT. An incandescent lamp has R_{a} = 100, an RGB source of three narrow lines at the same CCT has a much lower CRI.",
+  "open": 1,
+  "q": "Describe the ways of making white light with LEDs (RGB, blue + yellow phosphor, blue + green/red phosphors, UV + three phosphors, chip-level conversion) and compare them in terms of colour control, CRI and conversion losses. Why can two sources with the same CCT have a very different CRI?"
+ },
+ "N8.38": {
+  "id": "N8.38",
+  "sec": "8.6",
+  "why": "(1) measure the spectrum of the test lamp and compute its CCT (nearest point of the Planckian locus in the u, v diagram); (2) choose the reference illuminant with the same CCT (blackbody or daylight); (3) for each of the eight medium-saturated samples R1–R8 compute the tristimulus values under the lamp and under the reference and transform them into a uniform space; (4) ∆E_{i} is the Euclidean distance between the two positions of sample i; (5) R_{i} = 100 − 4.6∆E_{i} _{1} P_{8} and R_{a} =_{8 i=1} R_{i}. For ∆E = 3.5: R_{i} = 100 − 16.1 = 83.9. R_{a} = 100 means colours identical to those under the reference. There is no direct relation between CCT and CRI: a high CRI does not mean a warm or cold white. R9–R14 (saturated red, yellow, green, blue, skin, foliage) are not included in R_{a}; R9 is often the weak point of phosphor LEDs.",
+  "open": 1,
+  "q": "Describe the calculation of the CRI step by step. For one sample the colour shift is ∆E = 3.5: compute R_{i}. Which relation exists between CCT and CRI, and what are R9–R14?"
+ },
+ "N8.39": {
+  "id": "N8.39",
+  "sec": "8.3–8.7",
+  "why": "The LED (on a board with white and RGB devices driven by an Arduino generating PWM signals on MOSFET gates in series with each LED) is placed in an integrating sphere with a diffusing, highly reflective surface and a baffle in front of the detector: the signal is proportional to the total flux; 4π (LED at the centre) suits all LEDs, 2π (LED on the wall) only LEDs with no backward emission. The light goes to a grating spectroradiometer (linear spectrum, constant resolution, high throughput; a prism has non-linear dispersion, wavelength-dependent resolution and glass absorption) with an array detector; a “sphere correction” file gives the absolute spectrum. From S(λ) a program computes the luminous flux, x, y, u, v, CCT and CRI (example: x = 0.384, y = 0.432, CCT = 4254 K, CRI = 73.9 for the white LED at 10 %). The duty cycle of the PWM sets the average brightness without changing the wavelength. Planck’s law L_{λ} =_{n}^{2hc}_{2λ}^{2}_{5 ehc/λkT}^{1}_{−1} gives the Planckian locus used to define the CCT (blackbody at T ); the peak moves to the blue with T ; the Sun is a blackbody at about 5523 K, with absorption bands from O_{3}, O_{2}, H_{2}O, CO_{2} at sea level.",
+  "open": 1,
+  "q": "Describe how the optical properties of a LED are measured in the lab: integrating sphere (4π and 2π), spectroradiometer (grating versus prism), sphere correction, PWM dimming. Which quantities are obtained from the measured spectrum? Why does the Planck law matter for the CCT and for the Sun?"
+ },
+ "N9.1": {
+  "id": "N9.1",
+  "sec": "9.1",
+  "why": "A photon of energy hν = E_{2} − E_{1} stimulates the electron to fall from E_{2} to E_{1} emitting a second, coherent photon (same phase and direction): this is light amplification. Spontaneous emission has random direction and phase (LED).",
+  "q": "In a two-level system, which process produces a photon identical (same phase and direction) to the incident one?",
+  "o": [
+   "spontaneous emission",
+   "stimulated absorption",
+   "stimulated emission",
+   "non-radiative (SRH) recombination"
+  ],
+  "a": 2
+ },
+ "N9.2": {
+  "id": "N9.2",
+  "sec": "9.1",
+  "why": "The three processes coexist in a material; the device is chosen by which one dominates.",
+  "q": "Which process/device pairing is correct?",
+  "o": [
+   "spontaneous emission – laser; stimulated emission – LED; stimulated absorption – photodetector",
+   "spontaneous emission – LED; stimulated emission – laser; stimulated absorption – photodetector and solar cell",
+   "stimulated absorption – LED; spontaneous emission – solar cell",
+   "stimulated emission – photodetector; stimulated absorption – laser"
+  ],
+  "a": 1
+ },
+ "N9.3": {
+  "id": "N9.3",
+  "sec": "9.2",
+  "why": "Spontaneous emission does not depend on the radiation density ρ(ν); stimulated rates do: R_{st,2→1} = N_{2}B_{21}ρ, R_{st,1→2} = N_{1}B_{12}ρ.",
+  "q": "The spontaneous emission rate from level 2 to level 1 with N_{2} electrons in level 2 is:",
+  "o": [
+   "R_{sp} = N_{2}B_{21}ρ(ν)",
+   "R_{sp} = N_{1}A_{21}",
+   "R_{sp} = N_{2}A_{21}ρ(ν)",
+   "R_{sp} = N_{2}A_{21}, with A_{21} = 1/τ_{21}"
+  ],
+  "a": 3
+ },
+ "N9.4": {
+  "id": "N9.4",
+  "sec": "9.2",
+  "why": "From N_{1}B_{12}ρ = N_{2}B_{21}ρ + N_{2}A_{21} and N_{1}/N_{2} = (g_{1}/g_{2})e^{hν/kT} compared with Planck’s ρ(ν) =^{8πhν}_{c3}^{3}_{ehν/kT}^{1}_{−1}.",
+  "q": "Imposing thermal equilibrium and Boltzmann statistics on the three processes yields:",
+  "o": [
+   "A_{21}/B_{21} = 8πhν/c and B_{12} = 2B_{21}",
+   "A_{21} = B_{21} and g_{1} = g_{2} always",
+   "A_{21}/B_{21} = c^{3}/8πhν^{3} and B_{12} = 0",
+   "A_{21}/B_{21} = 8πhν^{3}/c^{3} and g_{1}B_{12} = g_{2}B_{21}"
+  ],
+  "a": 3
+ },
+ "N9.5": {
+  "id": "N9.5",
+  "sec": "9.2",
+  "why": "R_{st}/R_{sp} = c^{3}ρ(ν)/(8πhν^{3}) decreases with ν: halving the wavelength increases A_{21}/B_{21} by a factor of 8, so more pumping is needed.",
+  "q": "Since A_{21}/B_{21} ∝ ν^{3}, achieving laser action at a shorter wavelength is:",
+  "o": [
+   "easier, because stimulated emission is proportional to ν^{3}",
+   "harder, because spontaneous emission becomes more important",
+   "identical, the ratio does not depend on the wavelength",
+   "impossible in semiconductors, because the gap is too large"
+  ],
+  "a": 1
+ },
+ "N9.6": {
+  "id": "N9.6",
+  "sec": "9.2",
+  "why": "R_{st}/R_{sp} = B_{21}ρ/A_{21} =_{8πhν}^{c3}_{3} ρ. The other ratio, R_{st,2→1}/R_{st,1→2} = N_{2}/N_{1}, compares emission and absorption.",
+  "q": "For g_{1} = g_{2}, the ratio between stimulated and spontaneous emission rates, R_{st,2→1}/R_{sp,2→1}, is:",
+  "o": [
+   "N_{2}/N_{1} 8πhν^{3}",
+   "ρ(ν) c^{3} c^{3}",
+   "(ν) 3 ρ 8πhν",
+   "1/ρ(ν)"
+  ],
+  "a": 2
+ },
+ "N9.7": {
+  "id": "N9.7",
+  "sec": "9.2",
+  "why": "With N_{2} < N_{1} (normal case) absorption prevails; with N_{2} > N_{1} stimulated emission prevails and the medium amplifies (Light Amplification by Stimulated Emission of Radiation).",
+  "q": "To amplify light, the ratio R_{st,2→1}/R_{st,1→2} must be greater than 1, which means:",
+  "o": [
+   "population inversion, N_{2} > N_{1}",
+   "thermal equilibrium, N_{2} = N_{1}",
+   "N_{2} < N_{1}, with absorption dominating",
+   "g_{2} < g_{1} at any temperature"
+  ],
+  "a": 0
+ },
+ "N9.8": {
+  "id": "N9.8",
+  "sec": "9.2",
+  "why": "Inversion can never be obtained at thermal equilibrium; it requires pumping (in a semiconductor laser, current injection).",
+  "q": "At thermal equilibrium (Boltzmann statistics, g_{1} = g_{2}) the population of the upper level E_{2} > E_{1} is:",
+  "o": [
+   "equal to the lower one",
+   "always smaller than the lower one: N_{2}/N_{1} = e^{−hν/kT} < 1",
+   "larger than the lower one at high temperature",
+   "larger than the lower one if the level is degenerate"
+  ],
+  "a": 1
+ },
+ "N9.9": {
+  "id": "N9.9",
+  "sec": "9.2.1",
+  "why": "dN_{2} = F_{2}(1 − F_{1})ρ_{J}(E_{21})dE_{21}, dN_{1} = F_{1}(1 − F_{2})ρ_{J}(E_{21})dE_{21}; the rates are weighted with the lineshape g(hν − E_{21}).",
+  "q": "In a semiconductor the optical transitions are not between two sharp levels because:",
+  "o": [
+   "there are bands, with a joint density of states and finite lifetimes",
+   "the electrons cannot undergo stimulated emission",
+   "the photons have no definite energy at all in a semiconductor",
+   "the Fermi level is always at the middle of the gap"
+  ],
+  "a": 0
+ },
+ "N9.10": {
+  "id": "N9.10",
+  "sec": "9.2.1",
+  "why": "τ ↑⇒ ∆E_{21} ↓ (narrow g); τ ↓⇒ broad g. FWHM = ∆E_{21}.",
+  "q": "A transition with a longer lifetime τ has a lineshape g that is:",
+  "o": [
+   "broader, because the photon has more time to be absorbed",
+   "unchanged, the lineshape depends only on temperature",
+   "shifted to higher energies",
+   "narrower, because by Heisenberg ∆E τ ≳ ℏ"
+  ],
+  "a": 3
+ },
+ "N9.11": {
+  "id": "N9.11",
+  "sec": "9.2.2",
+  "why": "Doppler: inhomogeneous, gas lasers. Collisional: homogeneous (every atom suffers the same phonon vibration, the phase of the e.m. wave changes during emission). Natural damping: independent of temperature (Heisenberg).",
+  "q": "Doppler broadening is:",
+  "o": [
+   "homogeneous and due to collisions with phonons",
+   "temperature-independent and due to the Heisenberg principle",
+   "inhomogeneous: typical of gas lasers with moving atoms",
+   "typical of semiconductor lasers and due to the mirrors"
+  ],
+  "a": 2
+ },
+ "N9.12": {
+  "id": "N9.12",
+  "sec": "9.2.2",
+  "why": "Doppler depends on the thermal velocity of the atoms, collisional on the number of phonons; natural damping comes from the finite lifetime ∆t of each transition.",
+  "q": "Which broadening mechanism does not depend on temperature?",
+  "o": [
+   "Doppler broadening",
+   "collisional (phonon) broadening",
+   "natural damping (Heisenberg)",
+   "all three depend on temperature"
+  ],
+  "a": 2
+ },
+ "N9.13": {
+  "id": "N9.13",
+  "sec": "9.2.2",
+  "why": "Homogeneous broadening affects all atoms equally, inhomogeneous (Doppler) affects different atoms differently.",
+  "q": "The collisional broadening is homogeneous because:",
+  "o": [
+   "each atom has a different velocity",
+   "each atom has a different lifetime",
+   "the mirrors act in the same way on all modes",
+   "phonons extend over the whole crystal"
+  ],
+  "a": 3
+ },
+ "N9.14": {
+  "id": "N9.14",
+  "sec": "9.3",
+  "why": "Constructive interference requires L = mλ/2n: an integer number of half wavelengths in the medium fits in the cavity.",
+  "q": "The resonant modes of a Fabry–Perot cavity of length L and refractive index n have wavelengths:",
+  "o": [
+   "λ_{m} = 2nL/m, with m an integer",
+   "λ_{m} = nL/m",
+   "λ_{m} = 2L/(nm)",
+   "λ_{m} = 2nL m"
+  ],
+  "a": 0
+ },
+ "N9.15": {
+  "id": "N9.15",
+  "sec": "9.3",
+  "why": "2nL = 2 · 3.6 · 250 µm = 1800 µm = 1.8 × 10^{6} nm, so m = 2nL/λ = 2000 and ∆λ = |dλ_{m}/dm| = λ_{m}/m = λ^{2}/2nL = 8.1 × 10^{5} nm^{2}/1.8 × 10^{6} nm = 0.45 nm.",
+  "q": "A Fabry–Perot cavity has n = 3.6 and L = 250 µm. The number m of the mode at λ = 900 nm and the spacing between adjacent modes ∆λ ≃ λ^{2}/2nL are:",
+  "o": [
+   "m = 1000, ∆λ ≃ 0.9 nm",
+   "m = 2000, ∆λ ≃ 0.45 nm",
+   "m = 2000, ∆λ ≃ 4.5 nm",
+   "m = 500, ∆λ ≃ 0.45 nm"
+  ],
+  "a": 1
+ },
+ "N9.16": {
+  "id": "N9.16",
+  "sec": "9.3",
+  "why": "The spacing ∆λ = λ^{2}/2nL grows when L decreases. A cutting laser, instead, needs high energy and benefits from many modes.",
+  "q": "A laser must emit on a single mode for fibre-optic communications. The cavity should then be designed with:",
+  "o": [
+   "a very long cavity, to increase the number of modes",
+   "well-separated modes, that is a short cavity",
+   "mirrors with R = 0",
+   "a gain curve as broad as possible"
+  ],
+  "a": 1
+ },
+ "N9.17": {
+  "id": "N9.17",
+  "sec": "9.4",
+  "why": "The light transmitted by the mirrors is accounted for separately by the term_{2}^{1}_{L} ln_{R1}^{1}_{R2} in the threshold condition.",
+  "q": "The total loss coefficient α of the laser cavity includes:",
+  "o": [
+   "only the useful transmission through the two mirrors",
+   "only the free-carrier absorption in the cladding layers",
+   "the transmission through the mirrors and the spontaneous emission",
+   "internal absorption and scattering, but not the mirror transmission"
+  ],
+  "a": 3
+ },
+ "N9.18": {
+  "id": "N9.18",
+  "sec": "9.4",
+  "why": "Amplification requires g > α (and, over a round trip, G = R_{1}R_{2}e^{(g−α)2L} > 1).",
+  "q": "The intensity inside the cavity varies as I(x) = I_{0}e^{(g−α)x}. If g < α:",
+  "o": [
+   "the light is attenuated: there is no amplification",
+   "the light is amplified but only at the mirrors",
+   "the laser operates at threshold",
+   "the light is amplified by absorption"
+  ],
+  "a": 0
+ },
+ "N9.19": {
+  "id": "N9.19",
+  "sec": "9.4.1",
+  "why": "From dN_{ph}/dt = (N_{2} − N_{1})B_{21}ρ with ρ = hν_{0}N_{ph}/∆ν and g =_{N}^{1}_{ph}^{dN}_{dx}^{ph} =^{n}_{c N}^{1}_{ph}^{dN}_{dt}^{ph} . The gain is proportional to the inversion and inversely proportional to the linewidth.",
+  "q": "The optical gain coefficient is, for B_{12} = B_{21}: hν_{0}n",
+  "o": [
+   "g(ν_{0}) = (N_{2} + N_{1})B_{21} ∆ν c c",
+   "g(ν_{0}) = (N_{2} − N_{1})A_{21} hν_{0}n hν_{0}n",
+   "g(ν_{0}) = (N_{2} − N_{1})B_{21} ∆ν c ∆ν c",
+   "g(ν_{0}) = N_{2}B_{21} hν_{0}n"
+  ],
+  "a": 2
+ },
+ "N9.20": {
+  "id": "N9.20",
+  "sec": "9.4.1",
+  "why": "g ∝ 1/∆ν.",
+  "q": "At fixed inversion N_{2} − N_{1}, narrowing the lineshape (smaller ∆ν) the peak gain:",
+  "o": [
+   "decreases",
+   "is unchanged",
+   "increases",
+   "becomes negative"
+  ],
+  "a": 2
+ },
+ "N9.21": {
+  "id": "N9.21",
+  "sec": "9.4.2",
+  "why": "Round-trip gain G = R_{1}R_{2}e^{(g−α)2L} = 1 gives g_{th} = α +_{2}^{1}_{L} ln_{R1}^{1}_{R2} : internal losses plus mirror losses.",
+  "q": "The threshold gain of a Fabry–Perot laser with mirror reflectivities R_{1}, R_{2} and length L is: 1 1",
+  "o": [
+   "g_{th} = α + ln 2L R_{1}R_{2} 1 1",
+   "g_{th} = α − ln 2L R_{1}R_{2} 1",
+   "g_{th} = α + ln R_{1}R_{2} L",
+   "g_{th} = α R_{1}R_{2}/2L"
+  ],
+  "a": 0
+ },
+ "N9.22": {
+  "id": "N9.22",
+  "sec": "9.4.2",
+  "why": "_{2}^{1}_{L} ln_{R1}^{1}_{R2} =_{2·0.}^{2}_{1 cm} = 10 cm^{−1}; g_{th} = 5 + 10 = 15 cm^{−1}.",
+  "q": "A cavity of length L = 1 mm has R_{1}R_{2} = e^{−2} and α = 5 cm^{−1}. The threshold gain is:",
+  "o": [
+   "5 cm^{−1}",
+   "25 cm^{−1}",
+   "105 cm^{−1}",
+   "15 cm^{−1}"
+  ],
+  "a": 3
+ },
+ "N9.23": {
+  "id": "N9.23",
+  "sec": "9.4.2",
+  "why": "A shorter cavity has less gain length per round trip, so each mirror transmission is a larger fractional loss.",
+  "q": "Keeping α fixed, halving the length of the cavity makes the threshold gain:",
+  "o": [
+   "smaller, because there are fewer losses",
+   "larger, because the mirror loss term doubles",
+   "unchanged, because the internal losses are the same",
+   "equal to zero, because the cavity becomes lossless"
+  ],
+  "a": 1
+ },
+ "N9.24": {
+  "id": "N9.24",
+  "sec": "9.4.2",
+  "why": "ln(1/0.8) = 0.22, ln(1/0.3) = 1.2; dividing by 2L = 0.2 cm gives 1.1 cm^{−1} and 6 cm^{−1}. A low-R output mirror gives more output power but needs higher g_{th} (higher I_{th}).",
+  "q": "A laser has R_{1} = 1 and R_{2} = 0.8; L = 1 mm. A new mirror R_{2} = 0.3 is used, with the same α. The threshold gain:",
+  "o": [
+   "increases, because the mirror term grows from 1.1 cm^{−1} to 6 cm^{−1}",
+   "decreases, because more light comes out of the cavity",
+   "does not change, because the high reflector R_{1} = 1 is fixed",
+   "becomes equal to α, because the mirrors are lossless"
+  ],
+  "a": 0
+ },
+ "N9.25": {
+  "id": "N9.25",
+  "sec": "9.5",
+  "why": "I < I_{TH}: n < n_{th}, no amplification (“LED mode”). I > I_{TH}: n = n_{th}, g = g_{th}; n and g initially overshoot but the growing photon density increases the stimulated emission, which brings them back to threshold (like an electronic oscillator).",
+  "q": "For currents above threshold, in a laser diode:",
+  "o": [
+   "n and g keep increasing linearly with the current",
+   "n goes to zero, because all the electrons recombine spontaneously",
+   "n and g are clamped at their threshold values",
+   "the gain exceeds the losses by a factor proportional to I − I_{TH}"
+  ],
+  "a": 2
+ },
+ "N9.26": {
+  "id": "N9.26",
+  "sec": "9.5",
+  "why": "V ≃ (E_{Fn} − E_{Fp})/q is fixed by n = n_{th}; the resistance of contacts and layers makes the real I–V non-vertical.",
+  "q": "Since above threshold n = n_{th} and the quasi-Fermi levels are fixed, the ideal I–V curve of a laser diode above threshold would be:",
+  "o": [
+   "exponential with ideality factor 2",
+   "vertical, with the voltage clamped",
+   "linear with a slope given by the differential gain",
+   "flat, with zero current"
+  ],
+  "a": 1
+ },
+ "N9.27": {
+  "id": "N9.27",
+  "sec": "9.5",
+  "why": "“LED mode” for g < g_{th}; above threshold the wavelength is selected by the cavity modes λ_{m} = 2nL/m and the spectrum narrows.",
+  "q": "Below the threshold current the emission of a laser diode is:",
+  "o": [
+   "coherent and single-mode, as for a laser line",
+   "zero, because there is no inversion yet",
+   "stimulated and narrower than above threshold",
+   "mostly spontaneous, broad, like a LED"
+  ],
+  "a": 3
+ },
+ "N9.28": {
+  "id": "N9.28",
+  "sec": "9.6",
+  "why": "V_{P} > V (photons propagate also where there is no gain), so Γ < 1; Γ → 1 in a double heterostructure with a wide active layer.",
+  "q": "The confinement factor is defined as Γ = V/V_{P} , where:",
+  "o": [
+   "V is the volume of the cavity and V_{P} that of the active region",
+   "V is the volume of the mirrors and V_{P} the volume of the cavity",
+   "V is the volume of the substrate and V_{P} that of the active region",
+   "V is the volume of the active region and V_{P} that of the photon mode"
+  ],
+  "a": 3
+ },
+ "N9.29": {
+  "id": "N9.29",
+  "sec": "9.6.1",
+  "why": "A laser needs both electrical confinement (carriers in the wells) and optical confinement (photons in the waveguide).",
+  "q": "Why is the Separate Confinement Heterostructure (SCH) used in quantum-well lasers?",
+  "o": [
+   "to increase the series resistance of the p-side contact",
+   "the wells are too thin to confine the light by themselves",
+   "to eliminate the need for the Fabry–Perot mirrors",
+   "to make the emission incoherent and broadband"
+  ],
+  "a": 1
+ },
+ "N9.30": {
+  "id": "N9.30",
+  "sec": "9.7",
+  "why": "The inversion exists only over a diffusion-length scale d ≃ L and light leaks outside.",
+  "q": "In a homojunction laser the threshold current is very high because:",
+  "o": [
+   "the bandgap is too large to allow any recombination",
+   "the refractive-index step is ∆n ≃ 5%, giving too much confinement",
+   "the refractive-index step is too small (∆n ≃ 0.5%)",
+   "the junction is too thin to be pumped by the current"
+  ],
+  "a": 2
+ },
+ "N9.31": {
+  "id": "N9.31",
+  "sec": "9.7",
+  "why": "A thinner active region and a larger Γ give a much lower I_{TH} ∝ d.",
+  "q": "A double heterostructure AlGaAs/GaAs/AlGaAs improves the laser because:",
+  "o": [
+   "n_{GaAs} > n_{AlGaAs} and E_{g,GaAs} < E_{g,AlGaAs}",
+   "n_{GaAs} < n_{AlGaAs} so that the light is expelled from the active region",
+   "E_{g,GaAs} > E_{g,AlGaAs} so that carriers are in the cladding layers",
+   "it eliminates the need for population inversion"
+  ],
+  "a": 0
+ },
+ "N9.32": {
+  "id": "N9.32",
+  "sec": "9.8",
+  "why": "Lateral optical confinement is obtained in index-guided lasers by introducing lateral discontinuities of the refractive index.",
+  "q": "Which statement on gain-guided and index-guided lasers is correct?",
+  "o": [
+   "index-guided lasers use a stripe contact and no waveguide",
+   "index-guided lasers confine the light with lateral index steps",
+   "gain-guided lasers confine the light by lateral discontinuities of the refractive index",
+   "the two types differ only for the type of substrate n_{th}"
+  ],
+  "a": 1
+ },
+ "N9.33": {
+  "id": "N9.33",
+  "sec": "9.9",
+  "why": "Small dLW and low T (lower n_{th} and non-radiative phenomena).",
+  "q": "The threshold current of a laser diode is, in the piecewise approximation, I_{TH} ≃ q dLW . τ_{sp} To reduce it one should:",
+  "o": [
+   "reduce the active volume and the temperature",
+   "increase the active volume and the temperature",
+   "increase d and decrease τ_{sp}",
+   "increase W and L"
+  ],
+  "a": 0
+ },
+ "N9.34": {
+  "id": "N9.34",
+  "sec": "9.9",
+  "why": "I_{TH} = q n_{th}V/τ_{sp} = 1.6 × 10^{−19} · 10^{18} · 10^{−10}/10^{−9} = 1.6 × 10^{−2} A.",
+  "q": "A laser has n_{th} = 10^{18} cm^{−3}, τ_{sp} = 1 ns, and an active volume dLW = 10^{−10} cm^{3}. The threshold current is about:",
+  "o": [
+   "1.6 mA",
+   "160 mA",
+   "16 µA",
+   "16 mA"
+  ],
+  "a": 3
+ },
+ "N9.35": {
+  "id": "N9.35",
+  "sec": "9.9",
+  "why": "At steady state photon losses N_{ph}/τ_{ph} equal the stimulated emission rate CN_{ph}n_{th}, with Cn_{th} = 1/τ_{ph}; the extra current J − J_{TH} becomes photons.",
+  "q": "Above threshold the photon density is proportional to:",
+  "o": [
+   "J, with N_{ph} = τ_{ph}J/(qd)",
+   "J^{2}",
+   "J − J_{TH}, N_{ph} = τ_{ph}(J − J_{TH})/(qd)",
+   "J_{TH} − J hc^{2}τ_{ph}W (1 − R)"
+  ],
+  "a": 2
+ },
+ "N9.36": {
+  "id": "N9.36",
+  "sec": "9.9",
+  "why": "Then the energy per photon is hc/λ and the fraction (1 − R) exits.",
+  "q": "In the expression P_{OPT} = (J − J_{TH}) the factor 1/2 comes from: 2qnλ",
+  "o": [
+   "the efficiency of the electrical contacts being 50 %",
+   "a confinement factor Γ = 1/2 of the active region",
+   "on average only half of the photons go towards the output mirror",
+   "the fact that only half of the electrons recombine"
+  ],
+  "a": 2
+ },
+ "N9.37": {
+  "id": "N9.37",
+  "sec": "9.9",
+  "why": "Higher temperature increases carrier diffusion, SRH recombination and carrier escape. T_{0} is the characteristic temperature: larger T_{0} means a more stable laser.",
+  "q": "Increasing the temperature, a laser diode shows:",
+  "o": [
+   "a lower I_{TH} and a higher output power at fixed current",
+   "a higher I_{TH} and a higher output power at fixed current",
+   "the same I_{TH} and a shorter wavelength",
+   "a higher I_{TH} and a lower output power at fixed current"
+  ],
+  "a": 3
+ },
+ "N9.38": {
+  "id": "N9.38",
+  "sec": "9.9",
+  "why": "I_{TH} = 10 e^{50/50} = 27 mA.",
+  "q": "A laser has I_{TH} = 10 mA at 300 K and T_{0} = 50 K. At 350 K the threshold current is about (e ≃ 2.7):",
+  "o": [
+   "27 mA",
+   "12 mA",
+   "17 mA",
+   "270 mA"
+  ],
+  "a": 0
+ },
+ "N9.39": {
+  "id": "N9.39",
+  "sec": "9.9",
+  "why": "e^{(T−300)/T0} is smaller for larger T_{0}.",
+  "q": "Two lasers have the same I_{TH}(300 K), T_{0} = 50 K and T_{0} = 150 K. At high temperature, the one with larger T_{0}:",
+  "o": [
+   "has the higher threshold current",
+   "has the lower threshold current",
+   "has the same threshold current",
+   "stops lasing at room temperature"
+  ],
+  "a": 1
+ },
+ "N9.40": {
+  "id": "N9.40",
+  "sec": "9.10",
+  "why": "A single-mode laser at λ_{m} sees the gain curve shift towards longer wavelengths with T ; at some point another mode becomes the most amplified (mode hop).",
+  "q": "When the temperature of a laser diode increases, the peak wavelength λ_{0}:",
+  "o": [
+   "decreases smoothly with the temperature",
+   "increases, with discontinuous jumps (mode hopping)",
+   "increases smoothly, exactly as in a LED",
+   "does not change because the cavity fixes it"
+  ],
+  "a": 1
+ },
+ "N9.41": {
+  "id": "N9.41",
+  "sec": "9.11",
+  "why": "t_{r} = 2.2 · 0.5 = 1.1 ns, BW = 0.35/1.1 ns ≃ 320 MHz. For τ_{st} = 1 ns the handbook gives 159 MHz; for τ_{sp} = 10 ns, 15.9 MHz (LED).",
+  "q": "The bandwidth of the direct modulation of a laser diode with τ_{st} = 0.5 ns, using t_{r} ≃ 2.2τ and BW = 0.35/t_{r}, is about:",
+  "o": [
+   "32 MHz",
+   "3.2 GHz",
+   "160 MHz",
+   "320 MHz"
+  ],
+  "a": 3
+ },
+ "N9.42": {
+  "id": "N9.42",
+  "sec": "9.11",
+  "why": "The carrier decay is exponential and the rise time t_{r} ≃ 2.2τ gives the bandwidth.",
+  "q": "A laser diode responds much faster than a LED because:",
+  "o": [
+   "stimulated emission is faster than spontaneous emission",
+   "the laser has a higher refractive index than the LED",
+   "the laser always works at a lower current than the LED",
+   "the laser structure has no junction capacitance"
+  ],
+  "a": 0
+ },
+ "N9.43": {
+  "id": "N9.43",
+  "sec": "9.11",
+  "why": "External modulation keeps the laser at steady state and modulates the beam with an external modulator (bandwidth up to about 10 GHz).",
+  "q": "The main problems of direct modulation of a laser diode are:",
+  "o": [
+   "a bandwidth larger than 100 GHz",
+   "the need for an external crystal",
+   "a limited bandwidth and a frequency drift of the laser",
+   "the impossibility of switching the laser off"
+  ],
+  "a": 2
+ },
+ "N9.44": {
+  "id": "N9.44",
+  "sec": "9.11.1",
+  "why": "The round-trip loss is R_{1}R_{2}e^{−2αL} = e^{−2αT OT L}; with x = ct/n, e^{−αT OT x} = e^{−t/τph}.",
+  "q": "The photon lifetime in the cavity is: c α_{TOT}",
+  "o": [
+   "τ_{ph} = n n",
+   "τ_{ph} = , without mirror losses c α n_{1 1}",
+   "τ_{ph} = , with α_{TOT} = α + ln c α_{TOT}^{2L R1R2} 2L",
+   "τ_{ph} = always c"
+  ],
+  "a": 2
+ },
+ "N9.45": {
+  "id": "N9.45",
+  "sec": "9.11.1",
+  "why": "α_{TOT} = 1 × 10^{4} m^{−1}; τ_{ph} = 3/(3 × 10^{8} · 10^{4}) = 1 × 10^{−12} s.",
+  "q": "A laser has n = 3 and α_{TOT} = 100 cm^{−1}. The photon lifetime is (c = 3 × 10^{8} m/s):",
+  "o": [
+   "1 ps",
+   "10 ps",
+   "1 ns",
+   "0.1 ps"
+  ],
+  "a": 0
+ },
+ "N9.46": {
+  "id": "N9.46",
+  "sec": "9.11.1",
+  "why": "At turn-on n(t) grows up to n_{th}, the first burst of stimulated emission brings n below n_{th}, the threshold is reached again and the process repeats with decreasing amplitude.",
+  "q": "The relaxation oscillations of a laser are:",
+  "o": [
+   "oscillations of the cavity length caused by the heating of the chip",
+   "oscillations of the mirror reflectivity with the current",
+   "the alternation of the active mode in mode hopping",
+   "damped oscillations of carrier and photon densities after switch-on"
+  ],
+  "a": 3
+ },
+ "N9.47": {
+  "id": "N9.47",
+  "sec": "9.1–9.2.1",
+  "why": "Rates: R_{sp,2→1} = N_{2}A_{21} (A_{21} = 1/τ_{21}), R_{st,1→2} = N_{1}B_{12}ρ(ν), R_{st,2→1} = N_{2}B_{21}ρ(ν), with ρ(ν) the energy density of the radiation. At equilibrium upward and downward A_{21}/B_{21} hν/kT . rates balance: N_{1}B_{12}ρ = N_{2}B_{21}ρ+N_{2}A_{21} ⇒ ρ =_{N B} . Boltzmann: N_{1}/N_{2} = (g_{1}/g_{2})e _{N}^{1}_{2B}^{12}_{21} − 1 Compare with Planck ρ(ν) =^{8πhν}_{c3}^{3}_{ehν/kT}^{1}_{−1}, which must hold for any T :^{g}_{g}^{1}_{2}^{B}_{B}^{12}_{21} = 1 and _{B}^{A21}_{21} =^{8πhν}_{c3}^{3} . For g_{1} = g_{2}: B_{12} = B_{21}, R_{st}/R_{sp} =_{8πhν}^{c3}_{3} ρ(ν) (spontaneous dominates at high ν) and R_{st,2→1}/R_{st,1→2} = N_{2}/N_{1}. To amplify we need stimulated emission to prevail over absorption, N_{2} > N_{1} (population inversion): impossible at thermal equilibrium where N_{2}/N_{1} = e^{−hν/kT} < 1, therefore a pump is required. In a semiconductor dN_{2} = F_{2}(1 − F_{1})ρ_{J} dE, dN_{1} = F_{1}(1 − F_{2})ρ_{J} dE and the rates are weighted by the lineshape g(hν − E_{21}).",
+  "open": 1,
+  "q": "Derive the Einstein relations for a two-level system at thermal equilibrium: define the three processes and the rates R_{sp}, R_{st,1→2}, R_{st,2→1}, impose detailed balance, use Boltzmann statistics and compare with Planck’s law to obtain A_{21}/B_{21} and g_{1}B_{12} = g_{2}B_{21}. What is the meaning of the ratios R_{st}/R_{sp} and R_{st,2→1}/R_{st,1→2} and why is population inversion required?"
+ },
+ "N9.48": {
+  "id": "N9.48",
+  "sec": "9.2.2, §9.4.1",
+  "why": "From the definition g =_{P}^{1 dP}_{dx} =_{N}^{1}_{ph}^{dN}_{dx}^{ph} =^{n}_{c N}^{1}_{ph}^{dN}_{dt}^{ph} (since dx/dt = c/n) and ^{dN}_{dt}^{ph} = B_{21}ρN_{2} − B_{12}ρN_{1} = (N_{2} − N_{1})B_{21}ρ, with ρ(ν) = hν_{0}N_{ph}/∆ν, we obtain g(ν_{0}) = (N_{2} − N_{1})B_{21}^{hν}_{∆ν c}^{0n}: proportional to the inversion, inversely proportional to the linewidth; if g < α there is no net amplification. Broadening: (1) Doppler, inhomogeneous, gas lasers: atoms move randomly and each emits around a shifted centre frequency; (2) collisional, homogeneous: collisions with phonons change the phase of the e.m. wave during emission; all atoms are affected equally; depends on T ; (3) natural damping: independent of T , from the Heisenberg principle ∆E ∆t ≳ ℏ with ∆t the lifetime of the transition. Longer lifetime, narrower line.",
+  "open": 1,
+  "q": "Derive the optical gain coefficient g in terms of the inversion N_{2} − N_{1} and of the lineshape width. Explain the three broadening mechanisms of the lineshape (Doppler, collisional, natural damping) and say which one is homogeneous, which one depends on the temperature and which one is typical of gas lasers."
+ },
+ "N9.49": {
+  "id": "N9.49",
+  "sec": "9.3–9.4.2",
+  "why": "The medium with gain is placed between two mirrors (e.g. R_{1} = 100 %, R_{2} = 80 %, so 20 % comes out). The wave interferes constructively if L = mλ/2n, so λ_{m} = 2nL/m; the gain curve selects which modes are amplified. After one round trip P_{f} = P_{i}R_{1}R_{2}e^{(g−α)2L} (g = gain from stimulated emission, α = internal losses, not including the mirrors, which are in R_{1}R_{2}). Amplification needs G > 1 and the threshold is G_{th} = 1, so g_{th} = α +_{2}^{1}_{L} ln_{R1}^{1}_{R2} (internal plus mirror losses). Numbers: 2L = 0.05 cm;_{2}^{1}_{L} ln e = 20 cm^{−1}; g_{th} = 20 + 20 = 40 cm^{−1}. Mode: 2nL = 1.8 × 10^{6} nm, m = 2000; ∆λ ≃ λ^{2}/2nL = 0.45 nm.",
+  "open": 1,
+  "q": "Describe the Fabry–Perot cavity of an edge-emitting laser. Derive the resonant wavelengths and the threshold condition from the round-trip gain G = R_{1}R_{2}e^{(g−α)2L}, giving the meaning of every term. Compute g_{th}, the number of the mode at 900 nm and the mode spacing for L = 250 µm, n = 3.6, R_{1}R_{2} = e^{−1} and α = 20 cm^{−1}."
+ },
+ "N9.50": {
+  "id": "N9.50",
+  "sec": "9.5",
+  "why": "For I < I_{TH}: n < n_{th}, g < g_{th}, no amplification, the device emits spontaneous light like a LED (“LED mode”); n grows with the current. For I > I_{TH}: n = n_{th}, g = g_{th} (clamping): n and g initially rise above threshold, but as the photon density grows the stimulated emission, the fastest recombination process, brings them back to the threshold (as in an electronic oscillator: the loop gain is fixed to 1). The extra current becomes photons: P_{OPT} ∝ (J −J_{TH}) and the wavelength is selected by λ_{m} = 2nL/m (narrow spectrum). Since n = n_{th} fixes the quasi-Fermi levels, the voltage should stay constant, i.e. a vertical I–V; the measured I–V is not vertical because of the series resistance of contacts and layers.",
+  "open": 1,
+  "q": "Explain the L–I and I–V characteristics of a laser diode. What happens to the population inversion n, to the gain g and to the output power for I < I_{TH} and for I > I_{TH}? Why does the gain remain clamped at threshold? What is the shape of the ideal and of the measured I–V above threshold?"
+ },
+ "N9.51": {
+  "id": "N9.51",
+  "sec": "9.9",
+  "why": "Per unit volume: injected electrons_{qdLW}^{I} = spontaneous recombination_{τ}^{n}_{sp} + stimulated recombination CN_{ph}n (SRH and Auger neglected). At threshold N_{ph} ≃ 0: I_{TH} ≃ ^{n}_{τsp}^{th} q dLW . Above threshold n ≃ n_{th} and at steady state the photon loss rate equals the stimulated emission rate, N_{ph}/τ_{ph} = CN_{ph}n_{th} ⇒ n_{th} = 1/(Cτ_{ph}); the balance becomes^{I}_{qdLW}^{−IT H} =^{N}_{τph}^{ph} , i.e. N_{ph} = τ_{ph}^{J−}_{qd}^{JT H} . Half of the photons go to mirror 2, each has energy hc/λ, a fraction (1 − R) exits, and the volume per unit length is dW : P_{OPT} = (J − J_{TH})^{hc2τph}_{2qnλ}^{W(1−R)} (valid piecewise, zero at threshold). I_{TH} small requires small volume dLW and low T . With T : diffusion, SRH and carrier escape increase, so I_{TH} ↑ and P_{OPT} ↓; I_{TH}(T ) = I_{TH}(300 K)e^{(T−300)/T0} with T_{0} the characteristic temperature (larger = better).",
+  "open": 1,
+  "q": "Derive I_{TH} and P_{OPT} of a laser diode with the piecewise (rate-equation) approximation. Write the balance between injected and recombining electrons, find I_{TH}, the photon density above threshold and the output power, and discuss the dependence on the active volume and on temperature (T_{0})."
+ },
+ "N9.52": {
+  "id": "N9.52",
+  "sec": "9.6–9.8",
+  "why": "Homojunction: inversion only over a distance d ≃ L_{diff} and ∆n ≃ 0.5 %, so the light is poorly confined (Γ ≪ 1) and much of it is lost; high I_{TH}, inefficient. Double heterostructure (p-AlGaAs / GaAs active / n-AlGaAs): n_{GaAs} > n_{AlGaAs} confines photons (∆n ≃ 5 %) and E_{g,GaAs} < E_{g,AlGaAs} confines carriers and avoids reabsorption; the active thickness is d_{het} < d_{homo} and Γ is larger, so the active volume to be inverted (I_{TH} ∝ dLW ) shrinks and fewer photons are lost. Γ = V/V_{P} (V = volume of the coherent electrons and photons (QWs), V_{P} > V = volume where photons can propagate without amplification). In quantum-well lasers the well is so thin that the index contrast does not guide the light: the Separate Confinement Heterostructure surrounds the QWs with a waveguide for photons (optical confinement) while carriers are confined in the wells (electrical confinement). Gain-guided: stripe contact, gain high only where J is high, no lateral confinement. Index-guided: lateral discontinuities of the refractive index confine photons laterally.",
+  "open": 1,
+  "q": "Compare homojunction and double-heterostructure lasers and introduce the confinement factor. Describe the SCH structure with quantum wells and the difference between gain-guided and index-guided lasers. Why does the heterostructure reduce the threshold current?"
+ },
+ "N9.53": {
+  "id": "N9.53",
+  "sec": "9.10–9.11.1",
+  "why": "Rise time and bandwidth: t_{r} ≃ 2.2τ, BW = 0.35/t_{r}; τ_{st} ≃ 1 ns ⇒ 159 MHz and τ_{sp} ≃ 10 ns ⇒ 15.9 MHz (LED): the laser is faster and used for communications. Photon lifetime: per round trip the intensity is multiplied by R_{1}R_{2}e^{−2αL} = e^{−2αT OT L} with α_{TOT} = α +_{2}^{1}_{L} ln_{R1}^{1}_{R2} ; with x = ct/n, e^{−αT OT x} = e^{−t/τph}, hence τ_{ph} =_{cαT OT}^{n} . Numbers: α_{TOT} = 5000 m^{−1}, τ_{ph} = 3.5/(3 × 10^{8} · 5000) ≃ 2.3 ps. Direct modulation (on/off of the current): bandwidth limited by t_{r} (at most about 3.5 GHz), plus frequency drift due to carrier-induced index changes; external modulation: the laser stays at steady state and a modulator changes the beam, bandwidth up to about 10 GHz. Relaxation oscillations: at turn-on n(t) grows up to n_{th}, the first burst of stimulated emission takes n below n_{th}, then the threshold is reached again: damped oscillations that limit the maximum modulation frequency. Mode hopping: T ↑⇒ λ_{0} ↑ (E_{0} ↓) but discontinuously, because the gain curve shifts to longer wavelengths and at some point another cavity mode is the most amplified.",
+  "open": 1,
+  "q": "Describe the time response and the modulation of a laser diode. Derive the photon lifetime and compute it for n = 3.5, α_{TOT} = 50 cm^{−1}. Compare direct and external modulation, explain relaxation oscillations and explain mode hopping with temperature."
+ },
+ "N10.1": {
+  "id": "N10.1",
+  "sec": "10.1",
+  "why": "In all FETs a gate potential controls the conductivity of the channel between source and drain; the gate contact must be insulated from the channel in one of these four ways.",
+  "q": "Which of the following pairs of gate-isolation strategy and device is correct?",
+  "o": [
+   "Schottky barrier – JFET; reverse-biased pn junction – MESFET; oxide – MOSFET",
+   "reverse-biased pn junction – JFET; Schottky barrier – MESFET; oxide – MOSFET",
+   "reverse-biased pn junction – MESFET; Schottky barrier – JFET; oxide – HFET",
+   "oxide – HFET; heterojunction – JFET; Schottky barrier – MOSFET"
+  ],
+  "a": 1
+ },
+ "N10.2": {
+  "id": "N10.2",
+  "sec": "10.1",
+  "why": "The depleted part W (x) of the channel thickness h does not conduct, so the conducting thickness is h − W (x).",
+  "q": "In a MESFET the gate voltage controls the drain current by:",
+  "o": [
+   "changing the depth of the space-charge region under the gate",
+   "injecting minority carriers into the channel from the gate",
+   "changing the thickness of the gate oxide",
+   "changing the doping of the channel layer"
+  ],
+  "a": 0
+ },
+ "N10.3": {
+  "id": "N10.3",
+  "sec": "10.1",
+  "why": "Even the gate current of the MESFET is low enough for many applications.",
+  "q": "Compared with a MESFET, a JFET has:",
+  "o": [
+   "a larger gate current than the MESFET",
+   "no depletion region under the gate",
+   "a much smaller gate current than the MESFET",
+   "a gate insulated by an oxide"
+  ],
+  "a": 2
+ },
+ "N10.4": {
+  "id": "N10.4",
+  "sec": "10.1",
+  "why": "The substrate must have high resistivity so that the drain current flows only in the channel.",
+  "q": "Why is a semi-insulating substrate (for example SiC) used for a MESFET?",
+  "o": [
+   "to increase the channel conductance and the mobility",
+   "to avoid leakage from the channel to the substrate",
+   "to create the Schottky barrier of the gate",
+   "to increase the electron mobility in the channel"
+  ],
+  "a": 1
+ },
+ "N10.5": {
+  "id": "N10.5",
+  "sec": "10.1.1",
+  "why": "Saturation (V_{DS} > V_{DS,SAT} ) means pinch-off at the drain end of the channel; in saturation I_{D} is almost independent of V_{DS}. [§10.1.1] p",
+  "q": "In the linear (ohmic) region of a MESFET, for small V_{DS}:",
+  "o": [
+   "the current is independent of V_{DS}",
+   "the channel is in pinch-off at the drain end",
+   "the current saturates at g_{0}V_{P} /3 for any V_{GS}",
+   "the device behaves as a resistor controlled by V_{GS}"
+  ],
+  "a": 3
+ },
+ "N10.6": {
+  "id": "N10.6",
+  "sec": "10.1.2",
+  "why": "I_{D} = qN_{D}Z(h − W (x))µ_{n} dV/dx with W (x) = 2ε(V (x) − V_{GS} + V_{bi})/qN_{D}; I_{D} is constant along the channel, so it can be integrated from 0 to L.",
+  "q": "The model I_{D}(V_{DS}) of the MESFET is derived assuming:",
+  "o": [
+   "saturated velocity everywhere and ballistic transport",
+   "a uniform depletion width along the whole channel",
+   "negligible gate–channel field and a two-dimensional problem",
+   "v = µE with constant mobility and a one-dimensional (gradual channel) problem"
+  ],
+  "a": 3
+ },
+ "N10.7": {
+  "id": "N10.7",
+  "sec": "10.1.2",
+  "why": "It is the voltage that makes the depletion width W = h (channel completely depleted): p h = 2εV_{P} /qN_{D}.",
+  "q": "The pinch-off voltage of a MESFET with doping N_{D} and channel thickness h is: qN_{D}h",
+  "o": [
+   "V_{P} = 2ε qN_{D}h^{2}",
+   "V_{P} = 2ε 2ε",
+   "V_{P} = qN_{D}h^{2} qN_{D}h^{3}",
+   "V_{P} = ε"
+  ],
+  "a": 1
+ },
+ "N10.8": {
+  "id": "N10.8",
+  "sec": "10.1.2",
+  "why": "Pinch-off condition at x = L: W (L) = h, i.e. V_{DS,SAT} −V_{GS} +V_{bi} = V_{P} . More negative V_{GS} gives a smaller V_{DS,SAT} .",
+  "q": "The saturation drain voltage of a MESFET is:",
+  "o": [
+   "V_{DS,SAT} = V_{GS} + V_{bi} + V_{P}",
+   "V_{DS,SAT} = V_{P} whatever V_{GS}",
+   "V_{DS,SAT} = V_{GS} − V_{bi} + V_{P}",
+   "V_{DS,SAT} = V_{bi} − V_{P}"
+  ],
+  "a": 2
+ },
+ "N10.9": {
+  "id": "N10.9",
+  "sec": "10.1.2",
+  "why": "It is the conductance G = σA/L of the neutral channel of area Zh and length L.",
+  "q": "The channel conductance with a fully open channel is: qN_{D}µ_{n}Zh",
+  "o": [
+   "g_{0} = L qN_{D}µ_{n}L",
+   "g_{0} = Zh εZh",
+   "g_{0} = L",
+   "g_{0} = qN_{D}µ_{n}ZhL"
+  ],
+  "a": 0
+ },
+ "N10.10": {
+  "id": "N10.10",
+  "sec": "10.1.2",
+  "why": "V_{bi} − V_{GS} = 0 ⇒ I_{DS}^{SAT} = g_{0}V_{P} /3 = 10 mS · 1 V = 10 mA, with V_{DS,SAT} = V_{P} = 3 V.",
+  "q": "A MESFET has g_{0} = 10 mS, V_{P} = 3 V and, at V_{GS} = V_{bi} (the depletion width is negligible), it is in saturation. The saturation current is, using \" # _{SAT} V_{P} 2(V_{bi} − V_{GS})^{3/2} I_{DS} = g_{0} − (V_{bi} − V_{GS}) + : 3^{1/2} 3V_{P}",
+  "o": [
+   "30 mA",
+   "10 mA",
+   "3.3 mA",
+   "0 mA"
+  ],
+  "a": 1
+ },
+ "N10.11": {
+  "id": "N10.11",
+  "sec": "10.1.2",
+  "why": "g_{0}[V_{P} /3 − V_{P} + 2V_{P} /3] = 0.",
+  "q": "With the same expression of I_{DS}^{SAT} , the saturation current is zero when:",
+  "o": [
+   "V_{bi} − V_{GS} = V_{P} , the channel is completely depleted at zero drain voltage",
+   "V_{GS} = V_{bi}",
+   "V_{GS} = 0 always",
+   "V_{bi} − V_{GS} = 0 and V_{DS} = 0"
+  ],
+  "a": 0
+ },
+ "N10.12": {
+  "id": "N10.12",
+  "sec": "10.1.3",
+  "why": "g_{m} depends on g_{0} = qN_{D}µ_{n}Zh/L.",
+  "q": "The transconductance g_{m} = ∂I_{D}/∂V_{GS}|_{VDS} of a MESFET increases when:",
+  "o": [
+   "the channel length L increases and the mobility decreases",
+   "the mobility µ_{n} decreases and the doping is lowered",
+   "the channel doping is reduced to zero",
+   "the length L decreases or the mobility increases"
+  ],
+  "a": 3
+ },
+ "N10.13": {
+  "id": "N10.13",
+  "sec": "10.1.3",
+  "why": "Part of V_{GS} drops on the series resistance, reducing the effective gate control. Example: g_{m} = 100 mS, R_{sc} + R_{s} = 5 Ω: g_{m}^{′} = 100/1.5 = 67 mS.",
+  "q": "Because of the source parasitic resistances R_{sc}, R_{s} the extrinsic transconductance is:",
+  "o": [
+   "g_{m}^{′} = g_{m} [1 + (R_{sc} + R_{s})g_{m}], larger than g_{m}",
+   "g_{m}^{′} = g_{m} − R_{sc} − R_{s} _{′} g_{m}",
+   "g_{m} = , smaller than g_{m} 1 + (R_{sc} + R_{s})g_{m}",
+   "g_{m}^{′} = g_{m}(R_{sc} + R_{s})"
+  ],
+  "a": 2
+ },
+ "N10.14": {
+  "id": "N10.14",
+  "sec": "10.1.3",
+  "why": "Derivative of I_{DS}^{SAT} with respect to V_{GS}.",
+  "q": "In the saturation regime the transconductance of the MESFET is g_{m,sat} = h i p g_{0} 1 − (V_{bi} − V_{GS})/V_{P} . It is therefore:",
+  "o": [
+   "maximum at pinch-off, where the channel closes",
+   "independent of V_{GS} in saturation",
+   "maximum at V_{GS} = V_{bi}, vanishing at pinch-off",
+   "negative for V_{GS} > V_{bi} and positive otherwise"
+  ],
+  "a": 2
+ },
+ "N10.15": {
+  "id": "N10.15",
+  "sec": "10.1.4",
+  "why": "Shorter channels give higher f_{T} .",
+  "q": "The unity-current-gain frequency of a FET is:",
+  "o": [
+   "f_{T} = 2πt_{tr}",
+   "f_{T} = t_{tr}/2π, with t_{tr} the gate delay",
+   "f_{T} = 1/(2πτ_{sp})",
+   "f_{T} = 1/(2πt_{tr}), with t_{tr} = L/v_{s}"
+  ],
+  "a": 3
+ },
+ "N10.16": {
+  "id": "N10.16",
+  "sec": "10.1.4",
+  "why": "t_{tr} = L/v_{s} = 2 × 10^{−5} cm/1 × 10^{7} cm/s = 2 ps; f_{T} = 1/(2π · 2 ps) ≃ 80 GHz.",
+  "q": "A FET has L = 0.2 µm and electrons travel at the saturation velocity v_{s} = 1 × 10^{7} cm/s. Its f_{T} is about:",
+  "o": [
+   "80 GHz",
+   "8 GHz",
+   "500 GHz",
+   "800 MHz v_{s}E_{crit}"
+  ],
+  "a": 0
+ },
+ "N10.17": {
+  "id": "N10.17",
+  "sec": "10.1.4",
+  "why": "f_{T} = v_{s}/2πL and V_{DS,max} = E_{crit}L, so L cancels: for the same JFoM, higher f_{T} means lower V_{max}.",
+  "q": "The Johnson figure of merit is JFoM = f_{T} · V_{DS,max} = . It is therefore: 2π",
+  "o": [
+   "proportional to the channel length L of the device",
+   "independent of the geometry and showing a trade-off between frequency and power",
+   "inversely proportional to the saturation velocity v_{s}",
+   "independent of the material and only dependent on the geometry"
+  ],
+  "a": 1
+ },
+ "N10.18": {
+  "id": "N10.18",
+  "sec": "10.1.4",
+  "why": "f_{T} · V_{max} = 1000 GHz V, so f_{T,B} = 1000/50 = 20 GHz.",
+  "q": "Device A has f_{T} = 100 GHz and V_{max} = 10 V; device B has the same JFoM and V_{max} = 50 V. The cut-off frequency of B is:",
+  "o": [
+   "500 GHz",
+   "20 GHz",
+   "100 GHz",
+   "2 GHz"
+  ],
+  "a": 1
+ },
+ "N10.19": {
+  "id": "N10.19",
+  "sec": "10.2.1",
+  "why": "After each collision the electron loses its excess energy (electron gas in thermal equilibrium); µ ↑ when τ_{sc} ↑.",
+  "q": "At low electric field the drift velocity is v = µE with µ = qτ_{sc}/m^{∗}, where τ_{sc} is:",
+  "o": [
+   "the lifetime of the minority carriers",
+   "the transit time through the channel",
+   "the photon lifetime",
+   "the mean time between two scattering events"
+  ],
+  "a": 3
+ },
+ "N10.20": {
+  "id": "N10.20",
+  "sec": "10.2.1",
+  "why": "T ↑⇒ scattering ↑⇒ τ_{sc} ↓⇒ µ ↓.",
+  "q": "When the temperature of a semiconductor increases (low field), the mobility of electrons:",
+  "o": [
+   "decreases, because phonon scattering increases",
+   "increases, because the electrons have more energy",
+   "does not change, since the mobility depends on doping only",
+   "increases, because the doping is ionized"
+  ],
+  "a": 0
+ },
+ "N10.21": {
+  "id": "N10.21",
+  "sec": "10.2.1",
+  "why": "The total scattering rate is the sum 1/τ_{sc} = 1/τ_{sc,imp} + 1/τ_{sc,latt}; the impurity term grows with N_{D} (Matthiessen’s rule).",
+  "q": "Increasing the doping of a semiconductor, the electron mobility:",
+  "o": [
+   "increases because there are more electrons",
+   "does not change",
+   "decreases because of scattering from ionized impurities",
+   "increases because the phonon scattering is screened"
+  ],
+  "a": 2
+ },
+ "N10.22": {
+  "id": "N10.22",
+  "sec": "10.2.1",
+  "why": "1/τ = 1/0.2 + 1/0.3 = 5 + 3.33 = 8.33 ps^{−1} ⇒ τ = 0.12 ps: always shorter than the shortest one.",
+  "q": "Two scattering mechanisms have τ_{imp} = 0.2 ps and τ_{latt} = 0.3 ps. The total scattering time is:",
+  "o": [
+   "0.5 ps",
+   "0.25 ps",
+   "0.12 ps",
+   "0.06 ps"
+  ],
+  "a": 2
+ },
+ "N10.23": {
+  "id": "N10.23",
+  "sec": "10.2.2",
+  "why": "Energy ↑⇒ scattering ↑⇒ τ_{sc} ↓⇒ µ ↓: the velocity saturates at v_{s}.",
+  "q": "At very high electric field the mobility (and the velocity) of the electrons in silicon:",
+  "o": [
+   "decreases and saturates, because of the larger scattering",
+   "increases linearly with the field because the carriers are faster",
+   "has a pronounced peak and then decreases, as in GaAs",
+   "becomes infinite because the scattering time vanishes"
+  ],
+  "a": 0
+ },
+ "N10.24": {
+  "id": "N10.24",
+  "sec": "10.2.2",
+  "why": "Negative differential mobility is exploited in Gunn diodes. Silicon does not show the peak.",
+  "q": "The velocity–field curve of GaAs shows a peak followed by a decrease because:",
+  "o": [
+   "the impurities are ionized by the high field",
+   "the electrons recombine with the holes in the channel",
+   "the phonon energy is too low to scatter the electrons",
+   "electrons jump into a higher valley (Gunn effect)"
+  ],
+  "a": 3
+ },
+ "N10.25": {
+  "id": "N10.25",
+  "sec": "10.2.3",
+  "why": "Mobility is related to scattering, which is absent in ballistic transport.",
+  "q": "In ultra-scaled (sub-µm) devices:",
+  "o": [
+   "the mobility is always higher than in bulk and describes the transport",
+   "electrons can travel without scattering (ballistic transport)",
+   "the electrons always reach thermal equilibrium with the lattice",
+   "the drift velocity is always given by v = µE with the bulk mobility"
+  ],
+  "a": 1
+ },
+ "N10.26": {
+  "id": "N10.26",
+  "sec": "10.2.4",
+  "why": "The potential perturbations from vibrating atoms scatter electrons. Phonons are not localized particles: a well defined energy ℏω means a well defined momentum, so by Heisenberg their position is undefined.",
+  "q": "Which statement on phonon scattering is correct?",
+  "o": [
+   "phonons are quanta of lattice vibration, with energy ℏω",
+   "phonons are localized particles whose scattering is negligible",
+   "only optical phonons exist in crystals with two atoms",
+   "phonons can be emitted by an electron of any energy"
+  ],
+  "a": 0
+ },
+ "N10.27": {
+  "id": "N10.27",
+  "sec": "10.2.4",
+  "why": "Ionized impurity scattering: dopants (N_{D} ↑⇒ scattering ↑) surrounded by a cloud of free carriers that partially screens them.",
+  "q": "Alloy scattering is due to:",
+  "o": [
+   "the ionized dopants surrounded by free carriers",
+   "the vibrations of the atoms of the lattice",
+   "the random arrangement of the atoms in the lattice",
+   "the mutual collisions among the electrons"
+  ],
+  "a": 2
+ },
+ "N10.28": {
+  "id": "N10.28",
+  "sec": "10.3",
+  "why": "The disadvantage: since J ∝ nqµE a high current requires a high n, that is heavy doping, which lowers µ; and ∆E_{d} and ∆E_{a} cannot both be small (e.g. shallow donors but deep acceptors: few holes).",
+  "q": "Which of the following is an advantage of wide-bandgap semiconductors?",
+  "o": [
+   "low critical field and high mobility at high doping",
+   "high critical field and operation at high temperature",
+   "easy doping of both n and p type with shallow levels",
+   "a low breakdown voltage at high temperature"
+  ],
+  "a": 1
+ },
+ "N10.29": {
+  "id": "N10.29",
+  "sec": "10.3",
+  "why": "",
+  "q": "What is the solution proposed for WBG semiconductors to obtain a high carrier density without doping the channel?",
+  "o": [
+   "use very thick doped channels to increase the carrier number",
+   "increase the temperature to ionize the dopants",
+   "use only p-type channels with deep acceptors",
+   "use modulation doping (MODFET) or polar heterostructures"
+  ],
+  "a": 3
+ },
+ "N10.30": {
+  "id": "N10.30",
+  "sec": "10.4",
+  "why": "Electrons from the donor layer fall into the lower-gap material (GaAs) forming a triangular quantum well with a 2-DEG; the ionized impurities are far from the electrons, so impurity scattering is suppressed.",
+  "q": "In a MODFET (modulation-doped FET), the channel is:",
+  "o": [
+   "heavily doped to maximize the carrier density",
+   "made of the wide-gap material, like the donor layer",
+   "the same layer as the donor layer, doped at the same level",
+   "undoped and separated from the donor layer by a spacer"
+  ],
+  "a": 3
+ },
+ "N10.31": {
+  "id": "N10.31",
+  "sec": "10.4.1",
+  "why": "",
+  "q": "The role of the undoped AlGaAs spacer in a MODFET is to:",
+  "o": [
+   "increase the doping of the 2-DEG region",
+   "separate the ionized donors from the 2-DEG",
+   "make the band bending vanish at the interface",
+   "form the Schottky gate on top of the structure"
+  ],
+  "a": 1
+ },
+ "N10.32": {
+  "id": "N10.32",
+  "sec": "10.4.1",
+  "why": "Other advantages: high µ, superior channel materials can be used (very thin active region), and the 2-DEG density depends on ∆E_{C} between donor layer and channel.",
+  "q": "Which is an advantage of the HFET/MODFET over a doped-channel FET?",
+  "o": [
+   "a lower mobility, which reduces the leakage",
+   "a thicker active region than the doped-channel FET",
+   "better performance at low temperature (no freeze-out)",
+   "the carrier density does not depend on the band discontinuity"
+  ],
+  "a": 2
+ },
+ "N10.33": {
+  "id": "N10.33",
+  "sec": "10.4.1–10.4.2",
+  "why": "It is one of the problems of the approach with fully doped donor layer, together with a not very high 2-DEG density; ω-doping (a ∼ 1 nm doped sheet) avoids it, at higher cost.",
+  "q": "The parasitic channel of a MODFET:",
+  "o": [
+   "can form in the donor layer if it is wrongly doped",
+   "forms in the substrate below the 2-DEG",
+   "is just another name for the 2-DEG",
+   "appears only at low temperature in the channel"
+  ],
+  "a": 0
+ },
+ "N10.34": {
+  "id": "N10.34",
+  "sec": "10.4.2",
+  "why": "Parasitic-channel charge n_{par} is neglected.",
+  "q": "In the ω-doped MODFET, the charge neutrality implies:",
+  "o": [
+   "N_{D} = n_{s} − n_{m}",
+   "N_{D} = n_{m} + n_{par} + n_{s} ≃ n_{m} + n_{s} (n_{m} = carriers at the gate metal, n_{s} = 2-DEG)",
+   "N_{D} = n^{2}_{s}",
+   "n_{s} = 0 at equilibrium"
+  ],
+  "a": 1
+ },
+ "N10.35": {
+  "id": "N10.35",
+  "sec": "10.4.3",
+  "why": "D is the distance gate–2-DEG: d is the AlGaAs thickness and ∆d the penetration of the 2-DEG in the GaAs.",
+  "q": "The sheet density of the 2-DEG as a function of gate voltage is n_{s}(V_{G}) = qN_{D}d^{′} + ε (V_{G} − φ_{B} + ∆E_{C}/q) , with D = d + ∆d. In this formula, ∆d is: qD",
+  "o": [
+   "the distance of the 2-DEG from the interface",
+   "the thickness of the gate metal",
+   "the width of the gate electrode",
+   "the thickness of the spacer layer only"
+  ],
+  "a": 0
+ },
+ "N10.36": {
+  "id": "N10.36",
+  "sec": "10.4.3",
+  "why": "If d^{′} is closer to the gate most of the charge sits on the gate; if it is closer to the channel most is in the 2-DEG. (The gate term vanishes at V_{G} = φ_{B} − ∆E_{C}/q.)",
+  "q": "For a δ-doped MODFET, the lever rule says that if the doped sheet is at d^{′} = D/2, the sheet donor charge is divided:",
+  "o": [
+   "entirely on the gate, whatever d^{′}",
+   "entirely in the 2-DEG, whatever d^{′}",
+   "in the ratio of the dielectric constants",
+   "in equal parts between the gate and the 2-DEG"
+  ],
+  "a": 3
+ },
+ "N10.37": {
+  "id": "N10.37",
+  "sec": "10.4.3",
+  "why": "∆n_{s} =_{qD}^{ε} V_{G}, ∆Q_{2DEG} = C_{G}∆V_{G}.",
+  "q": "The gate capacitance per unit area of the MODFET is:",
+  "o": [
+   "C_{G} = εD",
+   "C_{G} = qD/ε",
+   "C_{G} = ε/D",
+   "C_{G} = εd^{′}/D^{2}"
+  ],
+  "a": 2
+ },
+ "N10.38": {
+  "id": "N10.38",
+  "sec": "10.4.3",
+  "why": "∆n_{s} = C_{G}∆V_{G}/q = 3.2 × 10^{−7} · 0.5/1.6 × 10^{−19} = 1 × 10^{12} cm^{−2}.",
+  "q": "A MODFET has C_{G} = 3.2×10^{−7} F/cm^{2}. When the gate voltage changes by ∆V_{G} = 0.5 V the 2-DEG density changes by:",
+  "o": [
+   "1 × 10^{10} cm^{−2}",
+   "1 × 10^{14} cm^{−2}",
+   "1 × 10^{12} cm^{−2}",
+   "2 × 10^{12} cm^{−2} ∆E_{C} qN_{D}d^{′}"
+  ],
+  "a": 2
+ },
+ "N10.39": {
+  "id": "N10.39",
+  "sec": "10.4.4",
+  "why": "V_{G} > 0 ⇒ n_{s} ↑ (more current); V_{G} < V_{P} ⇒ no channel.",
+  "q": "The pinch-off voltage of a MODFET is V_{P} = φ_{B} − − . It is the gate voltage q ε for which:",
+  "o": [
+   "the gate current is maximum",
+   "the 2-DEG density is maximum",
+   "the channel is in saturation",
+   "the 2-DEG is completely depleted, n_{s}(V_{P} ) = 0"
+  ],
+  "a": 3
+ },
+ "N10.40": {
+  "id": "N10.40",
+  "sec": "10.4.4",
+  "why": "V_{P} = 0.8 − 0.3 − 0.9 = −0.4 V: the channel exists at V_{G} = 0 and is depleted with a negative gate voltage.",
+  "q": "A MODFET has φ_{B} = 0.8 V, ∆E_{C} = 0.3 eV and qN_{D}d^{′}/ε = 0.9 V. Its pinch-off voltage and mode of operation are:",
+  "o": [
+   "V_{P} = −0.4 V: depletion-mode (normally on)",
+   "V_{P} = +0.4 V: enhancement-mode (normally off)",
+   "V_{P} = −1.4 V: normally off",
+   "V_{P} = 0 V"
+  ],
+  "a": 0
+ },
+ "N10.41": {
+  "id": "N10.41",
+  "sec": "10.4.4",
+  "why": "The term −qN_{D}d^{′}/ε gets larger. A larger φ_{B} or a smaller ∆E_{C} makes V_{P} more positive.",
+  "q": "The V_{P} of a MODFET becomes more negative when:",
+  "o": [
+   "the Schottky barrier φ_{B} increases",
+   "N_{D} or d^{′} increases",
+   "the conduction band discontinuity ∆E_{C} decreases",
+   "N_{D} decreases"
+  ],
+  "a": 1
+ },
+ "N10.42": {
+  "id": "N10.42",
+  "sec": "10.5",
+  "why": "Piezoelectric polarization P_{PZ} appears only when the crystal is strained (it depends on the lattice constants); in III–N it is always present when layers are grown on each other (AlGaN on GaN is in tensile strain). Total P = P_{SP} + P_{PZ}.",
+  "q": "The spontaneous polarization of GaN is due to:",
+  "o": [
+   "the strain due to the lattice mismatch with the substrate",
+   "the difference of electronegativity between Ga and N",
+   "the ionized dopants in the barrier",
+   "the applied gate voltage and the bias"
+  ],
+  "a": 1
+ },
+ "N10.43": {
+  "id": "N10.43",
+  "sec": "10.5",
+  "why": "Critical thickness: V_{π,crit} = E_{π}d_{crit} ≃ E_{G}/q ⇒ d_{crit} = E_{G}/(qE_{π}); Q_{scr} = Q_{π} − εE_{G}/(qd). For d > d_{crit} the valence band crosses E_{F} (or the surface-donor level E_{DD} reaches E_{F} ) and the screening dipole forms.",
+  "q": "In a thick, polar semiconductor layer the polarization dipole ±Q_{π} at the ends of the crystal is:",
+  "o": [
+   "never screened, whatever the thickness",
+   "screened only by the applied bias",
+   "screened by the gate metal only",
+   "screened by an equal and opposite charge"
+  ],
+  "a": 3
+ },
+ "N10.44": {
+  "id": "N10.44",
+  "sec": "10.5",
+  "why": "d_{crit} = E_{G}/(qE_{π}) = 3.4 V/(3 × 10^{6} V/cm) = 1.13 × 10^{−6} cm ≃ 11 nm.",
+  "q": "A GaN layer has E_{G} = 3.4 eV and a polarization field E_{π} = 3 MV/cm. The critical thickness above which screening starts is about:",
+  "o": [
+   "11 nm",
+   "1.1 nm",
+   "110 nm",
+   "3.4 µm"
+  ],
+  "a": 0
+ },
+ "N10.45": {
+  "id": "N10.45",
+  "sec": "10.5",
+  "why": "N_{DD}^{+} = [1 − F_{D}(E_{DD})]N_{DD} increases with thickness; charge balance Q_{π} = N_{DD}^{+} + N_{D}w_{d}.",
+  "q": "In GaN and AlGaN the screening charge can be provided by:",
+  "o": [
+   "only the dopants of the donor layer",
+   "only the charge of the gate metal",
+   "holes at the surface or ionized surface donors",
+   "free carriers of the substrate only"
+  ],
+  "a": 2
+ },
+ "N10.46": {
+  "id": "N10.46",
+  "sec": "10.5.1",
+  "why": "The electrons come from ionized surface donors; AlGaN grown on GaN is under tensile strain.",
+  "q": "In an AlGaN/GaN heterostructure, the 2-DEG:",
+  "o": [
+   "needs a heavily doped AlGaN barrier layer to form",
+   "forms at the free surface of the AlGaN layer",
+   "forms without any doping, thanks to the polarization charge",
+   "exists only if the gate voltage is positive"
+  ],
+  "a": 2
+ },
+ "N10.47": {
+  "id": "N10.47",
+  "sec": "10.5.1",
+  "why": "",
+  "q": "Compared with the MODFET, in the polar HEMT:",
+  "o": [
+   "the 2-DEG comes from the polarization charge, not doping",
+   "the 2-DEG originates from a doped donor layer",
+   "there is no 2-DEG",
+   "the channel must be doped"
+  ],
+  "a": 0
+ },
+ "N10.48": {
+  "id": "N10.48",
+  "sec": "10.6",
+  "why": "R_{CH} ∝ L_{g}, R_{D} ∝ V_{br} (drift region that sustains the drain voltage). [§10.6] 2_{4V} 2",
+  "q": "The on-resistance of a GaN HEMT is R_{on} = R_{CH} + R_{D}. To obtain a large breakdown voltage the gate–drain distance L_{GD} must be:",
+  "o": [
+   "smaller, which also reduces R_{D}",
+   "zero, with no cost in R_{D}",
+   "independent of the breakdown voltage",
+   "larger, at the cost of a higher R_{D}"
+  ],
+  "a": 3
+ },
+ "N10.49": {
+  "id": "N10.49",
+  "sec": "10.6.1",
+  "why": "V_{br} =_{2}^{1}E_{crit}W_{D}, R_{D} ∝_{µN}^{WD}_{D} ∝_{µεE}^{WD}_{crit} ∝_{µεE}^{br}_{crit3} . The JFoM, in contrast, applies to high-frequency devices.",
+  "q": "The Baliga figure of merit is:",
+  "o": [
+   "v_{s}E_{crit}/2π, for high-frequency performance",
+   "µεE_{crit}^{3} , for power switching",
+   "µ ε E_{crit}, independent of V_{br}",
+   "f_{T} · L_{g}, for high-frequency performance"
+  ],
+  "a": 1
+ },
+ "N10.50": {
+  "id": "N10.50",
+  "sec": "10.6.1",
+  "why": "R_{D} ∝ 1/E_{crit}^{3} .",
+  "q": "A material has a critical field 10 times larger than silicon, and the same µ and ε. For the same breakdown voltage, the drift resistance is smaller by a factor of:",
+  "o": [
+   "1000",
+   "10",
+   "100",
+   "10^{4}"
+  ],
+  "a": 0
+ },
+ "N10.51": {
+  "id": "N10.51",
+  "sec": "10.6.1",
+  "why": "From R_{D} ∝ 4V_{br}^{2} /(µεE_{crit}^{3} ).",
+  "q": "Doubling the required breakdown voltage of a power FET made of the same material, the drift resistance R_{D} (same drift doping optimized) becomes:",
+  "o": [
+   "two times larger",
+   "two times smaller",
+   "four times larger, since R_{D} ∝ V_{br}^{2}",
+   "unchanged"
+  ],
+  "a": 2
+ },
+ "N10.52": {
+  "id": "N10.52",
+  "sec": "10.1.1–10.1.2",
+  "why": "Hypotheses: v = µE with constant µ; gradual channel approximation (the field along the channel is much smaller than the gate–channel field, one-dimensional q problem). Along the channel the depletion width is W (x) =^{2ε(V (x)}_{qN}^{−V}_{D}^{GS+Vbi)} and the conducting thickness is h − W (x). I_{D} = qN_{D}Z(h − W (x))µ_{n }^{dV} , I_{D} constant. Then \u0014 \u0015 dx q I_{D} dx = qN_{D}Zµ_{n} h −^{2ε(V −}_{qN}^{VGS}_{D}^{+Vbi)} dV and, integrating from 0 to L (V = 0 → V_{DS}): \u001a \u001b h i I_{D} = g_{0} V_{DS} −_{3V}^{2}_{1/2} (V_{DS} − V_{GS} + V_{bi})^{3/2} − (V_{bi} − V_{GS})^{3/2} , with g_{0} =^{qND}_{L}^{µnZh} (conductance P_{2} with the channel fully open) and V_{P} =^{qNDh} . Pinch-off when the depletion width at the drain end 2ε \u0014_{3/2} \u0015 equals h, W (L) = h: V_{DS,SAT} = V_{GS} −V_{bi}+V_{P} , and I_{DS}^{SAT} = g_{0}^{V}_{3}^{P} − (V_{bi} − V_{GS}) +^{2(Vbi−V}_{1}^{GS}_{/2}^{)} . h i^{3V}P p Linear regime (V_{DS} ≪): resistor, I_{D} ≃ g_{0} 1 − (V_{bi} − V_{GS})/V_{P} V_{DS} whose slope decreases when V_{GS} becomes more negative; saturation (V_{DS} > V_{DS,SAT} ): the channel is in pinch-off, I_{D} almost constant.",
+  "open": 1,
+  "q": "Derive the drain current I_{D}(V_{DS}) of a MESFET in the gradual channel approximation. State the hypotheses, define g_{0} and V_{P} , obtain the pinch-off condition, V_{DS,SAT} and I_{DS}^{SAT} , and describe the linear and saturation regimes."
+ },
+ "N10.53": {
+  "id": "N10.53",
+  "sec": "10.1.3–10.1.4",
+  "why": "g_{m} = ∂I_{D}/∂V_{GS}|_{VDS} measures the control of the gate on I_{D}; g_{m} ∝ g_{0} = qN_{D}µ_{n}Zh/L, so a short channel and a high mobility increase g_{m}. In saturation h i p g_{m,sat} = g_{0} 1 − (V_{bi} − V_{GS})/V_{P} , in the ohmic regime g_{m,ohmic} ∝ 1/(V_{bi} − V_{GS})^{1/2}. With the source resistances R_{sc}, R_{s}: g_{m}^{′} =_{1+(Rsc}^{g}_{+}^{m}_{Rs)gm} < g_{m}. The unity-gain frequency is f_{T} = 1/(2πt_{tr}) with t_{tr} = L/v_{s} (the saturation velocity is a property of the material), so L ↓⇒ f_{T} ↑. JFoM = f_{T} V_{DS,max} =_{2}^{v}_{πL}^{s} E_{crit}L =^{vsE}_{2π}^{crit} : L cancels, so it depends only on intrinsic properties and allows a comparison between materials; for fixed JFoM, f_{T} and V_{max} are inversely proportional (high-frequency vs high-power device). Numbers: t_{tr} = 2 × 10^{−5} cm/1 × 10^{7} cm/s = 2 ps, f_{T} = 1/(2π · 2 ps) ≃ 80 GHz.",
+  "open": 1,
+  "q": "Define the transconductance and the figures of merit of a MESFET: g_{m} (ohmic and saturation), the effect of the parasitic resistances, f_{T} and the Johnson figure of merit. Why is the JFoM independent of the geometry, and what trade-off does it show? Compute f_{T} for L = 0.2 µm and v_{s} = 1 × 10^{7} cm/s."
+ },
+ "N10.54": {
+  "id": "N10.54",
+  "sec": "10.2",
+  "why": "Low field: electrons collide with phonons, impurities and alloy disorder and lose the excess energy; v_{drift} = −aτ_{sc} = −_{m}^{qE}_{∗} τ_{sc} = µE with µ = qτ_{sc}/m^{∗}. Total rate 1/τ_{sc} = 1/τ_{sc,imp}+ 1/τ_{sc,latt}. T ↑⇒ phonon scattering ↑⇒ τ_{sc} ↓⇒ µ ↓; high doping ⇒ ionized impurities (screened only partially by the cloud of free carriers) ⇒ µ ↓. Phonons: quanta of lattice vibration ℏω (optical, acoustic), vibrating atoms perturb the potential; emission starts only when the electron energy is > ℏω; dominant at high T and field. Alloy: random positions of the atoms in the lattice ⇒ random potential fluctuations. High field: the bands are strongly bent and the electrons gain energy far above E_{c}; energy ↑⇒ scattering ↑⇒ τ_{sc} ↓⇒ µ ↓ and the velocity saturates at v_{s} (silicon). In direct-gap materials such as GaAs electrons may jump into a higher valley with larger effective mass, so v decreases after a peak (Gunn diodes). In sub-µm devices electrons can move without scattering over some distance (ballistic transport), where mobility is no longer meaningful.",
+  "open": 1,
+  "q": "Explain carrier transport in semiconductors for FETs: mobility and scattering time, Matthiessen’s rule, the three causes of scattering (phonons, impurities, alloy), the behaviour at high field (velocity saturation, GaAs peak, Gunn effect) and in ultra-scaled devices."
+ },
+ "N10.55": {
+  "id": "N10.55",
+  "sec": "10.2–10.4.2",
+  "why": "WBG: high E_{crit}, high carrier velocity, high-temperature operation; but J ≃ nqµE needs a high n, hence heavy doping, hence µ ↓ (impurity scattering), and donor and acceptor binding energies ∆E_{d}, ∆E_{a} cannot both be small (e.g. shallow donors but deep acceptors give few holes in the VB). Solution: do not dope the channel and use heterostructures (MODFET, polar FET). MODFET: in a doped-channel FET (MOSFET, MESFET, JFET) the channel is doped (low µ, and low n for WBG); in modulation doping the channel is separated from the donor layer: gate / n^{+}-AlGaAs donor layer / undoped AlGaAs spacer / undoped GaAs channel. Electrons move from the donor layer to the lower-gap GaAs, forming a dipole; the conduction band bends into a triangular quantum well that confines them in a few nm (2-DEG). Advantages: high µ (no impurity scattering), good performance at low T (no freeze-out), superior channel materials can be used, and a high 2-DEG density that depends on ∆E_{C}. Problems: the 2-DEG charge is not very high and a wrong doping can create a parasitic channel in the AlGaAs layer. ω-doping: only a very thin layer (∼ 1 nm) is doped, a better but more expensive process; charge neutrality N_{D} = n_{m} + n_{par} + n_{s}.",
+  "open": 1,
+  "q": "Discuss the pros and cons of wide-bandgap semiconductors for FETs and explain why modulation doping is introduced. Describe the MODFET structure (donor layer, spacer, channel, 2-DEG), its advantages and the problems (parasitic channel); describe the ωdoping approach."
+ },
+ "N10.56": {
+  "id": "N10.56",
+  "sec": "10.4.2–10.4.4",
+  "why": "Notation: N_{D} = sheet density of donors in the ω layer at distance d^{′} from the gate (AlGaAs thickness d), n_{s} = 2-DEG density, n_{m} = density at the gate metal; D = d + ∆d where ∆d is the position of the 2-DEG in the GaAs. Neutrality: N_{D} = n_{m} + n_{par} + n_{s} ≃ n_{m} + n_{s}. Gauss: E_{2} = qn_{s}/ε between the ω layer and the 2-DEG, E_{1} = −qn_{m}/ε between gate and ω layer. Potential drops: V_{1} =^{qn}_{ε}^{m} d^{′} (gate to ω layer, d^{′} = d − d_{s}), V_{2} =^{qn}_{ε}^{s} d_{s} (ω layer to heterointerface, opposite sign because the field changes sign at the donor sheet), V_{∆d} =^{qn}_{ε}^{s} ∆d (field in the GaAs generated only by the 2-DEG; ∆d follows from the Schrödinger equation in the triangular well, E_{n} ≃ γ_{n}n_{s}^{2/3}, and Fermi–Dirac statistics). Going around the band profile: −V_{G}+φ_{B}−V_{1}+V_{2}−^{∆E}_{q}^{C} +V_{∆d} = 0; with n_{m} = N_{D}−n_{s} and d^{′}+d_{s} = d this gives −V_{G}+φ_{B}−^{∆E}_{q}^{C} = q ′ − qNDd^{′}+ε(VG−φB+∆EC/q) ′ _{ε} [N_{D}d n_{s}D], i.e. n_{s}(V_{G}) =_{qD} . Lever rule: N_{D}d /D is the part of the donor charge that goes into the 2-DEG: for d^{′} = D/2 it is N_{D}/2 (equal sharing with the gate); closer to the gate, most of the charge sits on the gate; closer to the channel, in the 2-DEG. ∆n_{s} =_{qD}^{ε} V_{G}: ∆Q = C_{G}∆V_{G}, C_{G} = ε/D (the AlGaAs layer is the dielectric of a capacitor). Pinch-off: n_{s}(V_{P} ) = 0 ⇒ V_{P} = φ_{B} −^{∆E}_{q}^{C} −^{qN}_{ε}^{Dd′} = 0.8 − 0.3 − 0.9 = −0.4 V: normally-on device.",
+  "open": 1,
+  "q": "Derive the 2-DEG density n_{s}(V_{G}) of the ω-doped MODFET and the pinch-off voltage. Draw the band profile, write the charge neutrality, the fields and the potential drops, go around the band profile and solve. Explain the lever rule and the gate capacitance. Compute V_{P} for φ_{B} = 0.8 V, ∆E_{C} = 0.3 eV, qN_{D}d^{′}/ε = 0.9 V."
+ },
+ "N10.57": {
+  "id": "N10.57",
+  "sec": "10.5–10.5.1",
+  "why": "GaN, AlGaN, InGaN have a hexagonal (wurtzite) lattice with alternating layers that form a series of dipoles: an intrinsic electric field exists even without doping or bias. P = P_{SP} + P_{PZ}. P_{SP} : always present, due to the difference of electronegativity between Ga and N, along the growth axis [0001]. P_{PZ}: only for strained crystals (lattice mismatch; AlGaN on GaN is in tension), depends on the lattice constants; always present in III–N heterostructures. Inside the crystal the polarization of adjacent layers cancels, leaving a charge dipole ±Q_{π} at the two ends, screened by an opposite charge ∓Q_{scr} (otherwise the field would be unsustainable). Screening: for d > d_{crit} =_{qE}^{EG}_{π} the valence band crosses E_{F} , holes accumulate at the surface and electrons move in the opposite direction: Q_{scr} = Q_{π} −^{εE}_{qd}^{G} → Q_{π} for thick layers. In GaN/AlGaN there is always a layer of surface donors (intrinsic, different from doping): when E_{DD} = E_{F} they ionize, N_{DD}^{+} = [1 − F_{D}(E_{DD})]N_{DD} grows with thickness, and Q_{π} = N_{DD}^{+} + N_{D}w_{d}. AlGaN/GaN (thin AlGaN on thick GaN, tensile strain): the net polarization charge Q^{NET}_{π} = Q^{AlGaN}_{π} − Q^{GaN}_{π} > 0 must be compensated by n_{s}, so the 2-DEG forms_{NET} for free, without doping or polarization bias. With E_{1} = E_{2} and the potential drops, n_{s} =^{Qπ dAlGaN}_{qD}^{−ε(φs−∆EC/q)}, D = ∆d+d_{AlGaN}; with the gate: n_{s}(V_{G}) =^{QNETπ dAlGaN+ε}_{qD}^{[VG−(φB−∆EC/q)]}. Difference from the MODFET: the 2-DEG comes from surface donors and from the polarization charge band bending, not from an added doped donor layer.",
+  "open": 1,
+  "q": "Describe the polar FET: spontaneous and piezoelectric polarization, the polarization dipole and its screening (critical thickness, charge of the screening), and the formation of the 2-DEG in an AlGaN/GaN heterostructure. Give n_{s} with and without gate voltage and compare with the MODFET."
+ },
+ "N10.58": {
+  "id": "N10.58",
+  "sec": "10.6–10.6.1",
+  "why": "R_{on} = R_{CH} + R_{D}: channel resistance (R_{CH} ∝ L_{g}) plus drift resistance, due to the region used to sustain the drain voltage. A large V_{br} requires a large L_{GD} at the cost of R_{D}; with the very high mobility of the 2-DEG this is not critical, and R_{on} of GaN devices is competitive with Si. Drift region n^{−} of width W_{D} and doping N_{D}: the field is triangular, V_{br} =^{1}_{2}E_{crit}W_{D} (area of the triangle) with E_{crit} = qN_{D}W_{D}/ε. Resistance (per unit area): R_{D} ∝_{µN}^{WD}_{D} ; with 2_{4V} 2 N_{D} = εE_{crit}/(qW_{D}): R_{D} ∝_{µεE}^{WD}_{crit} and, since W_{D} = 2V_{br}/E_{crit}, R_{D} ∝_{µεE}^{br}_{crit3} . The Baliga FoM µεE_{crit}^{3} says how good a material is at lowering R_{on} for a given V_{br} in power switching applications (the transistor is a short circuit when on, with negligible R_{on}); the JFoM = v_{s}E_{crit}/2π characterizes high-frequency performance. A material with E_{crit} ten times that of Si (GaN versus Si) has a Baliga FoM about 10^{3} times larger at equal µε (the 2-DEG mobility of GaN further helps), i.e. for the same V_{br} a much lower R_{D}.",
+  "open": 1,
+  "q": "Derive the Baliga figure of merit starting from the structure of a GaN power HEMT (R_{on} = R_{CH} + R_{D} and the drift region). Explain the difference with the Johnson figure of merit. For a drift region, show that R_{D} ∝ V_{br}^{2} /(µεE_{crit}^{3} ) and discuss the comparison between GaN and Si."
+ },
+ "N11.1": {
+  "id": "N11.1",
+  "sec": "11, intro",
+  "why": "With absorption alone an electron is simply excited and, after a time τ, recombines; the carriers must be taken to the terminals by an electric field before this happens.",
+  "q": "A photodetector converts light into current through two processes, in this order:",
+  "o": [
+   "collection first and then absorption",
+   "absorption and then collection of the carriers",
+   "spontaneous emission and absorption",
+   "absorption and spontaneous recombination"
+  ],
+  "a": 1
+ },
+ "N11.2": {
+  "id": "N11.2",
+  "sec": "11.1",
+  "why": "At x = 1/α the intensity is e^{−1} ≃ 37 % of the initial value, so 63 % has been absorbed.",
+  "q": "The light intensity in a semiconductor decays as I(x) = I_{0}e^{−αx}. The penetration depth 1/α is the distance within which:",
+  "o": [
+   "about 37 % of the photons are absorbed",
+   "all the photons are absorbed",
+   "about 90 % of the photons are absorbed",
+   "about 63 % of the photons are absorbed"
+  ],
+  "a": 3
+ },
+ "N11.3": {
+  "id": "N11.3",
+  "sec": "11.1",
+  "why": "αx = 10^{4} · 3 × 10^{−4} = 3; 1 − e^{−3} ≃ 0.95. (The penetration depth is 1 µm.)",
+  "q": "A semiconductor has α = 1 × 10^{4} cm^{−1} at a given wavelength. The fraction of photons absorbed in the first 3 µm is about:",
+  "o": [
+   "63 %",
+   "37 %",
+   "5 %",
+   "95 %"
+  ],
+  "a": 3
+ },
+ "N11.4": {
+  "id": "N11.4",
+  "sec": "11.1",
+  "why": "α is in cm^{−1}.",
+  "q": "The absorption coefficient α of a semiconductor:",
+  "o": [
+   "depends only on the material and not on the wavelength",
+   "depends on the material and on the wavelength",
+   "is independent of the wavelength and increases with thickness",
+   "is larger for longer wavelengths in all materials"
+  ],
+  "a": 1
+ },
+ "N11.5": {
+  "id": "N11.5",
+  "sec": "11.2",
+  "why": "The semiconductor is uniform and a bias is applied, so there is no diffusion current.",
+  "q": "In a uniform p-type photoconductor under illumination at low injection (∆n = ∆p) with applied bias, the current is:",
+  "o": [
+   "diffusion only",
+   "drift of electrons only, because the holes are majority carriers",
+   "drift only, J = q(µ_{n}n + µ_{p}p)E = σE",
+   "zero in the dark and unaffected by light"
+  ],
+  "a": 2
+ },
+ "N11.6": {
+  "id": "N11.6",
+  "sec": "11.2",
+  "why": "From σ = q[µ_{n}(n_{0} + ∆n) + µ_{p}(p_{0} + ∆n)].",
+  "q": "The photoconductivity is:",
+  "o": [
+   "∆σ = σ_{OPT} − σ_{DARK} = q(µ_{n} + µ_{p})∆n",
+   "∆σ = q(µ_{n} − µ_{p})∆n",
+   "∆σ = qµ_{n}∆n^{2}",
+   "∆σ = q(µ_{n} + µ_{p})n_{0}"
+  ],
+  "a": 0
+ },
+ "N11.7": {
+  "id": "N11.7",
+  "sec": "11.2",
+  "why": "At steady state G = R = ∆n/τ_{n} ⇒ ∆n = Gτ_{n} = 10^{20} · 10^{−6} = 10^{14} cm^{−3}; ∆σ = 1.6 × 10^{−19} · 10^{3} · 10^{14} = 1.6 × 10^{−2} S/cm.",
+  "q": "A photoconductor has G = 1 × 10^{20} cm^{−3}s^{−1} and minority lifetime τ_{n} = 1 µs (p-type). At steady state the excess density and the photoconductivity (with µ_{n} + µ_{p} = 1000 cm^{2}/Vs) are:",
+  "o": [
+   "∆n = 1 × 10^{26} cm^{−3}, ∆σ ≃ 1.6 × 10^{7} S/cm",
+   "∆n = 1 × 10^{14} cm^{−3}, ∆σ ≃ 1.6 × 10^{−2} S/cm",
+   "∆n = 1 × 10^{14} cm^{−3}, ∆σ ≃ 1.6 × 10^{−5} S/cm",
+   "∆n = 1 × 10^{12} cm^{−3}, ∆σ ≃ 1.6 × 10^{−4} S/cm"
+  ],
+  "a": 1
+ },
+ "N11.8": {
+  "id": "N11.8",
+  "sec": "11.2",
+  "why": "E = V/ℓ; ∆n = Gτ_{n}.",
+  "q": "The photocurrent of a photoconductor of area A and length ℓ with bias V is I_{PH} ≃ V qµ_{n}Gτ_{n} A. It increases if: ℓ",
+  "o": [
+   "τ_{n} increases or ℓ decreases",
+   "the lifetime decreases",
+   "the length ℓ increases",
+   "the applied voltage is reduced"
+  ],
+  "a": 0
+ },
+ "N11.9": {
+  "id": "N11.9",
+  "sec": "11.2",
+  "why": "The internal quantum efficiency is the number of photogenerated electrons over the number of absorbed photons; η_{EQE} < η_{IQE} because not all photons are absorbed (reflection, transmission) and not all generated electrons reach the terminals (recombination).",
+  "q": "The external quantum efficiency (EQE) of a photodetector is:",
+  "o": [
+   "the number of photogenerated electrons divided by the number of absorbed photons",
+   "the number of absorbed photons divided by the number of electrons collected",
+   "the ratio between the electrical output power and the optical input power at all wavelengths",
+   "the number of electrons collected at the terminals divided by the number of incident photons"
+  ],
+  "a": 3
+ },
+ "N11.10": {
+  "id": "N11.10",
+  "sec": "11.2",
+  "why": "Photons per second = 10^{−5}/(2 · 1.6 × 10^{−19}) = 3.1 × 10^{13} s^{−1}; electrons per second = 3 × 10^{−6}/1.6 × 10^{−19} = 1.9 × 10^{13} s^{−1}; ratio 0.6.",
+  "q": "A photodetector receives 10 µW of light of 620 nm (photon energy 2 eV) and delivers 3 µA. The EQE is:",
+  "o": [
+   "0.3",
+   "0.06",
+   "0.6",
+   "6"
+  ],
+  "a": 2
+ },
+ "N11.11": {
+  "id": "N11.11",
+  "sec": "11.3",
+  "why": "They follow from imposing that the work done by the field equals the work of the generator: qE dx = V i dt, with E = V/L. The transit times are t_{e} = (L − x)/v_{e} and t_{h} = x/v_{h}. [§11.3] R R_{q q} \u0002 \u0003",
+  "q": "In the Shockley–Ramo analysis of a photon absorbed between two contacts at distance L (dark current zero, E = V/L), the currents induced by the electron and by the hole are:",
+  "o": [
+   "i_{e} = qv_{e} and i_{h} = qv_{h}",
+   "i_{e} = q/(v_{e}L) and i_{h} = q/(v_{h}L) qv_{e} qv_{h}",
+   "i_{e}(t) = for t < t_{e} and i_{h}(t) = for t < t_{h} L L",
+   "i_{e} = qL/v_{e} for all t"
+  ],
+  "a": 2
+ },
+ "N11.12": {
+  "id": "N11.12",
+  "sec": "11.3",
+  "why": "Q = i_{e} dt+ i_{h} dt =_{L}(v_{e}t_{e} +v_{h}t_{h}) =_{L} (L−x)+x = q, independent of the position of absorption.",
+  "q": "A single absorbed photon creates an e–h pair. The total charge collected in the external circuit, integrating i_{ph} = i_{e} + i_{h}, is:",
+  "o": [
+   "2q, because two carriers are generated",
+   "q/2",
+   "zero, because electron and hole currents cancel",
+   "q, since each carrier crosses only part of the gap"
+  ],
+  "a": 3
+ },
+ "N11.13": {
+  "id": "N11.13",
+  "sec": "11.3",
+  "why": "t_{e} =^{L}_{µ}^{−}_{eE}^{x}, t_{h} =_{µh}^{x}_{E} .",
+  "q": "Which of the following is true for the transit times in the Shockley–Ramo model?",
+  "o": [
+   "the more mobile carrier reaches its contact first",
+   "electron and hole always have the same transit time",
+   "the carrier with the lower mobility needs less time",
+   "the transit time does not depend on the field"
+  ],
+  "a": 0
+ },
+ "N11.14": {
+  "id": "N11.14",
+  "sec": "11.4",
+  "why": "The photocurrent is mostly due to pairs generated in the SCR (both carriers collected) and within a diffusion length from it.",
+  "q": "The photodiode pn is operated under reverse bias because:",
+  "o": [
+   "the diode would otherwise have no depletion region",
+   "the depletion region widens and the field separates the pairs",
+   "the dark current is increased, which helps the detection",
+   "the junction capacitance increases, which speeds it up"
+  ],
+  "a": 1
+ },
+ "N11.15": {
+  "id": "N11.15",
+  "sec": "11.4",
+  "why": "I_{PH} = qAG(L_{n} + L_{p}) is almost independent of V (it also depends on the SCR width w = x_{n} + x_{p}; the formula is approximate).",
+  "q": "The current–voltage characteristic of a pn photodiode is: \u0010 \u0011",
+  "o": [
+   "I = I_{0} e^{qV/kBT} − 1 + I_{PH}e^{qV/kBT} \u0010 \u0011",
+   "I = I_{0} e^{qV/kBT} − 1 − I_{PH}, i.e. the dark curve shifted down by I_{PH} \u0010 \u0011",
+   "I = I_{PH} e^{qV/kBT} − 1",
+   "I = I_{0}e^{qV/kBT} I_{PH}"
+  ],
+  "a": 1
+ },
+ "N11.16": {
+  "id": "N11.16",
+  "sec": "11.4",
+  "why": "I_{PH} = qAG(L_{n} + L_{p}) = 1.6 × 10^{−19} · 10^{−2} · 10^{20} · 2 × 10^{−3} = 3.2 × 10^{−4} A.",
+  "q": "A pn photodiode of area A = 0.01 cm^{2} is uniformly illuminated with G = 1×10^{20} cm^{−3}s^{−1}; L_{n} + L_{p} = 20 µm. The photocurrent is about:",
+  "o": [
+   "3 mA",
+   "0.03 mA",
+   "3 µA",
+   "0.3 mA"
+  ],
+  "a": 3
+ },
+ "N11.17": {
+  "id": "N11.17",
+  "sec": "11.4",
+  "why": "When a fast response is needed other devices (pin, APD) are used; speed does not matter in solar cells.",
+  "q": "The main drawbacks of the pn photodiode are:",
+  "o": [
+   "a small active volume, slow diffusion and the junction capacitance",
+   "a very large active volume, fast diffusion and a low capacitance",
+   "a very large dark voltage at zero bias",
+   "the absence of any depletion region under bias"
+  ],
+  "a": 0
+ },
+ "N11.18": {
+  "id": "N11.18",
+  "sec": "11.4.1",
+  "why": "With photon flux ϕ = P/(hc/λ) and i_{ph} = qη_{EQE}ϕA per unit power.",
+  "q": "The current responsivity of a photodetector is: hc η_{EQE}",
+  "o": [
+   "R_{λ} = qλ qη_{EQE}",
+   "R_{λ} = hλc i_{ph} qλη_{EQE}",
+   "R_{λ} = = [A/W] P_{λ} hc",
+   "R_{λ} = η_{EQE}λ/q"
+  ],
+  "a": 2
+ },
+ "N11.19": {
+  "id": "N11.19",
+  "sec": "11.4.1",
+  "why": "R = ηλ[nm]/1240 = 0.8 · 620/1240 = 0.4 A/W.",
+  "q": "A photodiode with η_{EQE} = 0.8 at λ = 620 nm has a responsivity of about:",
+  "o": [
+   "0.8 A/W",
+   "0.2 A/W",
+   "0.4 A/W",
+   "4 A/W"
+  ],
+  "a": 2
+ },
+ "N11.20": {
+  "id": "N11.20",
+  "sec": "11.4.1",
+  "why": "The real curve departs from the ideal one at short and at long wavelengths (dead zones).",
+  "q": "For a constant EQE, the responsivity as a function of wavelength is:",
+  "o": [
+   "a straight line proportional to λ",
+   "constant with the wavelength",
+   "inversely proportional to λ",
+   "proportional to λ^{2}"
+  ],
+  "a": 0
+ },
+ "N11.21": {
+  "id": "N11.21",
+  "sec": "11.4.1",
+  "why": "λ_{c} = hc/E_{G} = 1240/1.12 ≃ 1100 nm.",
+  "q": "A silicon photodiode (E_{G} = 1.12 eV) has its responsivity cut-off at about:",
+  "o": [
+   "550 nm",
+   "2.2 µm",
+   "300 nm",
+   "1.1 µm"
+  ],
+  "a": 3
+ },
+ "N11.22": {
+  "id": "N11.22",
+  "sec": "11.4.2",
+  "why": "For long wavelengths α is small and the photons are absorbed deep, possibly beyond L_{n} + W_{SCR} + L_{p} (dead zone at depth) or not at all.",
+  "q": "In a photodiode, for short wavelengths the light is absorbed:",
+  "o": [
+   "deep inside the device, beyond the SCR",
+   "very close to the surface (large α)",
+   "only in the substrate of the device",
+   "inside the depletion region only"
+  ],
+  "a": 1
+ },
+ "N11.23": {
+  "id": "N11.23",
+  "sec": "11.4.2",
+  "why": "Minority carriers generated within a diffusion length can reach the SCR and be collected; those generated farther away recombine. Pairs generated in the SCR are separated by the field and both carriers are collected.",
+  "q": "The useful photogeneration in a pn photodiode takes place within a distance:",
+  "o": [
+   "L_{n} + W_{SCR} + L_{p} around the junction",
+   "W_{SCR} only",
+   "L_{n} · L_{p}",
+   "the whole thickness of the device"
+  ],
+  "a": 0
+ },
+ "N11.24": {
+  "id": "N11.24",
+  "sec": "11.5",
+  "why": "The intrinsic layer widens the region with field; C ∝ εA/W decreases, so the RC delay is shorter.",
+  "q": "Compared to a pn photodiode, a pin photodiode has:",
+  "o": [
+   "a lower responsivity and a higher capacitance",
+   "the same responsivity and a higher capacitance",
+   "a higher responsivity and a lower junction capacitance",
+   "a higher responsivity and a higher capacitance"
+  ],
+  "a": 2
+ },
+ "N11.25": {
+  "id": "N11.25",
+  "sec": "11.5",
+  "why": "A thicker intrinsic layer absorbs more photons (higher responsivity at long λ) but increases the transit time.",
+  "q": "A pin photodiode has area A and an intrinsic layer of thickness W . Doubling W the junction capacitance:",
+  "o": [
+   "is doubled",
+   "is halved, because C = εA/W",
+   "is unchanged",
+   "becomes four times larger"
+  ],
+  "a": 1
+ },
+ "N11.26": {
+  "id": "N11.26",
+  "sec": "11.6",
+  "why": "The excess energy of the accelerated electron produces a new pair; the process multiplies the generation rate.",
+  "q": "In an avalanche photodiode (APD) the multiplication is due to:",
+  "o": [
+   "stimulated emission of photons",
+   "Zener tunnelling through a barrier",
+   "photoconductive gain due to a long lifetime",
+   "impact ionization by accelerated electrons"
+  ],
+  "a": 3
+ },
+ "N11.27": {
+  "id": "N11.27",
+  "sec": "11.6",
+  "why": "",
+  "q": "The typical structure of an APD is:",
+  "o": [
+   "n^{+}–n–p–p^{+} with avalanche in the n^{+} layer only",
+   "p–i–n with a very low field everywhere",
+   "a metal–semiconductor–metal structure without junction",
+   "n^{+}–p–π–p^{+}, with avalanche in the p layer"
+  ],
+  "a": 3
+ },
+ "N11.28": {
+  "id": "N11.28",
+  "sec": "11.6",
+  "why": "An APD increases the photocurrent extracted from a given illumination.",
+  "q": "In an APD, with impact ionization one photon can generate more than one electron. As a consequence:",
+  "o": [
+   "the EQE is always lower than in a pin diode",
+   "the EQE can exceed 1 and the responsivity increases",
+   "the dark current disappears at high bias",
+   "the responsivity is limited to 0.1 A/W"
+  ],
+  "a": 1
+ },
+ "N11.29": {
+  "id": "N11.29",
+  "sec": "11.7",
+  "why": "CMOS technology uses photodiodes and transistors.",
+  "q": "The active pixel sensor with 3 transistors used in CMOS image sensors has:",
+  "o": [
+   "a MOS capacitor and a charge shift register",
+   "an APD and one amplifier shared by all the pixels",
+   "a photodiode and 3 transistors (reset, buffer, select)",
+   "a photoconductor and one switch per row"
+  ],
+  "a": 2
+ },
+ "N11.30": {
+  "id": "N11.30",
+  "sec": "11.7",
+  "why": "CCD: MOS structures, not photodiodes.",
+  "q": "In a CCD image sensor:",
+  "o": [
+   "the charge is trapped in a MOS well and shifted by gate electrodes",
+   "each pixel has a photodiode and an amplifier read individually",
+   "the charge is read in parallel from all pixels at once",
+   "the electrons are collected by a pn junction with no gate"
+  ],
+  "a": 0
+ },
+ "N11.31": {
+  "id": "N11.31",
+  "sec": "11.1–11.2",
+  "why": "I(x) = I_{0}e^{−αx} (α in cm^{−1}, depends on the material and on λ): 63 % of the photons are absorbed within 1/α. A p-type bar with E_{ph} > E_{G} is biased: with n = n_{0} + ∆n, p = p_{0} + ∆p and ∆n = ∆p (low injection), uniform and with bias only drift: J = q(µ_{n}n + µ_{p}p)E = σE, σ = q[µ_{n}(n_{0}+∆n)+µ_{p}(p_{0}+∆n)]. The photoconductivity is ∆σ = σ_{OPT} −σ_{DARK} = q(µ_{n}+µ_{p})∆n. At steady state G = R = R_{n} = ∆n/τ_{n} (p-type), so ∆n = Gτ_{n} and, with E = V/ℓ, I_{PH} = ∆σEA = q(µ_{n} +µ_{p})Gτ_{n }^{V}_{ℓ} A ≃ qµ_{n}Gτ_{n Vℓ} A (difference I_{opt} −I_{dark}). η_{EQE} =^{# electrons}_{# incident}^{collected}_{photons}^{at the terminals} = _{POP T}^{IP H}_{ /hν}^{/q} , η_{IQE} =^{# photogenerated}_{# absorbed photons}^{electrons}. η_{EQE} < η_{IQE}: not all photons are absorbed (reflection, transmission) and not all generated electrons reach the terminals (recombination).",
+  "open": 1,
+  "q": "Define the absorption coefficient and the penetration depth. Derive the photoconductivity of a semiconductor bar under illumination, the steady-state photocurrent and define EQE and IQE. Why is η_{EQE} < η_{IQE}?"
+ },
+ "N11.32": {
+  "id": "N11.32",
+  "sec": "11.3",
+  "why": "The generator does not inject current but helps the collection of the photogenerated carriers; E = V/L. A photon is absorbed at distance ℓ from the right terminal and creates an e–h pair. Velocities v_{e} = µ_{e}E, v_{h} = µ_{h}E; transit times t_{e} =^{L}_{v}^{−}_{e}^{ℓ} for the electron and t_{h} =_{v}^{ℓ}_{h} for the hole. Energy balance: the work done by the field on the charge equals that of the generator: qE dx = V i dt with dx = v dt gives i_{e}(t) =^{qve} for t < t_{e}, i_{h}(t) =^{qvh} for t < t_{h}, i_{ph} = i_{e} + i_{h}. The R_{qv t qv t}^{L}_{q}^{L} total charge is Q = i_{ph}dt =_{L}^{e e} +_{L}^{h h} =_{L}[(L − ℓ) + ℓ] = q. One photon creates two carriers but the total charge collected in the external circuit is q, not 2q: the two carriers do not each cross the whole distance, but only parts that add up to L.",
+  "open": 1,
+  "q": "State and derive the Shockley–Ramo result for a photon absorbed in a device of length L with voltage V (dark current zero). Compute the induced currents, the transit times, and show that the total collected charge is q and not 2q. What is the physical meaning?"
+ },
+ "N11.33": {
+  "id": "N11.33",
+  "sec": "11.4–11.4.2",
+  "why": "A reverse-biased pn junction widens the SCR; the field separates the photogenerated pairs, but in principle only the pairs generated in the SCR. I = I_{0}(e^{qV/kBT} − 1) − I_{PH}: dark curve (usual diode equation) shifted down by the photogenerated current I_{PH} = qAG(L_{n} + L_{p}) (approximate: it depends on the SCR width w = x_{n} + x_{p} and on the diffusion lengths; almost constant with V ). Monochromatic power P_{λ} on area A: photon flux ϕ =_{hνA}^{Pλ} , photocurrent i_{ph} = qη_{EQE}ϕA = qη_{EQE}^{P}_{hν}^{λ} and responsivity R_{λ} =^{i}_{P}^{ph}_{λ} =^{qλη}_{hc}^{EQE} [A/W]. With constant η_{EQE} a straight line in λ (ideal, η = 1: R = λ[nm]/1240 A/W) up to the cut-off hc/E_{G}. Real curve: for short λ the light is absorbed very close to the surface (α large), outside the useful region L_{n} + W_{SCR} + L_{p} (dead zone, surface recombination); for long λ it penetrates deeply, beyond the useful region (dead zone at depth) or is not absorbed above the cut-off. Useful photogeneration: pairs in the SCR (both carriers collected) and minority carriers within a diffusion length that reach the SCR. Problems: small active volume, slow diffusion, junction capacitance (RC delay). Number: R = 0.8 × 1240/1240 = 0.8 A/W.",
+  "open": 1,
+  "q": "Describe the pn photodiode: structure, operation under reverse bias, I–V characteristic with the photocurrent I_{PH} and its dependence on G, L_{n}, L_{p}. Define and derive the current responsivity, sketch the ideal and real responsivity versus wavelength and explain the dead zones at short and long wavelengths. Compute the responsivity for η_{EQE} = 0.8 at 1.24 µm."
+ },
+ "N11.34": {
+  "id": "N11.34",
+  "sec": "11.4–11.6",
+  "why": "pn: small SCR (small active volume), slow diffusion, large junction capacitance. pin: an intrinsic layer widens the region with field ⇒ higher responsivity (more absorption in the high-field region) and lower capacitance C = εA/W (larger distance), so it is also faster; typical for fast communication detectors. APD (n^{+}–p–π–p^{+}): high field in the p layer next to n^{+} (strong band bending); electrons are strongly accelerated and, in successive collisions, their excess energy creates new pairs (impact ionization) ⇒ avalanche multiplication of the electron generation rate; photogeneration mostly in the π layer; a single photon generates more than one electron, so η_{EQE} > 1 and the responsivity is increased: useful in very dark environments (low light). Limits: higher voltage and more noise (not in the handbook but typical). Use: pn when speed does not matter (solar cell), pin for speed and good responsivity, APD for very low light levels.",
+  "open": 1,
+  "q": "Compare pn, pin and avalanche photodiodes: structure, operating principle, advantages and limits. Explain impact ionization and how the EQE can exceed 1. In which situations would you use each device?"
+ },
+ "N11.35": {
+  "id": "N11.35",
+  "sec": "11.7",
+  "why": "CMOS: each pixel has a photodiode and three transistors (reset, buffer, select): the photodiode is reset to a reference voltage, the photocurrent discharges the capacitance during the integration time, the buffer (source follower) reads the voltage and the select transistor connects the pixel to the column line; each pixel can be read individually. CCD (Charge-Coupled Device): not photodiodes but MOS structures; light creates pairs, the electrons are attracted under the oxide and, because V_{G} is applied, they are trapped there in a potential well; a series of gate electrodes (a kind of shift register) moves the charge packets to the output: a relatively slow process. Both use absorption of photons and collection of the carriers (detector), but the aim is to measure the amount of light (charge integrated in each pixel) and not to deliver power; in solar cells speed and linearity do not matter, the aim is to maximise the power extracted.",
+  "open": 1,
+  "q": "Describe the two main image sensor technologies, CMOS active pixel sensors (3T) and CCDs: structure, operation, and differences. Why are they not solar cells even if they share the same absorption–collection processes?"
+ },
+ "N12.1": {
+  "id": "N12.1",
+  "sec": "12.1",
+  "why": "N(x) = N_{0}e^{−αx} and each absorbed photon generates a pair: G = −dN/dx = N_{0}αe^{−αx}. The maximum is at the surface and decreases by 1/e at x = 1/α.",
+  "q": "The generation rate of e–h pairs at depth x in a solar cell illuminated with a photon flux N_{0} (photons per unit area and time, after reflection) is:",
+  "o": [
+   "G(x) = N_{0}e^{−αx}",
+   "G(x) = N_{0}αe^{−αx}",
+   "G(x) = N_{0}αe^{αx}",
+   "G(x) = N_{0}/(αx)"
+  ],
+  "a": 1
+ },
+ "N12.2": {
+  "id": "N12.2",
+  "sec": "12.1",
+  "why": "The minority carriers generated within a diffusion length can reach the SCR, those generated farther away recombine. A good surface passivation makes CP much higher near the surfaces.",
+  "q": "The collection probability CP of a carrier generated at position x is:",
+  "o": [
+   "1 in the SCR and decreasing exponentially outside it",
+   "1 everywhere in the device, whatever the recombination",
+   "0 in the SCR and 1 in the neutral regions",
+   "constant in the device and equal to the EQE"
+  ],
+  "a": 0
+ },
+ "N12.3": {
+  "id": "N12.3",
+  "sec": "12.1",
+  "why": "CP = e^{−Ln/Ln} = e^{−1} ≃ 0.37.",
+  "q": "A minority carrier is generated on the p side at a distance L_{n} from the edge of the SCR. Its collection probability is about:",
+  "o": [
+   "1",
+   "0.63",
+   "0.05",
+   "0.37"
+  ],
+  "a": 3
+ },
+ "N12.4": {
+  "id": "N12.4",
+  "sec": "12.1",
+  "why": "Only the generated carriers that are collected contribute to the current.",
+  "q": "The photogenerated current density of a solar cell of thickness W is: Z_{W}",
+  "o": [
+   "J_{L} = q_{0} G(x) dx whatever the recombination",
+   "J_{L} = q G(0) CP (W ) Z_{W}",
+   "J_{L}(λ) = q G(x, λ) CP (x) dx Z_{W}^{0}",
+   "J_{L} = q_{0} CP (x) dx/G(x)"
+  ],
+  "a": 2
+ },
+ "N12.5": {
+  "id": "N12.5",
+  "sec": "12.2",
+  "why": "The IQE has in the denominator the photons (of that wavelength) that are not reflected. Below the gap no light is absorbed.",
+  "q": "The external quantum efficiency of a solar cell at a given wavelength is:",
+  "o": [
+   "the electrical output power divided by the incident power at all wavelengths",
+   "the number of absorbed photons divided by the number of incident photons",
+   "collected electrons divided by incident photons of that wavelength",
+   "always equal to 1 for photons above the gap"
+  ],
+  "a": 2
+ },
+ "N12.6": {
+  "id": "N12.6",
+  "sec": "12.2",
+  "why": "Blue light is absorbed near the front surface; red light deep in the cell, near the back contact; for intermediate wavelengths the carriers are generated at an intermediate depth and are lost if L is small.",
+  "q": "In the EQE spectrum of a Si solar cell the losses at short wavelengths (violet, blue), at long wavelengths (red) and in the middle (green) are due, respectively, to:",
+  "o": [
+   "back surface recombination, front surface recombination, a low diffusion length",
+   "a low diffusion length, front surface recombination, back surface recombination",
+   "series resistance, shunt resistance, temperature",
+   "front surface recombination, back surface recombination, a low diffusion length"
+  ],
+  "a": 3
+ },
+ "N12.7": {
+  "id": "N12.7",
+  "sec": "12.3",
+  "why": "Usually only the fourth quadrant is plotted, with the axes flipped; the power is P = V I with a maximum at (V_{MP} , I_{MP} ).",
+  "q": "The I–V characteristic of an ideal solar cell under illumination is: \u0010 \u0011",
+  "o": [
+   "I = I_{PH} − I_{0} e^{qV/kBT} − 1 , with the photocurrent opposite to the dark diode current \u0010 \u0011",
+   "I = I_{PH} + I_{0} e^{qV/kBT} − 1",
+   "I = I_{0}e^{qV/kBT}",
+   "I = I_{PH}e^{qV/kBT}"
+  ],
+  "a": 0
+ },
+ "N12.8": {
+  "id": "N12.8",
+  "sec": "12.3.1",
+  "why": "I_{sc} ≃ I_{PH} = AqG(L_{n} + L_{p}) in the absence of surface recombination and if the photocurrent comes only from carriers generated within a diffusion length.",
+  "q": "The short-circuit current of a solar cell depends on:",
+  "o": [
+   "only the open-circuit voltage",
+   "the area, photons, spectrum, absorption and CP",
+   "the series resistance only",
+   "the photon number but not the area √"
+  ],
+  "a": 1
+ },
+ "N12.9": {
+  "id": "N12.9",
+  "sec": "12.3.1",
+  "why": "The drawback of silicon is the low α: a large thickness of semiconductor is required.",
+  "q": "Since L = Dτ, to have a large L_{n} + L_{p} (hence large I_{sc}) a solar cell needs:",
+  "o": [
+   "a short lifetime, to recombine quickly as in a LED",
+   "a long lifetime, opposite to a LED (as in indirect-gap Si)",
+   "a direct gap with very strong radiative recombination",
+   "a very high doping to increase the carrier density"
+  ],
+  "a": 1
+ },
+ "N12.10": {
+  "id": "N12.10",
+  "sec": "12.4",
+  "why": "P_{MP} = V_{oc}J_{sc}FF = 0.6 · 35 · 0.8 = 16.8 mW/cm^{2}; η = 16.8/100.",
+  "q": "A solar cell has J_{sc} = 35 mA/cm^{2}, V_{oc} = 0.6 V, FF = 0.8, under P_{in} = 100 mW/cm^{2}. The efficiency is:",
+  "o": [
+   "21 %",
+   "1.68 %",
+   "33.6 %",
+   "16.8 %"
+  ],
+  "a": 3
+ },
+ "N12.11": {
+  "id": "N12.11",
+  "sec": "12.3.1–12.3.2",
+  "why": "J_{sc,max} ≃ 30 mA/cm^{2} for the best gaps under AM1.5. A larger gap reduces I_{0} and \u0010 \u0011 so increases V_{oc} =^{kB}_{q}^{T} ln^{IP H}_{I0} + 1 , but a wide-gap material is not convenient because I_{sc} would drop.",
+  "q": "For a given material, when the gap E_{G} increases:",
+  "o": [
+   "J_{sc} decreases and V_{oc} increases",
+   "both J_{sc} and V_{oc} increase",
+   "both decrease",
+   "J_{sc} increases and V_{oc} decreases"
+  ],
+  "a": 0
+ },
+ "N12.12": {
+  "id": "N12.12",
+  "sec": "12.3.2",
+  "why": "From I = I_{PH} − I_{0}(e^{qVoc/kBT} − 1) = 0.",
+  "q": "The open-circuit voltage is: \u0012 \u0013 k_{B}T I_{0}",
+  "o": [
+   "V_{oc} = ln + 1 q I_{PH} k_{B}T I_{PH}",
+   "V_{oc} = q I_{0} \u0012 \u0013 k_{B}T I_{PH}",
+   "V_{oc} = ln + 1 q I_{0}",
+   "V_{oc} = I_{PH}R_{CH}"
+  ],
+  "a": 2
+ },
+ "N12.13": {
+  "id": "N12.13",
+  "sec": "12.3.2",
+  "why": "V_{oc} = 0.026 · ln 10^{10} = 0.026 · 23 = 0.6 V.",
+  "q": "A cell has I_{PH}/I_{0} = 10^{10} at room temperature (k_{B}T/q = 26 mV, ln 10 = 2.3). Its open-circuit voltage is about:",
+  "o": [
+   "0.26 V",
+   "1.2 V",
+   "0.6 V",
+   "0.06 V"
+  ],
+  "a": 2
+ },
+ "N12.14": {
+  "id": "N12.14",
+  "sec": "12.3.2",
+  "why": "∆V_{oc} =^{kB}_{q}^{T} ln 10 = 26 · 2.3 ≃ 60 mV.",
+  "q": "Increasing the photocurrent I_{PH} by a factor of 10 (same I_{0}, same T ), V_{oc} increases by about:",
+  "o": [
+   "60 mV",
+   "26 mV",
+   "600 mV",
+   "it remains constant"
+  ],
+  "a": 0
+ },
+ "N12.15": {
+  "id": "N12.15",
+  "sec": "12.3.3, §12.4",
+  "why": "FF ≤ 1 and P_{MP} = V_{oc}I_{sc}FF ; η = P_{MP} /P_{in}.",
+  "q": "The fill factor is: V_{oc}I_{sc}",
+  "o": [
+   "FF = V_{MP} I_{MP} V_{MP} I_{MP}",
+   "FF = + V_{oc} I_{sc}",
+   "FF = P_{in}/P_{MP} V_{MP} I_{MP}",
+   "FF = , the ratio between the area of the rectangle at the maximum power point V_{oc}I_{sc} and that of the rectangle V_{oc} × I_{sc}"
+  ],
+  "a": 3
+ },
+ "N12.16": {
+  "id": "N12.16",
+  "sec": "12.3.3, §12.5.1",
+  "why": "FF =_{0}^{0}_{.}^{.}_{6}^{5}_{·}^{·}_{10}^{9} = 0.75; R_{CH} = V_{MP} /I_{MP} = 0.5/9 = 56 mΩ(while V_{oc}/I_{sc} = 60 mΩis the approximation).",
+  "q": "A cell has V_{oc} = 0.6 V, I_{sc} = 10 A, V_{MP} = 0.5 V, I_{MP} = 9 A. Its fill factor and characteristic resistance are:",
+  "o": [
+   "FF = 0.75, R_{CH} ≃ 5.6 Ω",
+   "FF = 0.75, R_{CH} ≃ 56 mΩ",
+   "FF = 0.83, R_{CH} ≃ 56 mΩ",
+   "FF = 0.9, R_{CH} ≃ 0.56 Ω"
+  ],
+  "a": 1
+ },
+ "N12.17": {
+  "id": "N12.17",
+  "sec": "12.5",
+  "why": "I = I_{PH} − I_{D} − I_{SH}. Ideally R_{s} = 0 and R_{SH} = ∞.",
+  "q": "In the equivalent circuit of a solar cell, the series resistance R_{s} and the shunt resistance R_{SH} are due, respectively, to:",
+  "o": [
+   "contact resistance; leakage at edges and defects",
+   "leakage at the edges and defects; contact resistance",
+   "the photon absorption in the base; the recombination",
+   "the antireflection coating; the surface texturing"
+  ],
+  "a": 0
+ },
+ "N12.18": {
+  "id": "N12.18",
+  "sec": "12.5",
+  "why": "At I = 0 there is no drop on R_{s} (so V_{oc} is fixed); at V = 0 the drop is small unless R_{s} is large.",
+  "q": "Increasing the series resistance R_{s} of a solar cell:",
+  "o": [
+   "V_{oc} decreases, I_{sc} is not affected, FF decreases",
+   "I_{sc} decreases, V_{oc} is not affected, FF increases",
+   "FF and power decrease; V_{oc} and I_{sc} are essentially unaffected",
+   "all the parameters are unaffected"
+  ],
+  "a": 2
+ },
+ "N12.19": {
+  "id": "N12.19",
+  "sec": "12.5",
+  "why": "A part of the current flows through R_{SH}: I = I_{PH} − I_{0}e^{qV/kBT} − V/R_{SH}.",
+  "q": "Decreasing the shunt resistance R_{SH} of a solar cell:",
+  "o": [
+   "I_{sc} decreases while V_{oc} is not affected",
+   "V_{oc} and FF decrease, I_{sc} unaffected",
+   "V_{oc} and FF both increase",
+   "nothing changes, since R_{SH} is in parallel"
+  ],
+  "a": 1
+ },
+ "N12.20": {
+  "id": "N12.20",
+  "sec": "12.5.1",
+  "why": "FF^{′} = FF (1 − r_{s}) with r_{s} = R_{s}/R_{CH} = 0.1: 0.8 · 0.9 = 0.72.",
+  "q": "A cell has FF = 0.8, R_{CH} = 100 mΩand a series resistance R_{s} = 10 mΩ(small). The new fill factor is about:",
+  "o": [
+   "0.79",
+   "0.08",
+   "0.88",
+   "0.72"
+  ],
+  "a": 3
+ },
+ "N12.21": {
+  "id": "N12.21",
+  "sec": "12.5.1",
+  "why": "r_{sh} = R_{SH}/R_{CH} = 100; FF^{′} = FF (1 − 1/r_{sh}) = 0.8 · 0.99 ≃ 0.79.",
+  "q": "A cell has FF = 0.8 and R_{SH} = 10 Ω, R_{CH} = 0.1 Ω. The new fill factor is about:",
+  "o": [
+   "0.72",
+   "0.08",
+   "0.4",
+   "0.79"
+  ],
+  "a": 3
+ },
+ "N12.22": {
+  "id": "N12.22",
+  "sec": "12.5.1",
+  "why": "",
+  "q": "The characteristic resistance of a solar cell R_{CH} = V_{MP} /I_{MP} ≃ V_{oc}/I_{sc} is important because:",
+  "o": [
+   "it gives the shunt leakage current of the cell",
+   "a load equal to R_{CH} gets the maximum power; R_{CH} is very small",
+   "it is the resistance of the antireflection coating",
+   "it is always larger than a few ohms"
+  ],
+  "a": 1
+ },
+ "N12.23": {
+  "id": "N12.23",
+  "sec": "12.6",
+  "why": "V_{oc} =^{kB}_{q}^{T} ln(I_{PH}/I_{0} + 1) with I_{0} ∝ n^{2}_{i} . E_{G} decreases with T : more photons can generate pairs and I_{sc} rises slightly.",
+  "q": "When the temperature of a Si solar cell increases, the open-circuit voltage:",
+  "o": [
+   "increases, because E_{G} decreases",
+   "increases, because I_{PH} increases a lot",
+   "decreases (about −2.2 mV/°C)",
+   "does not change with the temperature"
+  ],
+  "a": 2
+ },
+ "N12.24": {
+  "id": "N12.24",
+  "sec": "12.6",
+  "why": "∆V_{oc} = −2.2 · 40 = −88 mV.",
+  "q": "A Si cell has V_{oc} = 0.6 V at 25^{◦}C. At 65^{◦}C, with dV_{oc}/dT = −2.2 mV/^{◦}C, the open-circuit voltage is about:",
+  "o": [
+   "0.51 V",
+   "0.69 V",
+   "0.6 V",
+   "0.39 V"
+  ],
+  "a": 0
+ },
+ "N12.25": {
+  "id": "N12.25",
+  "sec": "12.6",
+  "why": "_{PMP}^{1 dP}_{dT}^{MP} ≃−0.5 %/^{◦}C; 40 × 0.5 = 20 %.",
+  "q": "The maximum power of a silicon cell changes with temperature by about:",
+  "o": [
+   "0.5 %/°C",
+   "−0.5 %/°C, which means a loss of about 20 % going from 25^{◦}C to 65^{◦}C",
+   "−5 %/°C",
+   "0 %/°C"
+  ],
+  "a": 1
+ },
+ "N12.26": {
+  "id": "N12.26",
+  "sec": "12.6–12.7",
+  "why": "Photons with E_{ph} < E_{G} (e.g. below 1.12 eV for Si) are not absorbed. These are the two main intrinsic losses.",
+  "q": "Photons with energy above the gap of a single-junction cell:",
+  "o": [
+   "produce one pair each and lose the excess energy as heat",
+   "produce several pairs each in a silicon cell",
+   "are not absorbed because they are too energetic",
+   "produce a higher V_{oc} proportional to E_{ph}"
+  ],
+  "a": 0
+ },
+ "N12.27": {
+  "id": "N12.27",
+  "sec": "12.7",
+  "why": "Q_{s} is the number of photons with E_{ph} > E_{G} per unit area and time, P_{s} the total solar power.",
+  "q": "The Shockley–Queisser (ultimate) efficiency is computed assuming that:",
+  "o": [
+   "every photon produces a charge at the voltage E_{ph}/q",
+   "the cell is at 0 K and the Sun is a laser",
+   "all the photons are absorbed whatever the gap",
+   "each photon above the gap gives one charge q at V = hν_{g}/q"
+  ],
+  "a": 3
+ },
+ "N12.28": {
+  "id": "N12.28",
+  "sec": "12.7",
+  "why": "The maximum, about 44 %, occurs for E_{G} ≃ 1.1 eV (Si, GaAs, CdTe).",
+  "q": "The ultimate efficiency as a function of the gap has a maximum because:",
+  "o": [
+   "it increases monotonically with the gap",
+   "it decreases monotonically with the gap",
+   "it vanishes for both x_{g} → 0 and x_{g} →∞",
+   "it does not depend on the gap"
+  ],
+  "a": 2
+ },
+ "N12.29": {
+  "id": "N12.29",
+  "sec": "12.7",
+  "why": "GaAs and CdTe have a slightly larger gap but a high α (much thinner layers). The S–Q value is an upper limit.",
+  "q": "Silicon is almost the ideal material for single-junction solar cells because:",
+  "o": [
+   "its gap is about 3 eV, close to the optimum",
+   "it has a very high absorption coefficient",
+   "its gap is about 1.1 eV, close to the optimum",
+   "its gap is direct and its lifetime is short"
+  ],
+  "a": 2
+ },
+ "N12.30": {
+  "id": "N12.30",
+  "sec": "12.8–12.9",
+  "why": "Photons of different energy are absorbed preferentially in the cell with the appropriate gap, reducing the thermalization loss. Usually 3–4 gaps, because semiconductors of good quality with arbitrary gap are limited.",
+  "q": "In multi-gap (tandem) solar cells the top cell has:",
+  "o": [
+   "the smaller gap (blue and violet light)",
+   "the same gap as the bottom cell",
+   "no gap, being a metal contact layer",
+   "the larger gap (blue and violet light)"
+  ],
+  "a": 3
+ },
+ "N12.31": {
+  "id": "N12.31",
+  "sec": "12.9",
+  "why": "Photons with E_{ph} > E_{g1} are absorbed by the top cell, those with E_{g2} < E_{ph} < E_{g1} by the bottom one.",
+  "q": "In a four-terminal (4T) tandem cell with perfect spectral splitting, the maximum power is:",
+  "o": [
+   "P_{MAX,4T} = qV_{1MAX}N_{1} + qV_{2MAX}N_{2} (each cell is independent)",
+   "P_{MAX,4T} = q(V_{1} + V_{2})N with matched currents",
+   "P_{MAX,4T} = qV_{1}N_{2}",
+   "P_{MAX,4T} = 0"
+  ],
+  "a": 0
+ },
+ "N12.32": {
+  "id": "N12.32",
+  "sec": "12.9",
+  "why": "If the top cell gives 18 mA/cm^{2} and the bottom one 12 mA/cm^{2}, the series current is 12 mA/cm^{2} and the excess is lost.",
+  "q": "In a two-terminal (2T, series) tandem cell the current is limited by the cell that generates:",
+  "o": [
+   "more current than the other cell",
+   "less current (current matching)",
+   "the average of the two currents",
+   "the sum of the two currents"
+  ],
+  "a": 1
+ },
+ "N12.33": {
+  "id": "N12.33",
+  "sec": "12.9",
+  "why": "The degenerate p^{++}/n^{++} bands overlap so that electrons pass by tunnelling and the electrical losses are minimised.",
+  "q": "A tunnel junction is introduced between the two cells of a 2T tandem because:",
+  "o": [
+   "it increases the reflection at the interface",
+   "it lets the electrons tunnel between the cells with a very low resistance",
+   "it generates additional photocurrent in the cell",
+   "it separates the top cell from the bottom cell optically"
+  ],
+  "a": 1
+ },
+ "N12.34": {
+  "id": "N12.34",
+  "sec": "12.10",
+  "why": "The transmitted fraction is F_{TRANS} = (1 − R)e^{−αw}. A material with high α avoids a cell that is too thick.",
+  "q": "The fraction of photons absorbed in a cell of thickness w with constant α and reflectivity R is:",
+  "o": [
+   "F_{ABS} = (1 − R)e^{−αw}",
+   "F_{ABS} = R (1 − e^{−αw})",
+   "F_{ABS} = 1 − e^{−αw} whatever R",
+   "F_{ABS} = (1 − R) (1 − e^{−αw})"
+  ],
+  "a": 3
+ },
+ "N12.35": {
+  "id": "N12.35",
+  "sec": "12.10",
+  "why": "F_{ABS} = 0.7(1 − e^{−1}) = 0.7 · 0.63 = 0.44; F_{TRANS} = 0.7 · 0.37 = 0.26; the remaining 0.30 is reflected.",
+  "q": "A cell has R = 0.3 and αw = 1. The fraction of incident photons absorbed and that transmitted are about:",
+  "o": [
+   "0.44 and 0.26",
+   "0.63 and 0.37",
+   "0.7 and 0.3",
+   "0.26 and 0.44"
+  ],
+  "a": 0
+ },
+ "N12.36": {
+  "id": "N12.36",
+  "sec": "12.10",
+  "why": "For air–Si (n_{a} = 1, n_{s} = 3.5): R = (2.5/4.5)^{2} ≃ 0.31.",
+  "q": "The reflectivity of a flat interface at normal incidence between media with refractive indices n_{a} and n_{s} is: n_{a} − n_{s}",
+  "o": [
+   "R = n_{a} + n_{s} \u0012 \u0013_{2} n_{a} + n_{s}",
+   "R = n_{a} − n_{s} \u0012 \u0013_{2} n_{a} − n_{s}",
+   "R = n_{a} + n_{s} n_{a}n_{s}",
+   "R = (n_{a} + n_{s})^{2}"
+  ],
+  "a": 2
+ },
+ "N12.37": {
+  "id": "N12.37",
+  "sec": "12.10",
+  "why": "λ is chosen near the middle of the usefully absorbed range; at other wavelengths the reflection is not zero but is still minimised; multilayer ARCs can be used.",
+  "q": "A single-layer antireflection coating (ARC) on a solar cell should have:",
+  "o": [
+   "a thickness of λ/2 and n_{ARC} > n_{s}",
+   "a thickness of λ/4 and n_{ARC} < n_{0}",
+   "a thickness of λ/4 and n_{0} < n_{ARC} < n_{s}",
+   "an arbitrary thickness and index"
+  ],
+  "a": 2
+ },
+ "N12.38": {
+  "id": "N12.38",
+  "sec": "12.10",
+  "why": "d = λ/(4n_{ARC}) = 600/(4 · 2) = 75 nm.",
+  "q": "An ARC with n_{ARC} = 2.0 is designed for λ = 600 nm. Its thickness (quarter wave in the film) is:",
+  "o": [
+   "75 nm",
+   "150 nm",
+   "300 nm",
+   "37 nm"
+  ],
+  "a": 0
+ },
+ "N12.39": {
+  "id": "N12.39",
+  "sec": "12.10",
+  "why": "[§12.10] \u0010 \u0011",
+  "q": "The texturing of the surface of a solar cell reduces the reflection:",
+  "o": [
+   "only at normal incidence, as an ARC does",
+   "only for one wavelength, like a quarter-wave layer",
+   "but increases the absorption coefficient of the material",
+   "also for various angles of incidence"
+  ],
+  "a": 3
+ },
+ "N12.40": {
+  "id": "N12.40",
+  "sec": "12.10",
+  "why": "V_{oc}(X) =^{kB}_{q}^{T} ln^{XJ}_{J0}^{sc} + 1 ; the power grows as X ln X while the incident power grows as X.",
+  "q": "Under a concentration X in low injection, the short-circuit current density, the opencircuit voltage and the efficiency scale as:",
+  "o": [
+   "J_{sc} ∝ ln X, V_{oc} ∝ X, efficiency ∝ X",
+   "J_{sc} ∝ X, V_{oc} ∝ ln X (increase of^{kB}_{q}^{T} ln X), efficiency ∝ ln X",
+   "J_{sc} ∝ X, V_{oc} constant, efficiency constant",
+   "J_{sc} ∝ X, V_{oc} ∝ X, efficiency ∝ X^{2}"
+  ],
+  "a": 1
+ },
+ "N12.41": {
+  "id": "N12.41",
+  "sec": "12.10",
+  "why": "∆V_{oc} = 26 mV · ln 10 ≃ 60 mV.",
+  "q": "A cell with V_{oc} = 0.6 V at one sun is used with a concentration X = 10 (low injection, same T ). The open-circuit voltage becomes about:",
+  "o": [
+   "0.66 V",
+   "6 V",
+   "0.626 V",
+   "0.60 V"
+  ],
+  "a": 0
+ },
+ "N12.42": {
+  "id": "N12.42",
+  "sec": "12.10",
+  "why": "Concentrators in high injection are therefore not used to get a large efficiency increase, but because they allow a smaller cell area (lower cost). Other issues: heating (T ↑⇒ n_{i} ↑⇒ J_{0} ↑⇒ V_{oc} ↓) and series resistance (very small, well designed contacts for the very high current).",
+  "q": "Under strong concentration (high injection) the efficiency of a cell stops growing and decreases because:",
+  "o": [
+   "the diffusion length increases too much and shorts the cell",
+   "the bandgap becomes larger at high carrier densities",
+   "radiative (n^{2}) and Auger (n^{3}) recombination become significant",
+   "the absorption coefficient of the cell goes to zero"
+  ],
+  "a": 2
+ },
+ "N12.43": {
+  "id": "N12.43",
+  "sec": "12.10",
+  "why": "The power dissipated on R_{s} is R_{s}I^{2}, which grows as X^{2}.",
+  "q": "Why do concentrator cells need very carefully designed metal contacts?",
+  "o": [
+   "the voltage is very high, so contacts break down",
+   "the current is very high, so R_{s} causes large losses",
+   "the metal must absorb the heat of the concentrated light",
+   "the contacts must be fully transparent to the Sun"
+  ],
+  "a": 1
+ },
+ "N12.44": {
+  "id": "N12.44",
+  "sec": "12.11",
+  "why": "",
+  "q": "Monocrystalline and polycrystalline silicon cells differ because:",
+  "o": [
+   "poly-Si has fewer defects and a higher efficiency, but costs more",
+   "monocrystalline Si is cheaper and has more defects",
+   "they have different bandgaps and absorption edges",
+   "mono-Si has fewer defects and a higher efficiency, but costs more"
+  ],
+  "a": 3
+ },
+ "N12.45": {
+  "id": "N12.45",
+  "sec": "12.1– 12.2",
+  "why": "Light intensity: I(x, λ) = I_{0}e^{−α(λ)x}, photon flux N = I/hν = N_{0}e^{−αx}. Each absorbed photon generates one pair, so G(x, λ) = −^{dN}_{dx} = N_{0}αe^{−αx}. Collection probability CP(x): probability that a carrier generated at x is collected and contributes to the photocurrent; CP= 1 in the SCR and outside decays as e^{−(xn−x)/Lp} on the n side and e^{−(x−xp)/Ln} on the p side. Good passivation: higher resistance to surface recombination, so CP is much higher at the surfaces. J_{L}(λ) = R W_{# electrons in the external circuit I/q} q_{0} G(x, λ)CP (x)dx (W = thickness). η_{EQE}(λ) =_{# incident photons} =_{POP T /(hc/λ)} (IQE: photons not reflected in the denominator); for λ > hc/E_{G}, η_{EQE} = 0. Losses: short λ (violet, blue) → absorbed near the front surface → front surface recombination; long λ (red) → absorbed deep → back surface recombination; green (medium λ) → low diffusion length.",
+  "open": 1,
+  "q": "Derive the generation rate G(x) and the photogenerated current density J_{L} of a solar cell. Define the collection probability, explain what changes with a good or a poor surface passivation, and describe the origin of the losses in the EQE as a function of the wavelength."
+ },
+ "N12.46": {
+  "id": "N12.46",
+  "sec": "12.3–12.6",
+  "why": "Illuminated cell: I = I_{PH} − I_{0}(e^{qV/kBT} − 1). V = 0: I_{sc} ≃ I_{PH} = AqG(L_{n} + L_{p}) (no surface recombination; photocurrent only from carriers generated within diffusion lengths); depends on the area, on the number of photons, the spectrum, refraction/absorption and CP. √ L = Dτ: a large L_{n} + L_{p} requires a long lifetime (the opposite of a LED): silicon, indirect gap, has a low recombination probability and so large τ; its disadvantage is the low α, i.e. a thick cell. J_{sc,max} ≃ 30 mA/cm^{2} (AM1.5); for larger gaps fewer photons have enough energy and I_{sc} \u0010 \u0011 decreases. I = 0: V_{oc} =^{kB}_{q}^{T} ln^{IP H}_{I0} + 1 ; I_{PH} ↑⇒ V_{oc} ↑; V_{oc} is almost linear with E_{G} (smaller I_{0}) but wide-gap materials lower I_{sc} and the efficiency. Temperature: T ↑⇒ E_{G} ↓, I_{sc} slightly ↑; n_{i} ↑⇒ I_{0} ↑⇒ V_{oc} ↓ (for Si dV_{oc}/dT ≃−2.2 mV/^{◦}C), so FF↓ and_{PMP}^{1 dP}_{dT}^{MP} ≃−0.5 %/^{◦}C. FF =^{VMP}_{Voc}^{ I}_{I}^{MP}_{sc} =_{V}^{P}_{oc}^{MP}_{Isc} , η =^{P}_{P}^{MP}_{in} =^{Voc}_{P}^{Isc}_{in}^{FF} (P_{in} ≃ 1 kW/m^{2}).",
+  "open": 1,
+  "q": "Derive I_{sc} and V_{oc} of a solar cell from the diode model. Explain their dependence on the gap, on the lifetime and on the temperature. Why is silicon, an indirect-gap material, good for solar cells while it is not good for LEDs? Define the fill factor and the efficiency."
+ },
+ "N12.47": {
+  "id": "N12.47",
+  "sec": "12.5–12.5.1",
+  "why": "Circuit: photocurrent generator I_{PH} (opposite to the dark diode current I_{D}), diode, h i R_{SH} in parallel and R_{s} in series: I = I_{PH} −I_{D} −I_{SH} = I_{PH} −I_{0} e^{q(V +IRs)/kBT} − 1 −^{V +}_{RSH}^{IRs} . R_{s}: resistance of the semiconductor and above all of the contacts. R_{SH}: leakage across the cell (edges, defects; the laser-ablation edge isolation, which avoids shorting top and bottom contacts at the edges, is never perfect). Ideally R_{s} = 0, R_{SH} = ∞. R_{s} ↑⇒ FF↓⇒ P_{MP} ↓; V_{oc} not affected (I = 0), I_{sc} not affected unless R_{s} is very large. R_{SH} ↓⇒ FF↓⇒ P_{MP} ↓; I_{sc} not affected (V = 0), V_{oc} affected (part of the current flows in R_{SH}). R_{CH} = V_{MP} /I_{MP} ≃ V_{oc}/I_{sc} is the output resistance at maximum power (load matching; typical ∼ 67 mΩ). Derivation: with V_{oc}, I_{sc} unchanged, \u0010 \u0011 \u0010 \u0011 P_{MP}^{′} ≃ P_{MP} − P_{diss} = P_{MP} − R_{s}I_{MP}^{2} = P_{MP} 1 − R_{s V}^{IMP} = P_{MP} 1 −_{R}^{Rs} = P_{MP} (1 − r_{s}), _{V 2}^{MP} \u0010 \u0011^{CH} \u0010 \u0011 so FF^{′} = FF (1 − r_{s}); similarly P_{MP}^{′} ≃ P_{MP} −_{R}^{MP}_{SH} = P_{MP} 1 −^{R}_{R}^{CH}_{SH} , FF^{′} = FF 1 −_{rsh}^{1} . Numbers: r_{s} = 10/100 = 0.1 ⇒ FF^{′} = 0.72; r_{sh} = 10/0.1 = 100 ⇒ FF^{′} = 0.8 · 0.99 = 0.79.",
+  "open": 1,
+  "q": "Describe the equivalent circuit of a solar cell with R_{s} and R_{SH}. Write the I–V equation. Explain the physical origin of the two resistances and their effect on I_{sc}, V_{oc}, FF and P_{MP} . Define the characteristic resistance R_{CH}, derive FF^{′} = FF (1−r_{s}) and FF^{′} = FF (1−1/r_{sh}) and compute them for FF = 0.8, R_{CH} = 100 mΩ, R_{s} = 10 mΩ, R_{SH} = 10 Ω."
+ },
+ "N12.48": {
+  "id": "N12.48",
+  "sec": "12.6–12.8",
+  "why": "Losses of the single-gap cell: photons with E_{ph} < E_{G} are not absorbed; photons with E_{ph} > E_{G} lose the excess energy as heat (thermalization), e.g. for Si E_{G} = 1.12 eV. Hypotheses: every photon with E_{ph} > E_{G} = hν_{g} produces a charge q at a voltage V = hν_{g}/q; the cell is illuminated by a blackbody (the Sun) at temperature T_{s} (only photons with E_{ph} > E_{G} generate R ∞ R ∞ pairs). Q_{s} =_{νg} . . . = number of photons with E_{ph} > E_{G} per unit area and time, P_{s} =_{0} . . . = total power (area under the solar spectrum): η_{ULT} =_{incident}^{output power}_{power} =^{hν}_{P}^{g}_{s}^{Qs} . The numerator is finite and vanishes both for x_{g} = hν_{g}/k_{B}T_{s} → 0 (voltage → 0) and for x_{g} →∞ (no photon above the gap): hence a maximum, η_{ULT} ≃ 44 % for E_{G} ≃ 1.1 eV: Si (and GaAs, CdTe with slightly larger gap but high α, much thinner layers); the low α is the only disadvantage of Si. It is an upper limit, because it is derived under the stated hypotheses. Multi-gap: photons of different energy are absorbed in cells with suitable gap, reducing thermalization and transmission losses; in practice tandem cells (3–4 gaps because of the limited availability of good-quality semiconductors).",
+  "open": 1,
+  "q": "Explain the Shockley–Queisser limit: assumptions, definition of η_{ULT} , why it has a maximum and its value. Which materials are close to the optimum? Discuss the intrinsic losses of a single-junction cell and how multi-gap cells improve the efficiency."
+ },
+ "N12.49": {
+  "id": "N12.49",
+  "sec": "12.8–12.9",
+  "why": "Idea: split the solar spectrum and use for each portion a cell optimised for it (number of materials = number of gaps = number of cells; usually 3–4). The top cell has the larger gap (blue, violet), the bottom one the smaller gap (orange, red). 4T: two independent cells with 4 contacts, best but difficult: P_{MAX,4T} = qV_{1MAX}N_{1} + qV_{2MAX}N_{2}, with perfect spectral splitting (E_{ph} > E_{g1} absorbed by the top cell; E_{g2} < E_{ph} < E_{g1} by the bottom one). 2T (series): more practical but the currents must match: P_{MAX,2T} = q(V_{1}+V_{2})N with N = number of photons absorbed by the pair, satisfying the current-matching condition (otherwise the cell with less current limits the series). Tunnel junction: the interface between two consecutive cells in series is a p/n^{+} junction that blocks the current; a p^{++}/n^{++} (degenerate) junction is inserted: the bands bend so that electrons tunnel, with very small resistance and minimised electrical losses. Numbers: series current = min(18, 12) = 12 mA/cm^{2}, voltage 1.0 + 0.6 = 1.6 V, P ≃ 1.6 · 12 · 0.8 = 15.4 mW/cm^{2} (the excess 6 mA/cm^{2} of the top cell is lost, i.e. a design with matched currents would be better). [§12.8–12.9] R_{x ′ ′}",
+  "open": 1,
+  "q": "Describe tandem solar cells: the idea, the 4T and 2T configurations, the expressions of the maximum power in each case, the current matching condition, and the role of the tunnel junction. Which cell is on top? For a 2T cell, the top cell gives 18 mA/cm^{2} at 1.0 V and the bottom one 12 mA/cm^{2} at 0.6 V, FF = 0.8 for both: compute the power density."
+ },
+ "N12.50": {
+  "id": "N12.50",
+  "sec": "12.10",
+  "why": "Photon flux ϕ(E, x) = ϕ_{s}(E)(1 − R(E))e^{−} 0^{α(E,x )dx} , generation g = αϕ (all \u0010 \u0011 absorbed photons generate pairs); F_{ABS} = (1 − R) 1 −^{ϕ(E,w}_{ϕs}^{)} , F_{TRANS} = (1 − R)^{ϕ(E,w}_{ϕs}^{)}; with constant α: F_{ABS} = (1 − R)(1 − e^{−αw}), F_{TRANS} = (1 − R)e^{−αw}: αw small ⇒ many photons not absorbed, so a high-α material is needed to avoid thick cells. Goal: increase ϕ_{s} and minimise \u0010 \u0011_{2} R and ϕ(E, w). Reflectivity at normal incidence R =_{n}^{na}_{a+}^{−}_{n}^{n}_{s}^{s} (air–Si ≃ 31 %). ARC with n_{0} < n_{ARC} < n_{s} and thickness λ/4: destructive interference between the incident and reflected waves; λ near the middle of the useful absorbed range, the reflection is cancelled at that λ and minimised at the others; multilayers possible. Texturing: reduces the reflection also for various incidence angles (the Sun moves). Concentration with lenses (Fresnel) or reflectors, X = 100–1000: ϕ_{s} → Xϕ_{s}. Low injection: J(V ) = J_{PH} − J_{0}(e^{qV/kBT} − 1), J_{PH} → XJ_{PH}, J_{sc} ∝ X; V_{oc}(X) = \u0010 \u0011 ^{kB}_{q}^{T} ln^{XJ}_{J0}^{sc} + 1 grows as ln X (∆V_{oc} =^{kB}_{q}^{T} ln X); power ∝ X ln X, efficiency ∝ ln X. High injection (photogenerated carriers > equilibrium): radiative (n^{2}) and Auger (n^{3}) recombination limit the performance and the efficiency decreases; concentrators are used because they reduce the cell area (cost). High concentration heats the cell: T ↑⇒ n_{i} ↑⇒ J_{0} ↑⇒ V_{oc} ↓; the very high current requires very small, well-designed metal contacts because of R_{s}.",
+  "open": 1,
+  "q": "Light management in solar cells: define the fraction of photons absorbed and transmitted, discuss the antireflection coating (thickness, index, reflectivity formula), surface texturing, and light concentration in low and in high injection (scalings of J_{sc}, V_{oc}, power, efficiency; heating; series resistance). Why use concentrators?"
+ },
+ "N12.51": {
+  "id": "N12.51",
+  "sec": "12.1–12.11",
+  "why": "Structure: front metal contact, antireflection coating, thin heavily doped n^{+} emitter, lightly doped p base (the SCR should extend mostly in the base, where most of the absorption occurs), back contact. Monocrystalline Si: maximum performance and high efficiency (many fewer defects) but complicated and costly; polycrystalline Si: cheaper, but defects at the grain boundaries ⇒ lower efficiency. Limits and countermeasures: (i) reflection → ARC and texturing; (ii) low α of Si → large thickness (or light trapping); (iii) surface/volume recombination → passivation, long τ and L; (iv) thermalization and sub-gap losses (S–Q limit, about 44 % for E_{G} ≃ 1.1 eV) → multi-gap/tandem cells; (v) R_{s} and R_{SH} → well-designed contacts, edge isolation; (vi) temperature (−0.5 %/^{◦}C on P_{MP} ) → cooling/ventilation; (vii) low J_{sc,max} ≃ 30 mA/cm^{2} → concentration.",
+  "open": 1,
+  "q": "Compare mono- and polycrystalline silicon cells and describe the structure of a solar cell (front contact, ARC, n^{+} emitter, lightly doped p base). Where should the SCR extend and why? Summarise the main efficiency limits of a standard Si cell and the corresponding countermeasures."
+ }
+}

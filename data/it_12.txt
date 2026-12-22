@@ -1,0 +1,264 @@
+@N12.1
+q Il tasso di generazione di coppie e–h a profondità x in una cella illuminata con flusso di fotoni N_0 (per unità di area e tempo, dopo la riflessione) è:
+=
+w N(x) = N_0e^{−αx} e ogni fotone assorbito genera una coppia: G = −dN/dx = N_0αe^{−αx}. Il massimo è in superficie e si riduce di 1/e in x = 1/α.
+@N12.2
+q La probabilità di raccolta CP di un portatore generato in posizione x è:
+a 1 nella SCR e decrescente esponenzialmente fuori
+b 1 ovunque nel dispositivo, qualunque sia la ricombinazione
+c 0 nella SCR e 1 nelle regioni neutre
+d costante nel dispositivo e uguale alla EQE
+w I minoritari generati entro una lunghezza di diffusione possono raggiungere la SCR, quelli più lontani ricombinano. Una buona passivazione rende CP molto più alta vicino alle superfici.
+@N12.3
+q Un portatore minoritario è generato nel lato p a distanza L_n dal bordo della SCR. La sua probabilità di raccolta è circa:
+=
+w CP = e^{−L_n/L_n} = e^{−1} ≃ 0,37.
+@N12.4
+q La densità di corrente fotogenerata di una cella di spessore W è:
+a J_L = q ∫_0^W G(x) dx qualunque sia la ricombinazione
+=
+w Contribuiscono alla corrente solo i portatori generati che vengono raccolti.
+@N12.5
+q L’efficienza quantica esterna di una cella a una data lunghezza d’onda è:
+a la potenza elettrica in uscita divisa per la potenza incidente a tutte le lunghezze d’onda
+b il numero di fotoni assorbiti diviso per il numero di fotoni incidenti
+c elettroni raccolti diviso fotoni incidenti a quella lunghezza d’onda
+d sempre uguale a 1 per fotoni sopra il gap
+w La IQE ha a denominatore i fotoni (di quella lunghezza d’onda) non riflessi. Sotto il gap la luce non è assorbita.
+@N12.6
+q Nello spettro EQE di una cella in Si le perdite a lunghezze d’onda corte (violetto, blu), lunghe (rosso) e medie (verde) sono dovute, nell’ordine, a:
+a ricombinazione superficiale posteriore, ricombinazione superficiale frontale, bassa lunghezza di diffusione
+b bassa lunghezza di diffusione, ricombinazione superficiale frontale, ricombinazione superficiale posteriore
+c resistenza serie, resistenza di shunt, temperatura
+d ricombinazione superficiale frontale, ricombinazione superficiale posteriore, bassa lunghezza di diffusione
+w Il blu è assorbito vicino alla superficie frontale; il rosso in profondità, vicino al contatto posteriore; a lunghezze d’onda intermedie i portatori sono generati a media profondità e si perdono se L è piccola.
+@N12.7
+q La caratteristica I–V di una cella solare ideale illuminata è:
+a I = I_{PH} − I_0(e^{qV/k_BT} − 1), con la fotocorrente opposta alla corrente di diodo al buio
+=
+w Di solito si traccia solo il quarto quadrante ribaltando gli assi; la potenza è P = VI con un massimo in (V_{MP}, I_{MP}).
+@N12.8
+q La corrente di cortocircuito di una cella dipende da:
+a solo la tensione a circuito aperto
+b area, fotoni, spettro, assorbimento e CP
+c solo la resistenza serie
+d il numero di fotoni ma non l’area
+w I_{sc} ≃ I_{PH} = AqG(L_n + L_p) in assenza di ricombinazione superficiale e se la fotocorrente viene solo dai portatori generati entro una lunghezza di diffusione.
+@N12.9
+q Poiché L = \r{Dτ}, per avere un L_n + L_p grande (quindi I_{sc} grande) una cella solare richiede:
+a un tempo di vita breve, per ricombinare in fretta come in un LED
+b un tempo di vita lungo, al contrario di un LED (come nel Si a gap indiretto)
+c un gap diretto con ricombinazione radiativa molto forte
+d un drogaggio molto alto per aumentare la densità di portatori
+w Le coppie non devono ricombinare prima della raccolta: è l’opposto di un LED. Il silicio, a gap indiretto, ha τ grande. Lo svantaggio è il basso α: serve uno spessore elevato.
+@N12.10
+q Una cella ha J_{sc} = 35 mA/cm^2, V_{oc} = 0,6 V, FF = 0,8, con P_{in} = 100 mW/cm^2. L’efficienza è:
+=
+w P_{MP} = V_{oc}J_{sc}FF = 0,6 · 35 · 0,8 = 16,8 mW/cm^2; η = 16,8/100.
+@N12.11
+q Quando il gap E_G del materiale aumenta:
+a J_{sc} diminuisce e V_{oc} aumenta
+b J_{sc} e V_{oc} aumentano entrambe
+c diminuiscono entrambe
+d J_{sc} aumenta e V_{oc} diminuisce
+w J_{sc,max} ≃ 30 mA/cm^2 per i gap migliori con AM1.5. Un gap maggiore riduce I_0 e quindi aumenta V_{oc} = \f{k_BT}{q} ln(\f{I_{PH}}{I_0} + 1), ma un materiale a gap largo non conviene perché I_{sc} calerebbe.
+@N12.12
+q La tensione a circuito aperto è:
+=
+w Da I = I_{PH} − I_0(e^{qV_{oc}/k_BT} − 1) = 0.
+@N12.13
+q Una cella ha I_{PH}/I_0 = 10^{10} a temperatura ambiente (k_BT/q = 26 mV, ln 10 = 2,3). La tensione a circuito aperto è circa:
+=
+w V_{oc} = 0,026 · ln 10^{10} = 0,026 · 23 = 0,6 V.
+@N12.14
+q Aumentando la fotocorrente I_{PH} di un fattore 10 (stessa I_0, stessa T), V_{oc} aumenta di circa:
+a 60 mV
+b 26 mV
+c 600 mV
+d resta costante
+w ∆V_{oc} = \f{k_BT}{q} ln 10 = 26 · 2,3 ≃ 60 mV.
+@N12.15
+q Il fill factor è:
+=
+w È il rapporto fra l’area del rettangolo nel punto di massima potenza e quella del rettangolo V_{oc} × I_{sc}. FF ≤ 1, P_{MP} = V_{oc}I_{sc}FF e η = P_{MP}/P_{in}.
+@N12.16
+q Una cella ha V_{oc} = 0,6 V, I_{sc} = 10 A, V_{MP} = 0,5 V, I_{MP} = 9 A. Fill factor e resistenza caratteristica sono:
+=
+w FF = \f{0,5 · 9}{0,6 · 10} = 0,75; R_{CH} = V_{MP}/I_{MP} = 0,5/9 = 56 mΩ (mentre V_{oc}/I_{sc} = 60 mΩ è l’approssimazione).
+@N12.17
+q Nel circuito equivalente di una cella, la resistenza serie R_s e quella di shunt R_{SH} sono dovute, nell’ordine, a:
+a resistenza dei contatti; perdite ai bordi e difetti
+b perdite ai bordi e difetti; resistenza dei contatti
+c assorbimento dei fotoni nella base; ricombinazione
+d rivestimento antiriflesso; testurizzazione della superficie
+w I = I_{PH} − I_D − I_{SH}. Idealmente R_s = 0 e R_{SH} = ∞.
+@N12.18
+q Aumentando la resistenza serie R_s di una cella:
+a V_{oc} diminuisce, I_{sc} non cambia, FF diminuisce
+b I_{sc} diminuisce, V_{oc} non cambia, FF aumenta
+c FF e potenza diminuiscono; V_{oc} e I_{sc} praticamente non cambiano
+d nessun parametro cambia
+w Con I = 0 non c’è caduta su R_s (V_{oc} è fissa); con V = 0 la caduta è piccola, a meno che R_s sia grande.
+@N12.19
+q Diminuendo la resistenza di shunt R_{SH} di una cella:
+a I_{sc} diminuisce mentre V_{oc} non cambia
+b V_{oc} e FF diminuiscono, I_{sc} non cambia
+c V_{oc} e FF aumentano entrambi
+d non cambia nulla, perché R_{SH} è in parallelo
+w Una parte della corrente passa in R_{SH}: I = I_{PH} − I_0e^{qV/k_BT} − V/R_{SH}.
+@N12.20
+q Una cella ha FF = 0,8, R_{CH} = 100 mΩ e resistenza serie R_s = 10 mΩ (piccola). Il nuovo fill factor è circa:
+=
+w FF′ = FF(1 − r_s) con r_s = R_s/R_{CH} = 0,1: 0,8 · 0,9 = 0,72.
+@N12.21
+q Una cella ha FF = 0,8 e R_{SH} = 10 Ω, R_{CH} = 0,1 Ω. Il nuovo fill factor è circa:
+=
+w r_{sh} = R_{SH}/R_{CH} = 100; FF′ = FF(1 − 1/r_{sh}) = 0,8 · 0,99 ≃ 0,79.
+@N12.22
+q La resistenza caratteristica di una cella R_{CH} = V_{MP}/I_{MP} ≃ V_{oc}/I_{sc} è importante perché:
+a dà la corrente di perdita di shunt della cella
+b un carico pari a R_{CH} riceve la massima potenza; R_{CH} è molto piccola
+c è la resistenza del rivestimento antiriflesso
+d è sempre maggiore di qualche ohm
+w Adattamento: la massima potenza va al carico quando la sua resistenza è uguale a R_{CH}. Una cella tipica ha 0,6 V/9 A ≃ 67 mΩ: anche una saldatura conta.
+@N12.23
+q Quando la temperatura di una cella in Si aumenta, la tensione a circuito aperto:
+a aumenta, perché E_G diminuisce
+b aumenta, perché I_{PH} aumenta molto
+c diminuisce (circa −2,2 mV/°C)
+d non cambia con la temperatura
+w V_{oc} = \f{k_BT}{q} ln(I_{PH}/I_0 + 1) con I_0 ∝ n_i^2: T ↑ ⇒ n_i ↑ ⇒ I_0 ↑ ⇒ V_{oc} ↓. E_G cala con T: più fotoni generano coppie e I_{sc} sale leggermente.
+@N12.24
+q Una cella in Si ha V_{oc} = 0,6 V a 25 °C. A 65 °C, con dV_{oc}/dT = −2,2 mV/°C, la tensione a circuito aperto è circa:
+=
+w ∆V_{oc} = −2,2 · 40 = −88 mV.
+@N12.25
+q La potenza massima di una cella in silicio cambia con la temperatura di circa:
+a 0,5 %/°C
+b −0,5 %/°C, cioè una perdita di circa il 20 % passando da 25 °C a 65 °C
+c −5 %/°C
+d 0 %/°C
+w \f{1}{P_{MP}} \f{dP_{MP}}{dT} ≃ −0,5 %/°C; 40 × 0,5 = 20 %.
+@N12.26
+q I fotoni con energia superiore al gap di una cella a giunzione singola:
+a producono una coppia ciascuno e perdono l’energia in eccesso come calore
+b producono più coppie ciascuno in una cella al silicio
+c non sono assorbiti perché troppo energetici
+d producono una V_{oc} più alta, proporzionale a E_{ph}
+w I fotoni con E_{ph} < E_G (es. sotto 1,12 eV per il Si) non sono assorbiti. Sono le due principali perdite intrinseche.
+@N12.27
+q L’efficienza di Shockley–Queisser (ultima) si calcola assumendo che:
+a ogni fotone produca una carica alla tensione E_{ph}/q
+b la cella sia a 0 K e il Sole sia un laser
+c tutti i fotoni siano assorbiti qualunque sia il gap
+d ogni fotone sopra il gap dia una carica q alla tensione V = hν_g/q
+w Q_s è il numero di fotoni con E_{ph} > E_G per unità di area e tempo, P_s la potenza solare totale.
+@N12.28
+q L’efficienza ultima in funzione del gap ha un massimo perché:
+a cresce in modo monotono con il gap
+b decresce in modo monotono con il gap
+c si annulla sia per x_g → 0 sia per x_g → ∞
+d non dipende dal gap
+w Il massimo, circa 44 %, si ha per E_G ≃ 1,1 eV (Si, GaAs, CdTe).
+@N12.29
+q Il silicio è quasi il materiale ideale per celle a giunzione singola perché:
+a il suo gap è circa 3 eV, vicino all’ottimo
+b ha un coefficiente di assorbimento molto alto
+c il suo gap è circa 1,1 eV, vicino all’ottimo
+d il suo gap è diretto e il tempo di vita è breve
+w GaAs e CdTe hanno un gap leggermente più grande ma α alto (strati molto più sottili). Il valore S–Q è un limite superiore.
+@N12.30
+q Nelle celle multi-gap (tandem) la cella superiore ha:
+a il gap minore (luce blu e violetta)
+b lo stesso gap della cella inferiore
+c nessun gap, essendo uno strato di contatto metallico
+d il gap maggiore (luce blu e violetta)
+w I fotoni di energia diversa sono assorbiti preferenzialmente nella cella con il gap adatto, riducendo la termalizzazione. Di solito 3–4 gap, perché i semiconduttori di buona qualità con gap arbitrario sono pochi.
+@N12.31
+q In una cella tandem a quattro terminali (4T) con suddivisione spettrale perfetta la potenza massima è:
+a P_{MAX,4T} = qV_{1MAX}N_1 + qV_{2MAX}N_2 (ogni cella è indipendente)
+b P_{MAX,4T} = q(V_1 + V_2)N con correnti uguali
+=
+w I fotoni con E_{ph} > E_{g1} sono assorbiti dalla cella superiore, quelli con E_{g2} < E_{ph} < E_{g1} da quella inferiore.
+@N12.32
+q In una cella tandem a due terminali (2T, serie) la corrente è limitata dalla cella che genera:
+a più corrente dell’altra
+b meno corrente (current matching)
+c la media delle due correnti
+d la somma delle due correnti
+w Se la cella superiore dà 18 mA/cm^2 e quella inferiore 12 mA/cm^2, la corrente della serie è 12 mA/cm^2 e l’eccesso è perso.
+@N12.33
+q Fra le due celle di un tandem 2T si introduce una giunzione tunnel perché:
+a aumenta la riflessione all’interfaccia
+b lascia passare gli elettroni per tunneling fra le celle con resistenza bassissima
+c genera fotocorrente aggiuntiva nella cella
+d separa otticamente la cella superiore da quella inferiore
+w Le bande degeneri p^{++}/n^{++} si sovrappongono, così gli elettroni passano per tunneling e le perdite elettriche sono minimizzate.
+@N12.34
+q La frazione di fotoni assorbita in una cella di spessore w con α costante e riflettività R è:
+a =
+b =
+c F_{ABS} = 1 − e^{−αw} qualunque sia R
+d =
+w La frazione trasmessa è F_{TRANS} = (1 − R)e^{−αw}. Un materiale con α alto evita una cella troppo spessa.
+@N12.35
+q Una cella ha R = 0,3 e αw = 1. Le frazioni di fotoni incidenti assorbita e trasmessa sono circa:
+a 0,44 e 0,26
+b 0,63 e 0,37
+c 0,7 e 0,3
+d 0,26 e 0,44
+w F_{ABS} = 0,7(1 − e^{−1}) = 0,7 · 0,63 = 0,44; F_{TRANS} = 0,7 · 0,37 = 0,26; il restante 0,30 è riflesso.
+@N12.36
+q La riflettività di un’interfaccia piana a incidenza normale fra mezzi con indici n_a e n_s è:
+=
+w Per aria–Si (n_a = 1, n_s = 3,5): R = (2,5/4,5)^2 ≃ 0,31.
+@N12.37
+q Un rivestimento antiriflesso (ARC) a strato singolo su una cella dovrebbe avere:
+a spessore λ/2 e n_{ARC} > n_s
+b spessore λ/4 e n_{ARC} < n_0
+c spessore λ/4 e n_0 < n_{ARC} < n_s
+d spessore e indice arbitrari
+w λ si sceglie vicino al centro dell’intervallo utilmente assorbito; alle altre lunghezze d’onda la riflessione non è nulla ma è comunque ridotta; si possono usare ARC multistrato.
+@N12.38
+q Un ARC con n_{ARC} = 2,0 è progettato per λ = 600 nm. Il suo spessore (quarto d’onda nel film) è:
+=
+w d = λ/(4n_{ARC}) = 600/(4 · 2) = 75 nm.
+@N12.39
+q La testurizzazione della superficie di una cella riduce la riflessione:
+a solo a incidenza normale, come fa un ARC
+b solo per una lunghezza d’onda, come uno strato a quarto d’onda
+c ma aumenta il coefficiente di assorbimento del materiale
+d anche per vari angoli di incidenza
+w Una superficie rugosa riduce la riflessione anche per vari angoli di incidenza: utile perché il Sole si muove durante il giorno.
+@N12.40
+q Sotto concentrazione X in bassa iniezione, densità di corrente di cortocircuito, tensione a circuito aperto ed efficienza scalano come:
+a J_{sc} ∝ ln X, V_{oc} ∝ X, efficienza ∝ X
+b J_{sc} ∝ X, V_{oc} ∝ ln X (aumento di \f{k_BT}{q} ln X), efficienza ∝ ln X
+c J_{sc} ∝ X, V_{oc} costante, efficienza costante
+d J_{sc} ∝ X, V_{oc} ∝ X, efficienza ∝ X^2
+w V_{oc}(X) = \f{k_BT}{q} ln(\f{XJ_{sc}}{J_0} + 1); la potenza cresce come X ln X mentre quella incidente cresce come X.
+@N12.41
+q Una cella con V_{oc} = 0,6 V a un sole è usata con concentrazione X = 10 (bassa iniezione, stessa T). La tensione a circuito aperto diventa circa:
+=
+w ∆V_{oc} = 26 mV · ln 10 ≃ 60 mV.
+@N12.42
+q Sotto forte concentrazione (alta iniezione) l’efficienza di una cella smette di crescere e cala perché:
+a la lunghezza di diffusione aumenta troppo e cortocircuita la cella
+b il gap diventa più grande ad alta densità di portatori
+c le ricombinazioni radiativa (n^2) e Auger (n^3) diventano significative
+d il coefficiente di assorbimento della cella va a zero
+w Perciò i concentratori in alta iniezione non servono ad aumentare molto l’efficienza, ma a ridurre l’area di cella (costo). Altri problemi: riscaldamento (T ↑ ⇒ n_i ↑ ⇒ J_0 ↑ ⇒ V_{oc} ↓) e resistenza serie (contatti molto piccoli e ben progettati per la corrente molto alta).
+@N12.43
+q Perché le celle a concentrazione richiedono contatti metallici progettati con molta cura?
+a la tensione è molto alta, quindi i contatti si rompono
+b la corrente è molto alta, quindi R_s causa grandi perdite
+c il metallo deve assorbire il calore della luce concentrata
+d i contatti devono essere completamente trasparenti al Sole
+w La potenza dissipata su R_s è R_sI^2, che cresce come X^2.
+@N12.44
+q Le celle in silicio monocristallino e policristallino differiscono perché:
+a il poly-Si ha meno difetti ed efficienza maggiore, ma costa di più
+b il Si monocristallino è più economico e ha più difetti
+c hanno gap e soglie di assorbimento diversi
+d il mono-Si ha meno difetti ed efficienza maggiore, ma costa di più
+w Il poly-Si ha difetti ai confini fra i cristalli, che agiscono da centri di ricombinazione: più economico, ma meno efficiente.

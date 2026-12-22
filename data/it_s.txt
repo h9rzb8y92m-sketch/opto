@@ -1,0 +1,289 @@
+@HM.1
+q Laser Fabry–Pérot, L = 500 µm, R_1 = R_2 = e^{−1} ≃ 0,37, perdite interne γ = 10 cm^{−1}. Il guadagno di soglia è:
+=
+w g_{th} = γ + \f{1}{2L} ln\f{1}{R_1R_2} = 10 + \f{2}{2 · 0,05 cm} = 30 cm^{−1}.
+@HM.2
+q Sopra soglia, a regime:
+a la densità di portatori continua a crescere con la corrente
+b il guadagno resta bloccato a g_{th} e la corrente aggiuntiva diventa fotoni
+c domina l’emissione spontanea
+d il guadagno è minore delle perdite
+w Clamping del guadagno: a regime g non può superare g_{th}. Il pompaggio in più aumenta il tasso di emissione stimolata, quindi la potenza ottica.
+@HM.3
+q Una cella solare è concentrata X = 100 volte in bassa iniezione. V_{oc} aumenta di circa:
+a 26 mV
+b 60 mV
+c 120 mV
+d un fattore 100
+w ∆V_{oc} = \f{k_BT}{q} ln X = 26 mV · 4,6 ≃ 120 mV.
+@HM.4
+q Aumentando la temperatura di una cella solare in Si:
+a V_{oc} e P_{MP} aumentano
+b V_{oc} cala molto, I_{sc} aumenta leggermente, P_{MP} diminuisce
+c I_{sc} cala molto
+d il fill factor non cambia
+w dV_{oc}/dT ≃ −2,2 mV/°C, P_{MP} ≃ −0,5 %/°C.
+@HM.5
+q In un sistema a due livelli all’equilibrio termico:
+a R_{st,2→1}/R_{st,1→2} = N_2/N_1 < 1, quindi prevale l’assorbimento
+b prevale sempre l’emissione stimolata
+c A_{21}/B_{21} è indipendente da ν
+d B_{12} ≠ B_{21} anche quando g_1 = g_2
+w All’equilibrio N_2 < N_1; per amplificare serve l’inversione di popolazione. A_{21}/B_{21} = 8πhν^3/c^3; g_1B_{12} = g_2B_{21}.
+@HM.6
+q Un laser con τ_{st} ≃ 1 ns e un LED con τ_{sp} ≃ 10 ns. Le bande (BW = 0,35/t_r, t_r ≃ 2,2τ) sono circa:
+a 160 MHz e 16 MHz
+b 1,6 GHz e 160 MHz
+c 16 MHz e 160 MHz
+d uguali
+w t_r = 2,2 ns ⇒ 159 MHz; 22 ns ⇒ 16 MHz.
+@HM.7
+q In un MESFET, raddoppiando lo spessore h del canale (stesso drogaggio) V_P = qN_Dh^2/2ε cambia di:
+a ×2
+b ×4
+c ×1/2
+d non cambia
+w V_P ∝ h^2.
+@HM.8
+q In un MODFET lo spacer di AlGaAs non drogato:
+a fornisce gli elettroni del 2-DEG
+b separa i donori ionizzati dal canale, riducendo lo scattering da impurità
+c è il canale
+d serve per la polarizzazione spontanea
+w Lo spacer tiene i donori ionizzati fisicamente lontani dal 2-DEG: meno scattering da impurità, mobilità più alta.
+@HM.9
+q In un fotoconduttore si genera una coppia elettrone–lacuna fra i contatti. La carica totale nel circuito esterno è:
+a 2q
+b q
+c q/2
+d dipende da dove si genera la coppia
+w Shockley–Ramo: i due portatori insieme percorrono una sola volta l’intera distanza.
+@HM.10
+q Un fotodiodo ha η_{EQE} = 0,8 a λ = 1,24 µm. La sua responsività è:
+=
+w R_λ = η λ[µm]/1,24 = 0,8 A/W.
+@S1.1
+q Un LED verde isotropo (530 nm, V = 0,86) emette 20 mW. La sua intensità luminosa è circa:
+=
+w Φ_v = 683 · 0,86 · 0,020 ≃ 11,7 lm; I_v = Φ_v/4π ≃ 11,7/12,6 ≃ 0,93 cd (non 12: quello è il flusso in lm).
+@S1.2
+q Due LED bianchi hanno la stessa CCT (4000 K); il LED A ha R_a = 95, il LED B ha R_a = 65. L’affermazione più corretta è:
+a B deve avere una CCT diversa da A
+b lo spettro di B differisce di più dal riferimento, quindi i suoi campioni si spostano di più
+c A ha un flusso luminoso maggiore
+d B ha una temperatura di giunzione più alta
+w R_i = 100 − 4,6∆E_i: R_a = 95 significa ∆E ≃ 1, R_a = 65 significa ∆E ≃ 7,6. La CCT individua solo il punto bianco.
+@S1.3
+q La lunghezza d’onda di una transizione laser si dimezza. A parità di ρ(ν) il rapporto A_{21}/B_{21} diventa:
+a 2 volte più grande
+b 2 volte più piccolo
+c 8 volte più grande
+d invariato
+w A_{21}/B_{21} = 8πhν^3/c^3 ∝ ν^3 ∝ λ^{−3}, quindi 2^3 = 8: a lunghezza d’onda corta l’emissione spontanea pesa di più.
+@S1.4
+q Un laser Fabry–Pérot ha L = 400 µm, R_1 = R_2 = 0,3 (ln(1/0,3) ≃ 1,2) e perdite interne α = 10 cm^{−1}. Il guadagno di soglia è:
+=
+w \f{1}{2L} ln\f{1}{R_1R_2} = \f{2,4}{0,08 cm} = 30 cm^{−1}, quindi g_{th} = 10 + 30 = 40 cm^{−1}.
+@S1.5
+q Un laser ha I_{TH} = 20 mA a 300 K e T_0 = 100 K. A 330 K (e^{0,3} ≃ 1,35) la corrente di soglia è circa:
+=
+w I_{TH} = 20 e^{30/100} = 20 · 1,35 = 27 mA.
+@S1.6
+q Un laser ha n = 3,5 e coefficiente di perdita totale α_{TOT} = 35 cm^{−1}. Il tempo di vita del fotone è circa:
+=
+w τ_{ph} = \f{n}{c α_{TOT}} = \f{3,5}{3 × 10^8 · 3500} = 3,3 × 10^{−12} s.
+@S1.7
+q Un MESFET ha V_P = 4 V, g_0 = 12 mS ed è polarizzato con V_{bi} − V_{GS} = 1 V. Tensione e corrente di drain in saturazione sono:
+a 5 V e 8 mA
+b 3 V e 16 mA
+c 4 V e 4 mA
+d 3 V e 8 mA
+w V_{DS,SAT} = V_{GS} − V_{bi} + V_P = −1 + 4 = 3 V; I_{DS}^{SAT} = g_0 [\f{V_P}{3} − 1 + \f{2·1}{3\r{V_P}}] = 12 · (\f{4}{3} − 1 + \f{1}{3}) = 8 mA.
+@S1.8
+q In un HEMT AlGaN/GaN, per una barriera di AlGaN molto spessa (d_{AlGaN} → ∞) la densità superficiale del 2-DEG tende a:
+a zero
+b N_D, la densità di donori della barriera
+c Q_π^{NET}/q, il valore che compensa la carica netta di polarizzazione
+=
+w n_s = \f{Q_π^{NET} d_{AlGaN} − ε(φ_s − ∆E_C/q)}{qD} con D = ∆d + d_{AlGaN} → d_{AlGaN}: per barriera spessa il secondo termine svanisce.
+@S1.9
+q Un fotodiodo ha η_{EQE} = 0,5 a λ = 800 nm. La responsività è circa:
+=
+w R = ηλ[nm]/1240 = 0,5 · 800/1240 = 0,32 A/W.
+@S1.10
+q Un semiconduttore ha α = 2 × 10^3 cm^{−1} a 900 nm. La frazione dei fotoni (non riflessi) assorbita in uno strato di 10 µm è circa:
+=
+w αw = 2 × 10^3 · 10^{−3} = 2; 1 − e^{−2} ≃ 0,86.
+@S1.11
+q In un fotoconduttore a bassa iniezione il tasso di generazione raddoppia e il tempo di vita dei minoritari si dimezza. La fotocorrente (I_{PH} ∝ Gτ_n a tensione fissa):
+a resta invariata
+b raddoppia
+c si dimezza
+d diventa quattro volte più grande
+w ∆n = Gτ_n e I_{PH} = qµ_nGτ_n(V/ℓ)A: il prodotto Gτ_n non cambia.
+@S1.12
+q Una cella solare di area 200 cm^2 ha I_{sc} = 8 A, V_{oc} = 0,6 V, FF = 0,75 ed è illuminata con 100 mW/cm^2. L’efficienza è:
+=
+w P_{MP} = 8 · 0,6 · 0,75 = 3,6 W; P_{in} = 0,1 · 200 = 20 W; η = 3,6/20.
+@S1.13
+q Una cella ha R_{CH} = 80 mΩ. Una saldatura aggiunge una resistenza serie di 8 mΩ. Il fill factor diminuisce (variazione relativa) di circa:
+=
+w FF′ = FF(1 − r_s), r_s = 8/80 = 0,1.
+@S1.14
+q Una cella tandem 2T ha una cella superiore che genera 20 mA/cm^2 e una inferiore che genera 15 mA/cm^2. La densità di corrente della serie è circa:
+=
+w Current matching: la corrente della serie è limitata dalla cella che genera meno.
+@S1.15
+q Un rivestimento antiriflesso a quarto d’onda con n_{ARC} = 2,0 è progettato per 500 nm. Il suo spessore è:
+=
+w d = λ/(4n_{ARC}) = 500/8 = 62,5 nm.
+@S2.1
+q Un LED rosso emette 50 mW a 620 nm, dove V = 0,38. Il suo flusso luminoso è circa:
+=
+w Φ_v = 683 · 0,38 · 0,050 ≃ 13 lm.
+@S2.2
+q Nel diagramma CIE 1931 il bordo curvo del ferro di cavallo corrisponde a:
+a i corpi neri a temperatura crescente
+b i punti bianchi degli illuminanti standard
+c i colori monocromatici (spettrali), mentre il lato retto che chiude il diagramma (linea dei porpora) corrisponde a miscele di rosso e violetto non spettrali
+d i colori con la luminanza maggiore
+w Il luogo di Planck è una curva interna al diagramma; il bianco è al centro.
+@S2.3
+q Un mezzo laser ha la stessa inversione N_2 − N_1 ma la larghezza di riga ∆ν raddoppia. Il guadagno di picco g(ν_0):
+a si dimezza
+b raddoppia
+c è invariato
+d diventa negativo
+w g(ν_0) = (N_2 − N_1) B_{21} \f{hν_0 n}{∆ν c} ∝ 1/∆ν.
+@S2.4
+q Un laser con L = 300 µm ha I_{TH} = 15 mA. Un nuovo dispositivo ha L = 600 µm e gli stessi W e d. Assumendo gli stessi n_{th} e τ_{sp} (approssimazione a tratti), la corrente di soglia è:
+=
+w I_{TH} = q \f{n_{th}}{τ_{sp}} dLW ∝ L. (In pratica anche n_{th} cala con L, perché cala g_{th}.)
+@S2.5
+q Un laser emette P_0 a I = 2I_{TH}. Nell’approssimazione a tratti, a I = 3I_{TH} emette:
+=
+w P_{OPT} ∝ (I − I_{TH}): (3 − 1)/(2 − 1) = 2.
+@S2.6
+q Un laser con τ_{st} = 0,25 ns è modulato direttamente. Con t_r ≃ 2,2τ e BW = 0,35/t_r, la banda è circa:
+=
+w t_r = 2,2 · 0,25 = 0,55 ns; BW = 0,35/0,55 ns = 0,64 GHz.
+@S2.7
+q Il materiale A ha v_s = 2 × 10^7 cm/s ed E_{crit} = 2 MV/cm; il materiale B ha v_s = 1 × 10^7 cm/s ed E_{crit} = 0,3 MV/cm. Il rapporto fra le figure di merito di Johnson A/B è circa:
+=
+w JFoM = v_sE_{crit}/2π: (2 · 2)/(1 · 0,3) = 13,3.
+@S2.8
+q In un MODFET con densità superficiale di donori N_D = 4 × 10^{12} cm^{−2}, d′ = D/4 e V_G = φ_B − ∆E_C/q, la densità del 2-DEG è:
+=
+w Il termine di gate si annulla, n_s = N_Dd′/D = N_D/4 (lever rule).
+@S2.9
+q Un fotodiodo pin ha area 1 mm^2, strato intrinseco di 10 µm ed ε = 1,06 × 10^{−12} F/cm. La sua capacità di giunzione è circa:
+=
+w C = εA/W = 1,06 × 10^{−12} · 10^{−2}/10^{−3} = 1,06 × 10^{−11} F.
+@S2.10
+q Un fotorivelatore ha η_{IQE} = 0,9, riflettività del 10 % e trasmette il 5 % dei fotoni incidenti. (La IQE si riferisce ai fotoni assorbiti.) La sua EQE è circa:
+=
+w Frazione assorbita = 1 − 0,10 − 0,05 = 0,85; η_{EQE} = η_{IQE} · 0,85 = 0,765.
+@S2.11
+q Nel quadro di Shockley–Ramo, se il fotone è assorbito molto vicino a uno dei contatti:
+a la carica raccolta è 2q
+b la carica raccolta è sempre q
+c la carica raccolta è quasi zero
+d l’impulso è più breve che per assorbimento al centro, con carica q/2
+w Q = \f{q}{L} [(L − ℓ) + ℓ] = q per qualsiasi ℓ.
+@S2.12
+q Una cella in Si ha V_{oc} = 0,62 V a 25 °C. A 55 °C, con i valori della dispensa per il Si, tensione a vuoto e potenza massima diventano circa:
+a V_{oc} ≃ 0,69 V e P_{MP} maggiore del 15 %
+b V_{oc} ≃ 0,55 V e P_{MP} maggiore del 15 %
+c V_{oc} ≃ 0,55 V e P_{MP} minore di circa il 15 %
+d V_{oc} ≃ 0,62 V e P_{MP} invariata
+w ∆V_{oc} = −2,2 · 30 = −66 mV; ∆P_{MP}/P_{MP} = −0,5 · 30 = −15 %.
+@S2.13
+q Una cella ha FF = 0,8, R_{CH} = 0,1 Ω e R_{SH} = 5 Ω (resistenza serie trascurabile). Il fill factor diventa circa:
+=
+w r_{sh} = 50; FF′ = 0,8(1 − 1/50) = 0,784.
+@S2.14
+q Una cella a X = 1000 soli in bassa iniezione ha, rispetto a un sole, una densità di corrente di cortocircuito circa 1000 volte maggiore e una tensione a circuito aperto maggiore di circa:
+=
+w ∆V_{oc} = \f{k_BT}{q} ln 1000 = 26 mV · 6,9 ≃ 180 mV.
+@S2.15
+q La riflettività di un’interfaccia aria–silicio nuda (n_s = 3,5) a incidenza normale è circa:
+=
+w R = (\f{1 − 3,5}{1 + 3,5})^2 = (2,5/4,5)^2 = 0,31.
+@S3.1
+q Una sorgente isotropa di 100 cd è a 3 m da una superficie perpendicolare ai raggi. L’illuminamento è circa:
+=
+w E = I/d^2 = 100/9 ≃ 11 lux.
+@S3.2
+q Confrontando due corpi neri a 3000 K e 6000 K:
+a il primo ha CCT più alta ed è più blu
+b i due hanno la stessa CCT ma CRI diverso
+c il primo ha CCT più bassa e uno spettro più rosso
+d il secondo ha una radianza minore nel blu
+w Legge di Planck e spostamento di Wien: T ↑ ⇒ picco verso il blu; la CCT di un corpo nero è la sua temperatura.
+@S3.3
+q Per g_1 = g_2 il rapporto R_{st,2→1}/R_{sp,2→1} = \f{c^3}{8πhν^3} ρ(ν). Se la densità di energia della radiazione ρ(ν) alla frequenza di transizione raddoppia (stesso ν), il rapporto:
+a si dimezza
+b è moltiplicato per 8
+c raddoppia
+d non cambia
+w L’emissione stimolata è proporzionale a ρ, quella spontanea no.
+@S3.4
+q Un laser ha R_1 = 1, R_2 = 0,7 (ln(1/0,7) ≃ 0,36), L = 300 µm e α = 14 cm^{−1}. Il guadagno di soglia è:
+=
+w \f{1}{2L} ln\f{1}{R_1R_2} = \f{0,36}{0,06 cm} = 6 cm^{−1}; g_{th} = 14 + 6 = 20 cm^{−1}.
+@S3.5
+q Un laser ha T_0 = 80 K e I_{TH} = 12 mA a 300 K. A 380 K (e ≃ 2,7) la corrente di soglia è circa:
+=
+w ∆T = T_0, quindi il fattore è e: 12 · 2,7 = 32 mA.
+@S3.6
+q In un laser SCH tre buche quantiche da 10 nm ciascuna formano la regione attiva e la guida d’onda ottica ha spessore efficace di 300 nm (stessa estensione laterale). Il fattore di confinamento è circa:
+=
+w Γ = V/V_P = 30/300 = 0,1.
+@S3.7
+q Il SiC ha E_{crit} = 3 MV/cm, µ = 900 cm^2/Vs, ε = 10ε_0; il Si ha E_{crit} = 0,3 MV/cm, µ = 1400 cm^2/Vs, ε = 11,7ε_0. Il rapporto fra le figure di merito di Baliga SiC/Si è circa:
+=
+w µεE_{crit}^3: \f{900}{1400} · \f{10}{11,7} · 10^3 ≃ 0,64 · 0,85 · 1000 ≃ 550. Il campo critico conta di più perché è al cubo.
+@S3.8
+q Il GaN ha E_G = 3,4 eV. Se il campo di polarizzazione è E_π = 2 MV/cm, lo spessore critico per la schermatura del dipolo di polarizzazione è:
+=
+w d_{crit} = E_G/(qE_π) = 3,4/(2 × 10^6 V/cm) = 1,7 × 10^{−6} cm.
+@S3.9
+q Un fotodiodo ha gap E_G = 0,75 eV. La sua lunghezza d’onda di taglio è circa:
+=
+w λ_c = 1240/0,75 = 1653 nm.
+@S3.10
+q In un fotodiodo a valanga con struttura n^+–p–π–p^+ la moltiplicazione dei portatori avviene:
+a nello strato π, dove il campo è quasi nullo
+b nello strato di contatto p^+, accanto al metallo
+c nello strato p accanto a n^+, dove il campo è alto
+d nella regione n^+, dove non ci sono elettroni
+w Il campo è altissimo nello strato p all’interfaccia con n^+: lì la ionizzazione da impatto innesca la valanga. La fotogenerazione avviene soprattutto nello strato π quasi intrinseco.
+@S3.11
+q Quale affermazione sui sensori di immagine è corretta?
+a i pixel CCD sono fotodiodi, ognuno letto singolarmente da 3 transistor
+b i sensori CMOS usano condensatori MOS che spostano la carica lungo il chip
+c un CCD sposta la carica sotto i gate MOS, un pixel CMOS legge un fotodiodo con transistor
+d i sensori CCD e CMOS usano esattamente la stessa lettura
+w CCD: strutture MOS, la carica intrappolata sotto i gate viene spostata lungo il chip. CMOS: un fotodiodo per pixel, letto da 3 transistor (reset, buffer, select).
+@S3.12
+q In una cella solare il tempo di vita dei minoritari è moltiplicato per 4 (stesse mobilità, G e area). Con I_{sc} ≃ qAG(L_n + L_p) la corrente di cortocircuito diventa:
+a doppia, perché L = \r{Dτ} raddoppia
+b quattro volte più grande
+c invariata
+d sedici volte più grande
+w L ∝ \r{τ}: moltiplicando τ per 4, L raddoppia. (L’approssimazione vale per celle abbastanza spesse da raccogliere tutti i portatori generati.)
+@S3.13
+q Una cella ha V_{MP} = 0,55 V e I_{MP} = 5,5 A. La resistenza caratteristica R_{CH}, uguale al carico per il massimo trasferimento di potenza, è:
+=
+w R_{CH} = V_{MP}/I_{MP} = 0,55/5,5 = 0,1 Ω; il carico deve essere uguale a R_{CH}.
+@S3.14
+q Un tandem 2T ha V_1 = 1,0 V, J_1 = 10 mA/cm^2 per la cella superiore e V_2 = 0,5 V, J_2 = 20 mA/cm^2 per quella inferiore (lo stesso FF è già incluso). La densità di potenza massima della serie è:
+=
+w La corrente della serie è min(10, 20) = 10 mA/cm^2 e V = 1,0 + 0,5 = 1,5 V: P = 15 mW/cm^2 (una disposizione 4T con suddivisione perfetta darebbe 1,0 · 10 + 0,5 · 20 = 20 mW/cm^2).
+@S3.15
+q I concentratori che lavorano in alta iniezione sono utili soprattutto perché:
+a permettono un’area di cella molto minore, quindi un costo più basso
+b l’efficienza cresce linearmente con X
+c eliminano la resistenza serie dei contatti
+d abbassano la temperatura della cella sotto concentrazione
+w In alta iniezione le ricombinazioni radiativa (n^2) e Auger (n^3) fermano la crescita dell’efficienza: il vantaggio è la minore area di cella, quindi il costo.

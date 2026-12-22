@@ -1,0 +1,186 @@
+@N11.1
+q Un fotorivelatore converte la luce in corrente con due processi, in quest’ordine:
+a prima raccolta e poi assorbimento
+b assorbimento e poi raccolta dei portatori
+c emissione spontanea e assorbimento
+d assorbimento e ricombinazione spontanea
+w Con il solo assorbimento un elettrone è semplicemente eccitato e, dopo un tempo τ, ricombina; prima che accada i portatori vanno portati ai terminali da un campo elettrico.
+@N11.2
+q In un semiconduttore l’intensità luminosa decade come I(x) = I_0e^{−αx}. La profondità di penetrazione 1/α è la distanza entro cui:
+a è assorbito circa il 37 % dei fotoni
+b sono assorbiti tutti i fotoni
+c è assorbito circa il 90 % dei fotoni
+d è assorbito circa il 63 % dei fotoni
+w In x = 1/α l’intensità è e^{−1} ≃ 37 % di quella iniziale, quindi il 63 % è stato assorbito.
+@N11.3
+q Un semiconduttore ha α = 1 × 10^4 cm^{−1} a una data lunghezza d’onda. La frazione di fotoni assorbita nei primi 3 µm è circa:
+=
+w αx = 10^4 · 3 × 10^{−4} = 3; 1 − e^{−3} ≃ 0,95. (La profondità di penetrazione è 1 µm.)
+@N11.4
+q Il coefficiente di assorbimento α di un semiconduttore:
+a dipende solo dal materiale e non dalla lunghezza d’onda
+b dipende dal materiale e dalla lunghezza d’onda
+c è indipendente dalla lunghezza d’onda e cresce con lo spessore
+d è maggiore a lunghezze d’onda più lunghe in tutti i materiali
+w α (in cm^{−1}) dipende dal materiale e da λ: vicino al gap crolla, e per λ > hc/E_G la luce non è assorbita.
+@N11.5
+q In un fotoconduttore uniforme di tipo p, illuminato a bassa iniezione (∆n = ∆p) e polarizzato, la corrente è:
+a solo di diffusione
+b solo drift di elettroni, perché le lacune sono portatori maggioritari
+c solo di drift, J = q(µ_nn + µ_pp)E = σE
+d nulla al buio e non influenzata dalla luce
+w Il semiconduttore è uniforme e c’è una tensione applicata, quindi non c’è corrente di diffusione.
+@N11.6
+q La fotoconduttività è:
+=
+w Da σ = q[µ_n(n_0 + ∆n) + µ_p(p_0 + ∆n)].
+@N11.7
+q Un fotoconduttore ha G = 1 × 10^{20} cm^{−3}s^{−1} e tempo di vita dei minoritari τ_n = 1 µs (tipo p). A regime la densità in eccesso e la fotoconduttività (con µ_n + µ_p = 1000 cm^2/Vs) sono:
+=
+w A regime G = R = ∆n/τ_n ⇒ ∆n = Gτ_n = 10^{20} · 10^{−6} = 10^{14} cm^{−3}; ∆σ = 1,6 × 10^{−19} · 10^3 · 10^{14} = 1,6 × 10^{−2} S/cm.
+@N11.8
+q La fotocorrente di un fotoconduttore di area A e lunghezza ℓ con tensione V è I_{PH} ≃ qµ_nGτ_n \f{V}{ℓ} A. Aumenta se:
+a τ_n aumenta o ℓ diminuisce
+b il tempo di vita diminuisce
+c la lunghezza ℓ aumenta
+d la tensione applicata si riduce
+w E = V/ℓ e ∆n = Gτ_n: un tempo di vita più lungo dà più portatori, una barretta più corta un campo più alto.
+@N11.9
+q L’efficienza quantica esterna (EQE) di un fotorivelatore è:
+a il numero di elettroni fotogenerati diviso per il numero di fotoni assorbiti
+b il numero di fotoni assorbiti diviso per il numero di elettroni raccolti
+c il rapporto fra potenza elettrica in uscita e potenza ottica in ingresso a tutte le lunghezze d’onda
+d il numero di elettroni raccolti ai terminali diviso per il numero di fotoni incidenti
+w L’efficienza quantica interna è il numero di elettroni fotogenerati su quello di fotoni assorbiti; η_{EQE} < η_{IQE} perché non tutti i fotoni sono assorbiti (riflessione, trasmissione) e non tutti gli elettroni generati arrivano ai terminali (ricombinazione).
+@N11.10
+q Un fotorivelatore riceve 10 µW di luce a 620 nm (energia del fotone 2 eV) ed eroga 3 µA. L’EQE è:
+=
+w Fotoni al secondo = 10^{−5}/(2 · 1,6 × 10^{−19}) = 3,1 × 10^{13} s^{−1}; elettroni al secondo = 3 × 10^{−6}/1,6 × 10^{−19} = 1,9 × 10^{13} s^{−1}; rapporto 0,6.
+@N11.11
+q Nell’analisi di Shockley–Ramo di un fotone assorbito fra due contatti a distanza L (corrente al buio nulla, E = V/L), le correnti indotte da elettrone e lacuna sono:
+a i_e = qv_e e i_h = qv_h
+b i_e = q/(v_eL) e i_h = q/(v_hL)
+c i_e(t) = \f{qv_e}{L} per t < t_e e i_h(t) = \f{qv_h}{L} per t < t_h
+d i_e = qL/v_e per ogni t
+w Si impone che il lavoro del campo sia uguale a quello del generatore: qE dx = V i dt, con E = V/L. I tempi di transito sono t_e = (L − ℓ)/v_e e t_h = ℓ/v_h.
+@N11.12
+q Un singolo fotone assorbito crea una coppia e–h. La carica totale raccolta nel circuito esterno, integrando i_{ph} = i_e + i_h, è:
+a 2q, perché si generano due portatori
+b q/2
+c zero, perché le correnti di elettrone e lacuna si annullano
+d q, perché ogni portatore attraversa solo una parte della distanza
+w Q = ∫i_e dt + ∫i_h dt = \f{q}{L}(v_et_e + v_ht_h) = \f{q}{L}[(L − ℓ) + ℓ] = q, indipendente dalla posizione di assorbimento.
+@N11.13
+q Quale affermazione sui tempi di transito nel modello di Shockley–Ramo è vera?
+a a parità di distanza, il portatore più mobile raggiunge prima il suo contatto
+b elettrone e lacuna hanno sempre lo stesso tempo di transito
+c il portatore con mobilità minore impiega meno tempo
+d il tempo di transito non dipende dal campo
+w t_e = \f{L − ℓ}{µ_eE}, t_h = \f{ℓ}{µ_hE}: a parità di distanza, più alta è la mobilità più breve è il transito.
+@N11.14
+q Il fotodiodo pn lavora in polarizzazione inversa perché:
+a altrimenti il diodo non avrebbe regione svuotata
+b la regione svuotata si allarga e il campo separa le coppie
+c aumenta la corrente al buio, che aiuta la rivelazione
+d aumenta la capacità di giunzione, che lo velocizza
+w La fotocorrente è dovuta soprattutto alle coppie generate nella SCR (raccolti entrambi i portatori) ed entro una lunghezza di diffusione da essa.
+@N11.15
+q La caratteristica corrente–tensione di un fotodiodo pn è:
+a =
+b I = I_0(e^{qV/k_BT} − 1) − I_{PH}, cioè la curva al buio traslata in basso di I_{PH}
+c =
+d =
+w I_{PH} = qAG(L_n + L_p) è quasi indipendente da V (dipende anche dalla larghezza della SCR w = x_n + x_p; la formula è approssimata).
+@N11.16
+q Un fotodiodo pn di area A = 0,01 cm^2 è illuminato uniformemente con G = 1 × 10^{20} cm^{−3}s^{−1}; L_n + L_p = 20 µm. La fotocorrente è circa:
+=
+w I_{PH} = qAG(L_n + L_p) = 1,6 × 10^{−19} · 10^{−2} · 10^{20} · 2 × 10^{−3} = 3,2 × 10^{−4} A.
+@N11.17
+q I principali svantaggi del fotodiodo pn sono:
+a volume attivo piccolo, diffusione lenta e capacità di giunzione
+b volume attivo molto grande, diffusione veloce e capacità bassa
+c una tensione al buio molto grande a polarizzazione nulla
+d l’assenza di regione svuotata sotto polarizzazione
+w Quando serve una risposta veloce si usano altri dispositivi (pin, APD); nelle celle solari la velocità non conta.
+@N11.18
+q La responsività in corrente di un fotorivelatore è:
+=
+w Il flusso di fotoni è ϕ = P_λ/(A hc/λ) e i_{ph} = qη_{EQE}ϕA. Dividendo per P_λ si ottiene qλη_{EQE}/hc.
+@N11.19
+q Un fotodiodo con η_{EQE} = 0,8 a λ = 620 nm ha una responsività di circa:
+=
+w R = ηλ[nm]/1240 = 0,8 · 620/1240 = 0,4 A/W.
+@N11.20
+q A EQE costante, la responsività in funzione della lunghezza d’onda è:
+a una retta proporzionale a λ
+b costante con la lunghezza d’onda
+c inversamente proporzionale a λ
+d proporzionale a λ^2
+w R_λ = qλη_{EQE}/hc: con η costante è una retta. La curva reale si discosta da quella ideale alle lunghezze d’onda corte e lunghe (zone morte).
+@N11.21
+q Un fotodiodo in silicio (E_G = 1,12 eV) ha il taglio della responsività a circa:
+=
+w λ_c = hc/E_G = 1240/1,12 ≃ 1100 nm.
+@N11.22
+q In un fotodiodo, a lunghezze d’onda corte la luce è assorbita:
+a in profondità nel dispositivo, oltre la SCR
+b molto vicino alla superficie (α grande)
+c solo nel substrato del dispositivo
+d solo dentro la regione svuotata
+w A lunghezze d’onda lunghe α è piccolo e i fotoni sono assorbiti in profondità, anche oltre L_n + W_{SCR} + L_p (zona morta in profondità), o non lo sono affatto.
+@N11.23
+q In un fotodiodo pn la fotogenerazione utile avviene entro una distanza:
+a L_n + W_{SCR} + L_p attorno alla giunzione
+b solo W_{SCR}
+c L_n · L_p
+d tutto lo spessore del dispositivo
+w I minoritari generati entro una lunghezza di diffusione possono raggiungere la SCR ed essere raccolti; quelli più lontani ricombinano. Le coppie generate nella SCR sono separate dal campo ed entrambi i portatori vengono raccolti.
+@N11.24
+q Rispetto a un fotodiodo pn, un fotodiodo pin ha:
+a responsività minore e capacità maggiore
+b la stessa responsività e capacità maggiore
+c responsività maggiore e capacità di giunzione minore
+d responsività maggiore e capacità maggiore
+w Lo strato intrinseco allarga la regione con campo; C ∝ εA/W diminuisce, quindi il ritardo RC è più breve.
+@N11.25
+q Un fotodiodo pin ha area A e strato intrinseco di spessore W. Raddoppiando W la capacità di giunzione:
+a raddoppia
+b si dimezza, perché C = εA/W
+c è invariata
+d diventa quattro volte più grande
+w Uno strato intrinseco più spesso assorbe più fotoni (responsività maggiore a λ lunghe) ma aumenta il tempo di transito.
+@N11.26
+q In un fotodiodo a valanga (APD) la moltiplicazione è dovuta a:
+a emissione stimolata di fotoni
+b tunneling Zener attraverso una barriera
+c guadagno fotoconduttivo per un lungo tempo di vita
+d ionizzazione da impatto degli elettroni accelerati
+w L’energia in eccesso dell’elettrone accelerato produce una nuova coppia; il processo moltiplica il tasso di generazione.
+@N11.27
+q La struttura tipica di un APD è:
+a n^+–n–p–p^+ con valanga solo nello strato n^+
+b p–i–n con campo molto basso ovunque
+c una struttura metallo–semiconduttore–metallo senza giunzione
+d n^+–p–π–p^+, con valanga nello strato p
+w La valanga avviene nello strato p accanto a n^+, dove il campo è molto alto; la fotogenerazione soprattutto nello strato π quasi intrinseco.
+@N11.28
+q In un APD, con la ionizzazione da impatto un fotone può generare più di un elettrone. Di conseguenza:
+a l’EQE è sempre minore che in un diodo pin
+b l’EQE può superare 1 e la responsività aumenta
+c la corrente al buio sparisce ad alta tensione
+d la responsività è limitata a 0,1 A/W
+w Un APD aumenta la fotocorrente estratta da una data illuminazione.
+@N11.29
+q L’active pixel sensor a 3 transistor usato nei sensori CMOS ha:
+a un condensatore MOS e un registro a scorrimento di carica
+b un APD e un amplificatore condiviso da tutti i pixel
+c un fotodiodo e 3 transistor (reset, buffer, select)
+d un fotoconduttore e un interruttore per riga
+w La tecnologia CMOS usa fotodiodi e transistor.
+@N11.30
+q In un sensore di immagine CCD:
+a la carica è intrappolata in una buca MOS e spostata dagli elettrodi di gate
+b ogni pixel ha un fotodiodo e un amplificatore letti singolarmente
+c la carica è letta in parallelo da tutti i pixel insieme
+d gli elettroni sono raccolti da una giunzione pn senza gate
+w CCD: strutture MOS, non fotodiodi.

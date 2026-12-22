@@ -1,0 +1,244 @@
+@H8.1
+q Un LED monocromatico a 555 nm emette 10 mW. Il suo flusso luminoso è:
+=
+w Φ_v = 683 · V(555) · 0,010 = 6,83 lm.
+@H8.2
+q Perché, a parità di potenza ottica, un LED verde (530 nm) fornisce più lumen di uno blu (450 nm)?
+a il verde ha fotoni più energetici
+b V(530 nm) ≫ V(450 nm)
+c i coni non rispondono al blu
+d K_m dipende dal colore
+w Flusso = K_mΦ_eV: V(530) ≃ 0,86, V(450) ≃ 0,04. I coni rispondono anche al blu; K_m è una costante; semmai sono i fotoni blu a essere più energetici.
+@H8.3
+q Una sorgente isotropa di 100 cd illumina una superficie normale ai raggi a 2 m. L’illuminamento è:
+=
+w E = I/d^2 = 100/4 = 25 lux.
+@H8.4
+q Quale geometria della sfera integratrice è adatta a LED che emettono anche all’indietro?
+a 2π
+b 4π
+c entrambe
+d nessuna
+w La geometria 4π (LED al centro) va bene per ogni LED; la 2π solo per LED senza emissione all’indietro.
+@H8.5
+q Il diagramma u′, v′ è preferito al diagramma x, y perché:
+a è più semplice da calcolare
+b la distanza geometrica è circa proporzionale alla differenza di colore percepita
+c rappresenta anche la luminosità
+d le ellissi di MacAdam sono più grandi
+w Nel diagramma x, y le ellissi di MacAdam (regioni di colori indistinguibili) hanno dimensioni molto diverse; in u′, v′ sono più uniformi.
+@H8.6
+q La CCT di una sorgente è:
+a la temperatura del filamento
+b la temperatura del radiatore di Planck più vicino alla sorgente nel diagramma u, v
+c la temperatura della giunzione
+d il picco dello spettro
+w È la temperatura del corpo nero il cui colore percepito è più simile a quello della sorgente: il punto più vicino del luogo di Planck nel diagramma u, v.
+@H8.7
+q Quale valore di CRI ci si aspetta per un LED bianco a fosforo?
+=
+w I LED a fosforo hanno uno spettro largo ma con lacune (tipicamente nel rosso): CRI 70–90. Il valore 100 è di lampade a incandescenza e D65, 60–80 dei LED RGB.
+@N8.1
+q La curva di sensibilità fotopica dell’occhio V(λ) ha il massimo a:
+a 507 nm
+b 555 nm (verde-giallo)
+c 450 nm (blu)
+d 620 nm (rosso)
+w La curva fotopica definita dalla CIE ha il picco a 555 nm e tende a zero sotto circa 380 nm e sopra circa 780 nm. 507 nm è il picco della curva scotopica.
+@N8.2
+q Quale affermazione su coni e bastoncelli è corretta?
+a i coni sono responsabili della visione notturna
+b esiste un solo tipo di cono, sensibile alla luce verde
+c i bastoncelli sono al centro della retina e i coni nella parte esterna
+d i bastoncelli sono più numerosi e più sensibili dei coni
+w I coni (circa 6 milioni per occhio, tre tipi sensibili a rosso, verde e blu) stanno al centro della retina e danno la visione a colori di giorno; i bastoncelli stanno nella parte esterna, sono più numerosi e più sensibili e mediano la visione notturna, senza informazione di colore.
+@N8.3
+q La visione fotopica, mesopica e scotopica corrisponde, nell’ordine, a luminanze:
+a > 10 cd/m^2, da 0,1 a 10 cd/m^2, < 0,1 cd/m^2
+b < 0,1 cd/m^2, da 0,1 a 10 cd/m^2, > 10 cd/m^2
+c > 1000 cd/m^2, da 100 a 1000 cd/m^2, < 100 cd/m^2
+d nello stesso intervallo: cambia solo la lunghezza d’onda della luce
+w Fotopica = luce diurna, alta luminanza, coni, curva V(λ); scotopica = poca luce, bastoncelli, curva V′(λ) con picco vicino a 507 nm, il colore si perde; mesopica = intermedia.
+@N8.4
+q Nella visione scotopica (livello di luce molto basso):
+a la visione è mediata dai coni, il picco è a 555 nm e i colori si conservano
+b la visione è mediata dai bastoncelli, il picco è a 555 nm e i colori si conservano
+c la visione è mediata dai bastoncelli, il picco è vicino a 507 nm e i colori non si distinguono
+d la visione è mediata dalle cellule gangliari, con sensibilità massima a 650 nm
+w Con poca luce dominano i bastoncelli; la loro curva V′(λ) è spostata a lunghezze d’onda minori (circa 507 nm) rispetto alla fotopica e non porta informazione di colore.
+@N8.5
+q Una sorgente monocromatica a 555 nm emette 20 mW. Il suo flusso luminoso è (K_m = 683 lm/W):
+=
+w Φ_v = K_mΦ_eV(555) = 683 × 0,020 × 1 = 13,66 lm. A 555 nm 1 W corrisponde a 683 lm (massima efficacia).
+@N8.6
+q Un LED blu emette 10 mW a 450 nm, dove V ≃ 0,04. Il suo flusso luminoso è circa:
+=
+w Φ_v = 683 × 0,04 × 0,010 = 0,27 lm: la luce blu (come la rossa), dove V è piccola, contribuisce poco ai lumen anche se porta potenza.
+@N8.7
+q Una sorgente puntiforme isotropa ha intensità luminosa di 10 cd. Il suo flusso luminoso totale è circa:
+=
+w I_v = Φ_v/Ω e una sfera completa sottende 4π ≃ 12,6 sr, quindi Φ_v = 4π · 10 ≃ 126 lm (1 cd isotropa emette 4π ≃ 12,6 lm).
+@N8.8
+q Una candela è l’intensità luminosa di:
+a una sorgente che emette 1 W di una qualsiasi luce visibile in 1 sr
+b una sorgente monocromatica a 555 nm che emette 1/683 W in un angolo solido di 1 sr
+c una sorgente monocromatica a 555 nm che emette 1/683 W in tutte le direzioni
+d una sorgente che dà 1 lm su una superficie di 1 m^2
+w Definizione di candela: 1/683 W a 555 nm per steradiante (cd = lm/sr).
+@N8.9
+q Una sorgente isotropa di 50 cd illumina una superficie perpendicolare ai raggi a 5 m di distanza. L’illuminamento è:
+=
+w E_v = I_v/d^2 = 50/25 = 2 lux.
+@N8.10
+q La distanza fra una sorgente puntiforme e una superficie perpendicolare ai raggi raddoppia. L’illuminamento diventa:
+a la metà
+b il doppio
+c un quarto
+d invariato
+w E_v = I_v/d^2: legge dell’inverso del quadrato.
+@N8.11
+q Quale coppia grandezza–unità è corretta?
+a intensità luminosa – lm/m^2
+b illuminamento – lux = lm/m^2
+c flusso luminoso – cd
+d illuminamento – cd/sr
+w Flusso luminoso Φ_v: lumen; intensità luminosa I_v = dΦ_v/dΩ: cd = lm/sr; illuminamento E_v = dΦ_v/dA: lux = lm/m^2.
+@N8.12
+q Il modo più diffuso per produrre luce bianca con i LED è:
+a un LED UV con un fosforo rosso
+b miscelare un LED rosso e uno infrarosso
+c un LED verde con un fosforo blu
+d un LED blu con un fosforo giallo
+w Il fosforo converte in giallo parte della luce blu; blu + giallo appare bianco. LED blu + fosfori verde e rosso, o LED UV + tre fosfori, rendono meglio i colori ma con maggiori perdite di conversione.
+@N8.13
+q Rispetto a un LED bianco a fosforo, una sorgente bianca RGB ha:
+a un CRI più alto (90–100) perché non c’è il fosforo
+b nessuna possibilità di cambiare colore
+c uno spettro continuo e largo
+d ottima regolazione del colore ma CRI più basso (circa 60–80)
+w Tre bande strette permettono di controllare bene il colore (bianco = R+G+B) ma lasciano lacune nello spettro, quindi il CRI è basso.
+@N8.14
+q Nella conversione a livello di chip (CLC) dei LED ThinGaN:
+a il chip converte direttamente la corrente in luce bianca senza fosforo
+b il fosforo è depositato direttamente sul chip
+c il colore è convertito dalla lente di incapsulamento
+d il chip LED è usato come sensore di colore
+w CLC = fosforo depositato direttamente sul chip ThinGaN, per una conversione più uniforme ed efficiente.
+@N8.15
+q In una misura con sfera integratrice 4π di un LED:
+a il LED è sulla parete della sfera e il rivelatore lo guarda direttamente
+b la parete interna è uno specchio che manda tutta la luce al rivelatore
+c il LED è al centro e uno schermo (baffle) lo nasconde al rivelatore
+d si misura solo l’intensità sull’asse
+w La superficie interna, diffondente e molto riflettente, distribuisce la luce uniformemente; il rivelatore schermato legge un segnale proporzionale a Φ, confrontato con una sorgente campione. La geometria 2π (LED sulla parete) è raccomandata solo per LED senza emissione all’indietro.
+@N8.16
+q Quale valore di tristimolo CIE è proporzionale alla luminanza (flusso luminoso) di una sorgente?
+=
+w ȳ(λ) = V(λ), quindi Y = ∫ȳ S dλ è proporzionale al flusso luminoso.
+@N8.17
+q Una sorgente ha X = 0,3, Y = 0,5, Z = 0,2. Le sue coordinate di cromaticità (x, y) sono:
+a (0,30; 0,20)
+b (0,30; 0,50)
+c (0,60; 1,00)
+d (0,50; 0,20)
+w x = X/(X + Y + Z), y = Y/(X + Y + Z) con X + Y + Z = 1,0; z = 0,2.
+@N8.18
+q Il punto x = y = 1/3 del diagramma CIE 1931 corrisponde a:
+a la sorgente a energia uguale (X = Y = Z), bianca
+b luce monocromatica a 555 nm
+c rosso puro
+d un punto della linea dei porpora
+w Se X = Y = Z allora x = y = z = 1/3: il punto bianco dello spettro a energia uguale (CCT ≃ 5455 K).
+@N8.19
+q Miscelando due sorgenti di colore diverso, la cromaticità della miscela sta:
+a sul bordo curvo del ferro di cavallo, qualunque siano le sorgenti
+b fuori dal segmento, più lontana dal bianco di entrambe le sorgenti
+c sempre in x = y = 1/3, qualunque siano le sorgenti
+d sul segmento che congiunge i due punti di cromaticità
+w La miscela additiva dà punti sul segmento fra le sorgenti; tre sorgenti (R, G, B) danno il triangolo dei colori riproducibili (gamut).
+@N8.20
+q Le ellissi di MacAdam sono:
+a regioni di colori indistinguibili, grandi nel blu e piccole nel verde
+b curve a CCT costante
+c regioni di colori indistinguibili, piccole nel blu e grandi nel verde
+d il bordo della gamut di un display RGB
+w Poiché le ellissi non sono cerchi di dimensione costante, la distanza geometrica in x, y non è proporzionale alla differenza di colore percepita: per questo è stato introdotto il diagramma u′, v′.
+@N8.21
+q Due sorgenti hanno (u′, v′) = (0,20; 0,46) e (0,23; 0,50). La differenza di colore ∆u′v′ è:
+=
+w ∆u′v′ = \r{0,03^2 + 0,04^2} = \r{0,0025} = 0,05.
+@N8.22
+q Con u′ = \f{4x}{−2x + 12y + 3}, la sorgente a energia uguale (x = y = 1/3) ha u′ pari a:
+=
+w u′ = \f{4/3}{−2/3 + 4 + 3} = \f{4/3}{19/3} = \f{4}{19} ≃ 0,21 (e v′ = 9/19 ≃ 0,47).
+@N8.23
+q Quando la temperatura di un corpo nero aumenta:
+a la radianza aumenta e il picco si sposta verso il blu
+b il picco si sposta verso il rosso mentre la radianza aumenta
+c la radianza diminuisce alle lunghezze d’onda lunghe e il picco è fisso
+d lo spettro non cambia, cambia solo la potenza totale
+w Legge di Planck: la radianza cresce su tutto lo spettro e il picco si sposta a lunghezze d’onda minori (Wien). A 3000 K lo spettro visibile è ricco di rosso, a 6000 K è circa piatto.
+@N8.24
+q Il Sole si può approssimare con un corpo nero a circa:
+=
+w T ≃ 5523 K. Fuori dall’atmosfera (AM0) lo spettro è vicino a quello di corpo nero; al livello del mare compaiono le bande di assorbimento di O_3 (UV), O_2, H_2O e CO_2 (IR).
+@N8.25
+q La temperatura di colore correlata (CCT) di una sorgente è:
+a la temperatura del filamento o della giunzione della sorgente
+b la temperatura del radiatore di Planck di colore più simile alla sorgente
+c la temperatura corrispondente alla lunghezza d’onda di picco dello spettro
+d la temperatura dello strato di fosforo del LED
+w È definita per sorgenti bianche vicine al luogo di Planck (intervallo calcolato 950 K–50 000 K). Nel diagramma u, v le isoterme sono perpendicolari al luogo; nel diagramma x, y si incontrano tutte in un punto.
+@N8.26
+q Quale coppia illuminante di riferimento–temperatura di colore è corretta?
+a A ≃ 6500 K (luce diurna); D65 ≃ 2856 K (lampada a incandescenza)
+b E (energia uguale) ≃ 2856 K
+c D65 ≃ 2700 K (bianco caldo)
+d A ≃ 2856 K (lampada a incandescenza); D65 ≃ 6500 K (luce diurna)
+w A = lampada a incandescenza, D50/D55/D65 = luce diurna (D65 ≃ 6500 K), E = energia uguale (≃ 5455 K). Scale tipiche: 2700 K caldo, 4500 K neutro, 6500 K luce diurna.
+@N8.27
+q L’indice di resa cromatica (CRI):
+a confronta la sorgente in prova con un riferimento alla stessa CCT usando otto campioni di colore
+b confronta qualsiasi sorgente con la D65, qualunque siano CCT e spettro
+c usa tre campioni: uno rosso, uno verde e uno blu
+d dipende solo dalla CCT e non dalla forma dello spettro
+w Procedura: misurare lo spettro, calcolare la CCT, scegliere il riferimento (corpo nero o luce diurna) con la stessa CCT, calcolare lo scostamento ∆E_i dei campioni R1–R8, poi R_i = 100 − 4,6∆E_i e R_a = \f{1}{8} Σ R_i.
+@N8.28
+q Sotto una lampada in prova gli otto campioni del CRI hanno uno scostamento medio ∆E = 2,0. Con R_i = 100 − 4,6∆E_i, l’indice generale R_a è circa:
+=
+w R_a = 100 − 4,6 × 2,0 = 90,8 ≃ 91.
+@N8.29
+q Valori tipici di CRI sono:
+a 100 per LED RGB, 70–90 per lampade a incandescenza, 60–80 per LED a fosforo
+b 100 per LED a fosforo, 60–80 per lampade a incandescenza, 70–90 per LED RGB
+c 100 per lampade a incandescenza e D65, 70–90 per LED a fosforo, 60–80 per LED RGB
+d 30 per LED a fosforo e 0 per lampade a incandescenza
+w Uno spettro continuo come corpo nero o luce diurna rende i colori come il riferimento (R_a = 100); i LED a fosforo hanno lacune (70–90); i LED RGB hanno tre bande strette (60–80).
+@N8.30
+q L’indice speciale R9 (rosso saturo):
+a non è uno degli otto campioni di R_a
+b è incluso in R_a come primo campione
+c misura la CCT del LED rosso
+d vale sempre 100 per i LED bianchi
+w R9–R14 (rosso, giallo, verde, blu saturi, carnagione, fogliame) non fanno parte di R_a. R9 è spesso il punto debole dei LED a fosforo.
+@N8.31
+q Rispetto a un prisma, uno spettroradiometro a reticolo di diffrazione ha:
+a uno spettro non lineare con risoluzione dipendente dalla lunghezza d’onda
+b assorbimento nel vetro che riduce l’intervallo spettrale
+c un throughput più basso
+d spettro lineare, risoluzione costante e alto throughput
+w Prisma: la rifrazione dà uno spettro non lineare, una risoluzione che dipende da λ e l’assorbimento del vetro. Reticolo: spettro lineare, risoluzione costante, alto throughput, ampio intervallo (usato negli spettrometri compatti ad array).
+@N8.32
+q Un LED è regolato in PWM portando il duty cycle dal 100 % al 25 %. L’emissione:
+a si sposta a lunghezze d’onda maggiori al diminuire del duty cycle
+b ha una luminosità media minore alla stessa lunghezza d’onda
+c si sposta a CCT minore al diminuire del duty cycle
+d è la stessa, perché l’occhio integra la luce
+w Il duty cycle fissa la luminosità media (0 % spento, 100 % sempre acceso) senza cambiare la lunghezza d’onda: quando è acceso, il LED è sempre pilotato alla stessa corrente.
+@N8.33
+q Le cellule gangliari scoperte nel 2002, coinvolte nel ritmo circadiano, hanno sensibilità massima nel:
+a blu (≃ 480 nm)
+b verde-giallo (555 nm)
+c rosso (620 nm)
+d ultravioletto (380 nm)
+w La luce blu serale sopprime la melatonina e disturba il sonno: per questo l’illuminazione “circadian-friendly” aumenta la stimolazione al mattino e la riduce la sera.

@@ -1,0 +1,291 @@
+@N9.1
+q In un sistema a due livelli, quale processo produce un fotone identico (stessa fase e direzione) a quello incidente?
+a emissione spontanea
+b assorbimento stimolato
+c emissione stimolata
+d ricombinazione non radiativa (SRH)
+w Un fotone di energia hν = E_2 − E_1 stimola l’elettrone a cadere da E_2 a E_1 emettendo un secondo fotone coerente (stessa fase e direzione): è l’amplificazione della luce. L’emissione spontanea ha direzione e fase casuali (LED).
+@N9.2
+q Quale abbinamento processo–dispositivo è corretto?
+a emissione spontanea – laser; emissione stimolata – LED; assorbimento stimolato – fotorivelatore
+b emissione spontanea – LED; emissione stimolata – laser; assorbimento stimolato – fotorivelatore e cella solare
+c assorbimento stimolato – LED; emissione spontanea – cella solare
+d emissione stimolata – fotorivelatore; assorbimento stimolato – laser
+w I tre processi coesistono in un materiale; il dispositivo dipende da quale domina.
+@N9.3
+q Il tasso di emissione spontanea dal livello 2 al livello 1 con N_2 elettroni nel livello 2 è:
+a =
+b =
+c =
+d R_{sp} = N_2A_{21}, con A_{21} = 1/τ_{21}
+w L’emissione spontanea non dipende dalla densità di radiazione ρ(ν); i tassi stimolati sì: R_{st,2→1} = N_2B_{21}ρ, R_{st,1→2} = N_1B_{12}ρ.
+@N9.4
+q Imponendo l’equilibrio termico e la statistica di Boltzmann ai tre processi si ottiene:
+a A_{21}/B_{21} = 8πhν/c e B_{12} = 2B_{21}
+b A_{21} = B_{21} e g_1 = g_2 sempre
+c A_{21}/B_{21} = c^3/8πhν^3 e B_{12} = 0
+d A_{21}/B_{21} = 8πhν^3/c^3 e g_1B_{12} = g_2B_{21}
+w Da N_1B_{12}ρ = N_2B_{21}ρ + N_2A_{21} e N_1/N_2 = (g_1/g_2)e^{hν/kT}, confrontando con la legge di Planck ρ(ν) = \f{8πhν^3}{c^3} \f{1}{e^{hν/kT} − 1}.
+@N9.5
+q Poiché A_{21}/B_{21} ∝ ν^3, ottenere l’effetto laser a una lunghezza d’onda più corta è:
+a più facile, perché l’emissione stimolata è proporzionale a ν^3
+b più difficile, perché l’emissione spontanea diventa più importante
+c identico, il rapporto non dipende dalla lunghezza d’onda
+d impossibile nei semiconduttori, perché il gap è troppo grande
+w R_{st}/R_{sp} = c^3ρ(ν)/(8πhν^3) diminuisce con ν: dimezzando la lunghezza d’onda A_{21}/B_{21} aumenta di 8 volte, quindi serve più pompaggio.
+@N9.6
+q Per g_1 = g_2, il rapporto fra i tassi di emissione stimolata e spontanea, R_{st,2→1}/R_{sp,2→1}, è:
+=
+w R_{st}/R_{sp} = B_{21}ρ/A_{21} = \f{c^3}{8πhν^3} ρ. L’altro rapporto, R_{st,2→1}/R_{st,1→2} = N_2/N_1, confronta emissione e assorbimento.
+@N9.7
+q Per amplificare la luce il rapporto R_{st,2→1}/R_{st,1→2} deve essere maggiore di 1, cioè serve:
+a inversione di popolazione, N_2 > N_1
+b equilibrio termico, N_2 = N_1
+c N_2 < N_1, con assorbimento dominante
+d g_2 < g_1 a qualsiasi temperatura
+w Con N_2 < N_1 (caso normale) prevale l’assorbimento; con N_2 > N_1 prevale l’emissione stimolata e il mezzo amplifica (Light Amplification by Stimulated Emission of Radiation).
+@N9.8
+q All’equilibrio termico (statistica di Boltzmann, g_1 = g_2) la popolazione del livello superiore E_2 > E_1 è:
+a uguale a quella inferiore
+b sempre minore di quella inferiore: N_2/N_1 = e^{−hν/kT} < 1
+c maggiore di quella inferiore ad alta temperatura
+d maggiore di quella inferiore se il livello è degenere
+w L’inversione non si ottiene mai all’equilibrio termico: serve il pompaggio (in un laser a semiconduttore, l’iniezione di corrente).
+@N9.9
+q In un semiconduttore le transizioni ottiche non avvengono fra due livelli netti perché:
+a ci sono bande, con densità congiunta degli stati e tempi di vita finiti
+b gli elettroni non possono fare emissione stimolata
+c in un semiconduttore i fotoni non hanno un’energia definita
+d il livello di Fermi è sempre a metà del gap
+w dN_2 = F_2(1 − F_1)ρ_J(E_{21})dE_{21}, dN_1 = F_1(1 − F_2)ρ_J(E_{21})dE_{21}; i tassi sono pesati con la forma di riga g(hν − E_{21}).
+@N9.10
+q Una transizione con tempo di vita τ più lungo ha una forma di riga g:
+a più larga, perché il fotone ha più tempo per essere assorbito
+b invariata, la forma di riga dipende solo dalla temperatura
+c spostata a energie maggiori
+d più stretta, perché per Heisenberg ∆E τ ≳ ℏ
+w τ ↑ ⇒ ∆E_{21} ↓ (g stretta); τ ↓ ⇒ g larga. FWHM = ∆E_{21}.
+@N9.11
+q L’allargamento Doppler è:
+a omogeneo e dovuto agli urti con i fononi
+b indipendente dalla temperatura e dovuto al principio di Heisenberg
+c disomogeneo: tipico dei laser a gas, con atomi in movimento
+d tipico dei laser a semiconduttore e dovuto agli specchi
+w Doppler: disomogeneo, laser a gas. Collisionale: omogeneo (ogni atomo subisce la stessa vibrazione, la fase dell’onda cambia durante l’emissione). Smorzamento naturale: indipendente dalla temperatura (Heisenberg).
+@N9.12
+q Quale meccanismo di allargamento non dipende dalla temperatura?
+a allargamento Doppler
+b allargamento collisionale (fononi)
+c smorzamento naturale (Heisenberg)
+d dipendono tutti e tre dalla temperatura
+w Il Doppler dipende dalla velocità termica degli atomi, il collisionale dal numero di fononi; lo smorzamento naturale viene dal tempo di vita finito ∆t di ogni transizione.
+@N9.13
+q L’allargamento collisionale è omogeneo perché:
+a ogni atomo ha una velocità diversa
+b ogni atomo ha un tempo di vita diverso
+c gli specchi agiscono allo stesso modo su tutti i modi
+d i fononi si estendono su tutto il cristallo
+w L’allargamento omogeneo colpisce tutti gli atomi allo stesso modo; quello disomogeneo (Doppler) colpisce atomi diversi in modo diverso.
+@N9.14
+q I modi risonanti di una cavità Fabry–Pérot di lunghezza L e indice n hanno lunghezze d’onda:
+a λ_m = 2nL/m, con m intero
+=
+w L’interferenza costruttiva richiede L = mλ/2n: nella cavità sta un numero intero di mezze lunghezze d’onda (nel mezzo).
+@N9.15
+q Una cavità Fabry–Pérot ha n = 3,6 e L = 250 µm. Il numero m del modo a λ = 900 nm e la spaziatura fra modi adiacenti ∆λ ≃ λ^2/2nL sono:
+=
+w 2nL = 2 · 3,6 · 250 µm = 1800 µm = 1,8 × 10^6 nm, quindi m = 2nL/λ = 2000 e ∆λ = λ_m/m = λ^2/2nL = 8,1 × 10^5/1,8 × 10^6 = 0,45 nm.
+@N9.16
+q Un laser deve emettere su un solo modo per comunicazioni in fibra ottica. La cavità va progettata con:
+a una cavità molto lunga, per aumentare il numero di modi
+b modi ben separati, cioè una cavità corta
+c specchi con R = 0
+d una curva di guadagno più larga possibile
+w La spaziatura ∆λ = λ^2/2nL cresce quando L diminuisce. Un laser da taglio invece richiede energia elevata e sfrutta molti modi.
+@N9.17
+q Il coefficiente di perdita totale α della cavità laser comprende:
+a solo la trasmissione utile attraverso i due specchi
+b solo l’assorbimento da portatori liberi negli strati di cladding
+c la trasmissione attraverso gli specchi e l’emissione spontanea
+d assorbimento interno e scattering, ma non la trasmissione degli specchi
+w La luce trasmessa dagli specchi è contata a parte dal termine \f{1}{2L} ln\f{1}{R_1R_2} nella condizione di soglia.
+@N9.18
+q L’intensità nella cavità varia come I(x) = I_0e^{(g−α)x}. Se g < α:
+a la luce è attenuata: non c’è amplificazione
+b la luce è amplificata, ma solo agli specchi
+c il laser lavora in soglia
+d la luce è amplificata dall’assorbimento
+w Per amplificare serve g > α (e, su un giro completo, G = R_1R_2e^{(g−α)2L} > 1).
+@N9.19
+q Il coefficiente di guadagno ottico, per B_{12} = B_{21}, è:
+=
+w Da dN_{ph}/dt = (N_2 − N_1)B_{21}ρ con ρ = hν_0N_{ph}/∆ν e g = \f{1}{N_{ph}} \f{dN_{ph}}{dx} = \f{n}{c} \f{1}{N_{ph}} \f{dN_{ph}}{dt}. Il guadagno è proporzionale all’inversione e inversamente proporzionale alla larghezza di riga.
+@N9.20
+q A inversione N_2 − N_1 fissata, restringendo la forma di riga (∆ν minore) il guadagno di picco:
+a diminuisce
+b è invariato
+c aumenta
+d diventa negativo
+w g ∝ 1/∆ν: la stessa inversione concentrata in una riga più stretta dà un picco più alto.
+@N9.21
+q Il guadagno di soglia di un laser Fabry–Pérot con riflettività degli specchi R_1, R_2 e lunghezza L è:
+=
+w Il guadagno di giro G = R_1R_2e^{(g−α)2L} = 1 dà g_{th} = α + \f{1}{2L} ln\f{1}{R_1R_2}: perdite interne più perdite degli specchi.
+@N9.22
+q Una cavità di lunghezza L = 1 mm ha R_1R_2 = e^{−2} e α = 5 cm^{−1}. Il guadagno di soglia è:
+=
+w \f{1}{2L} ln\f{1}{R_1R_2} = \f{2}{2 · 0,1 cm} = 10 cm^{−1}; g_{th} = 5 + 10 = 15 cm^{−1}.
+@N9.23
+q A parità di α, dimezzare la lunghezza della cavità rende il guadagno di soglia:
+a minore, perché ci sono meno perdite
+b maggiore, perché il termine di perdita degli specchi raddoppia
+c invariato, perché le perdite interne sono le stesse
+d uguale a zero, perché la cavità diventa senza perdite
+w Una cavità più corta ha meno lunghezza di guadagno per giro, quindi la trasmissione degli specchi pesa di più in proporzione.
+@N9.24
+q Un laser ha R_1 = 1 e R_2 = 0,8; L = 1 mm. Si usa un nuovo specchio R_2 = 0,3, a parità di α. Il guadagno di soglia:
+a aumenta, perché il termine degli specchi passa da 1,1 cm^{−1} a 6 cm^{−1}
+b diminuisce, perché esce più luce dalla cavità
+c non cambia, perché l’alto riflettore R_1 = 1 è fisso
+d diventa uguale ad α, perché gli specchi sono senza perdite
+w ln(1/0,8) = 0,22, ln(1/0,3) = 1,2; dividendo per 2L = 0,2 cm si ha 1,1 cm^{−1} e 6 cm^{−1}. Uno specchio d’uscita con R bassa dà più potenza in uscita ma richiede g_{th} (e I_{th}) più alti.
+@N9.25
+q Per correnti sopra soglia, in un diodo laser:
+a n e g continuano ad aumentare linearmente con la corrente
+b n va a zero, perché tutti gli elettroni ricombinano spontaneamente
+c n e g sono bloccati ai loro valori di soglia
+d il guadagno supera le perdite di un fattore proporzionale a I − I_{TH}
+w I < I_{TH}: n < n_{th}, nessuna amplificazione (“modo LED”). I > I_{TH}: n = n_{th}, g = g_{th}; n e g all’inizio salgono oltre, ma la densità di fotoni crescente aumenta l’emissione stimolata, che li riporta alla soglia (come un oscillatore elettronico).
+@N9.26
+q Poiché sopra soglia n = n_{th} e i quasi-livelli di Fermi sono fissati, la curva I–V ideale di un diodo laser sopra soglia sarebbe:
+a esponenziale con fattore di idealità 2
+b verticale, con la tensione bloccata
+c lineare con pendenza data dal guadagno differenziale
+d piatta, con corrente nulla
+w V ≃ (E_{Fn} − E_{Fp})/q è fissata da n = n_{th}; la resistenza di contatti e strati rende la I–V reale non verticale.
+@N9.27
+q Sotto la corrente di soglia l’emissione di un diodo laser è:
+a coerente e a modo singolo, come una riga laser
+b nulla, perché non c’è ancora inversione
+c stimolata e più stretta che sopra soglia
+d soprattutto spontanea, larga, come un LED
+w “Modo LED” per g < g_{th}; sopra soglia la lunghezza d’onda è selezionata dai modi della cavità λ_m = 2nL/m e lo spettro si restringe.
+@N9.28
+q Il fattore di confinamento è definito come Γ = V/V_P, dove:
+a V è il volume della cavità e V_P quello della regione attiva
+b V è il volume degli specchi e V_P il volume della cavità
+c V è il volume del substrato e V_P quello della regione attiva
+d V è il volume della regione attiva e V_P quello del modo fotonico
+w V_P > V (i fotoni si propagano anche dove non c’è guadagno), quindi Γ < 1; Γ → 1 in una doppia eterostruttura con strato attivo largo.
+@N9.29
+q Perché nei laser a buche quantiche si usa la Separate Confinement Heterostructure (SCH)?
+a per aumentare la resistenza serie del contatto p
+b le buche sono troppo sottili per confinare da sole la luce
+c per eliminare gli specchi Fabry–Pérot
+d per rendere l’emissione incoerente e a banda larga
+w Un laser richiede sia confinamento elettrico (portatori nelle buche) sia confinamento ottico (fotoni nella guida d’onda).
+@N9.30
+q In un laser a omogiunzione la corrente di soglia è molto alta perché:
+a il gap è troppo grande per permettere la ricombinazione
+b il salto di indice di rifrazione è ∆n ≃ 5 %, con troppo confinamento
+c il salto di indice di rifrazione è troppo piccolo (∆n ≃ 0,5 %)
+d la giunzione è troppo sottile per essere pompata dalla corrente
+w L’inversione esiste solo su una distanza dell’ordine della lunghezza di diffusione e la luce sfugge all’esterno.
+@N9.31
+q Una doppia eterostruttura AlGaAs/GaAs/AlGaAs migliora il laser perché:
+a n_{GaAs} > n_{AlGaAs} ed E_{g,GaAs} < E_{g,AlGaAs}
+b n_{GaAs} < n_{AlGaAs}, così la luce è espulsa dalla regione attiva
+c E_{g,GaAs} > E_{g,AlGaAs}, così i portatori stanno negli strati di cladding
+d elimina la necessità dell’inversione di popolazione
+w Una regione attiva più sottile e un Γ maggiore danno una I_{TH} ∝ d molto più bassa.
+@N9.32
+q Quale affermazione sui laser gain-guided e index-guided è corretta?
+a i laser index-guided usano un contatto a striscia e nessuna guida d’onda
+b i laser index-guided confinano la luce con salti laterali di indice
+c i laser gain-guided confinano la luce con discontinuità laterali dell’indice di rifrazione
+d i due tipi differiscono solo per il tipo di substrato
+w Nei laser index-guided il confinamento ottico laterale si ottiene introducendo discontinuità laterali dell’indice di rifrazione. Nei gain-guided il guadagno è alto solo dove J è alta (contatto a striscia).
+@N9.33
+q La corrente di soglia di un diodo laser è, nell’approssimazione a tratti, I_{TH} ≃ q \f{n_{th}}{τ_{sp}} dLW. Per ridurla conviene:
+a ridurre il volume attivo e la temperatura
+b aumentare il volume attivo e la temperatura
+c aumentare d e diminuire τ_{sp}
+d aumentare W e L
+w dLW piccolo e T bassa (n_{th} minore e meno fenomeni non radiativi).
+@N9.34
+q Un laser ha n_{th} = 10^{18} cm^{−3}, τ_{sp} = 1 ns e volume attivo dLW = 10^{−10} cm^3. La corrente di soglia è circa:
+=
+w I_{TH} = q n_{th}V/τ_{sp} = 1,6 × 10^{−19} · 10^{18} · 10^{−10}/10^{−9} = 1,6 × 10^{−2} A.
+@N9.35
+q Sopra soglia la densità di fotoni è proporzionale a:
+a J, con N_{ph} = τ_{ph}J/(qd)
+=
+w A regime le perdite di fotoni N_{ph}/τ_{ph} uguagliano il tasso di emissione stimolata CN_{ph}n_{th}, con Cn_{th} = 1/τ_{ph}; la corrente in più J − J_{TH} diventa fotoni.
+@N9.36
+q Nell’espressione P_{OPT} = \f{hc^2τ_{ph}W(1 − R)}{2qnλ} (J − J_{TH}) il fattore 1/2 viene da:
+a l’efficienza dei contatti elettrici, pari al 50 %
+b un fattore di confinamento Γ = 1/2 della regione attiva
+c in media solo metà dei fotoni va verso lo specchio d’uscita
+d il fatto che solo metà degli elettroni ricombina
+w Poi l’energia per fotone è hc/λ ed esce la frazione (1 − R).
+@N9.37
+q Aumentando la temperatura, un diodo laser mostra:
+a I_{TH} minore e potenza in uscita maggiore a corrente fissa
+b I_{TH} maggiore e potenza in uscita maggiore a corrente fissa
+c la stessa I_{TH} e lunghezza d’onda più corta
+d I_{TH} maggiore e potenza in uscita minore a corrente fissa
+w Con la temperatura aumentano diffusione dei portatori, ricombinazione SRH e fuga. T_0 è la temperatura caratteristica: T_0 più grande significa laser più stabile.
+@N9.38
+q Un laser ha I_{TH} = 10 mA a 300 K e T_0 = 50 K. A 350 K la corrente di soglia è circa (e ≃ 2,7):
+=
+w I_{TH} = 10 e^{50/50} = 27 mA.
+@N9.39
+q Due laser hanno la stessa I_{TH}(300 K), con T_0 = 50 K e T_0 = 150 K. Ad alta temperatura quello con T_0 maggiore:
+a ha la corrente di soglia più alta
+b ha la corrente di soglia più bassa
+c ha la stessa corrente di soglia
+d smette di emettere a temperatura ambiente
+w e^{(T−300)/T_0} è più piccolo per T_0 più grande.
+@N9.40
+q Quando la temperatura di un diodo laser aumenta, la lunghezza d’onda di picco λ_0:
+a diminuisce con continuità
+b aumenta, con salti discontinui (mode hopping)
+c aumenta con continuità, esattamente come in un LED
+d non cambia perché è fissata dalla cavità
+w Un laser a modo singolo in λ_m vede la curva di guadagno spostarsi verso lunghezze d’onda maggiori con T; a un certo punto un altro modo diventa il più amplificato (mode hop).
+@N9.41
+q La banda della modulazione diretta di un diodo laser con τ_{st} = 0,5 ns, con t_r ≃ 2,2τ e BW = 0,35/t_r, è circa:
+=
+w t_r = 2,2 · 0,5 = 1,1 ns, BW = 0,35/1,1 ns ≃ 320 MHz. Per τ_{st} = 1 ns la dispensa dà 159 MHz; per τ_{sp} = 10 ns, 15,9 MHz (LED).
+@N9.42
+q Un diodo laser risponde molto più rapidamente di un LED perché:
+a l’emissione stimolata è più veloce di quella spontanea
+b il laser ha un indice di rifrazione più alto del LED
+c il laser lavora sempre a corrente più bassa del LED
+d la struttura laser non ha capacità di giunzione
+w Il decadimento dei portatori è esponenziale e il tempo di salita t_r ≃ 2,2τ determina la banda.
+@N9.43
+q I problemi principali della modulazione diretta di un diodo laser sono:
+a una banda maggiore di 100 GHz
+b la necessità di un cristallo esterno
+c banda limitata e deriva in frequenza del laser
+d l’impossibilità di spegnere il laser
+w La modulazione esterna tiene il laser a regime e modula il fascio con un modulatore esterno (banda fino a circa 10 GHz).
+@N9.44
+q Il tempo di vita del fotone nella cavità è:
+a =
+b τ_{ph} = \f{n}{c α}, senza le perdite degli specchi
+c τ_{ph} = \f{n}{c α_{TOT}}, con α_{TOT} = α + \f{1}{2L} ln\f{1}{R_1R_2}
+d τ_{ph} = \f{2L}{c} sempre
+w La perdita in un giro è R_1R_2e^{−2αL} = e^{−2α_{TOT}L}; con x = ct/n, e^{−α_{TOT}x} = e^{−t/τ_{ph}}.
+@N9.45
+q Un laser ha n = 3 e α_{TOT} = 100 cm^{−1}. Il tempo di vita del fotone è (c = 3 × 10^8 m/s):
+=
+w α_{TOT} = 1 × 10^4 m^{−1}; τ_{ph} = 3/(3 × 10^8 · 10^4) = 1 × 10^{−12} s.
+@N9.46
+q Le oscillazioni di rilassamento di un laser sono:
+a oscillazioni della lunghezza della cavità causate dal riscaldamento del chip
+b oscillazioni della riflettività degli specchi con la corrente
+c l’alternarsi del modo attivo nel mode hopping
+d oscillazioni smorzate delle densità di portatori e fotoni dopo l’accensione
+w All’accensione n(t) cresce fino a n_{th}, il primo lampo di emissione stimolata porta n sotto n_{th}, la soglia viene raggiunta di nuovo e il processo si ripete con ampiezza decrescente.

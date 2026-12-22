@@ -1,0 +1,327 @@
+@N10.1
+q Quale delle seguenti associazioni fra strategia di isolamento del gate e dispositivo è corretta?
+a barriera Schottky – JFET; giunzione pn in inversa – MESFET; ossido – MOSFET
+b giunzione pn in inversa – JFET; barriera Schottky – MESFET; ossido – MOSFET
+c giunzione pn in inversa – MESFET; barriera Schottky – JFET; ossido – HFET
+d ossido – HFET; eterogiunzione – JFET; barriera Schottky – MOSFET
+w In tutti i FET un potenziale di gate controlla la conducibilità del canale fra source e drain; il gate va isolato dal canale: ossido (MOSFET), barriera Schottky (MESFET), giunzione pn in inversa (JFET) o eterogiunzione (HFET).
+@N10.2
+q In un MESFET la tensione di gate controlla la corrente di drain:
+a cambiando la profondità della regione di carica spaziale sotto il gate
+b iniettando portatori minoritari nel canale dal gate
+c cambiando lo spessore dell’ossido di gate
+d cambiando il drogaggio dello strato di canale
+w La parte svuotata W(x) dello spessore h del canale non conduce, quindi lo spessore conduttivo è h − W(x).
+@N10.3
+q Rispetto a un MESFET, un JFET ha:
+a una corrente di gate maggiore del MESFET
+b nessuna regione svuotata sotto il gate
+c una corrente di gate molto minore del MESFET
+d un gate isolato da un ossido
+w Anche la corrente di gate del MESFET è comunque abbastanza bassa per molte applicazioni.
+@N10.4
+q Perché per un MESFET si usa un substrato semi-isolante (per esempio SiC)?
+a per aumentare la conduttanza del canale e la mobilità
+b per evitare perdite dal canale verso il substrato
+c per creare la barriera Schottky del gate
+d per aumentare la mobilità degli elettroni nel canale
+w Il substrato deve avere alta resistività, così la corrente di drain scorre solo nel canale.
+@N10.5
+q Nella regione lineare (ohmica) di un MESFET, per V_{DS} piccola:
+a la corrente è indipendente da V_{DS}
+b il canale è in pinch-off dal lato drain
+c la corrente satura a g_0V_P/3 per qualsiasi V_{GS}
+d il dispositivo si comporta come un resistore controllato da V_{GS}
+w Saturazione (V_{DS} > V_{DS,SAT}) significa pinch-off al lato drain del canale; in saturazione I_D è quasi indipendente da V_{DS}.
+@N10.6
+q Il modello I_D(V_{DS}) del MESFET si ricava assumendo:
+a velocità saturata ovunque e trasporto balistico
+b una larghezza di svuotamento uniforme lungo tutto il canale
+c campo gate–canale trascurabile e problema bidimensionale
+d v = µE con mobilità costante e problema unidimensionale (canale graduale)
+w I_D = qN_DZ(h − W(x))µ_n dV/dx con W(x) = \r{2ε(V(x) − V_{GS} + V_{bi})/qN_D}; I_D è costante lungo il canale, quindi si integra da 0 a L.
+@N10.7
+q La tensione di pinch-off di un MESFET con drogaggio N_D e spessore del canale h è:
+=
+w È la tensione che rende la larghezza di svuotamento W = h (canale completamente svuotato): h = \r{2εV_P/qN_D}.
+@N10.8
+q La tensione di drain di saturazione di un MESFET è:
+a =
+b V_{DS,SAT} = V_P qualunque sia V_{GS}
+c =
+d =
+w Condizione di pinch-off in x = L: W(L) = h, cioè V_{DS,SAT} − V_{GS} + V_{bi} = V_P. Una V_{GS} più negativa dà una V_{DS,SAT} più piccola.
+@N10.9
+q La conduttanza del canale completamente aperto è:
+=
+w È la conduttanza G = σA/L del canale neutro di sezione Zh e lunghezza L.
+@N10.10
+q Un MESFET ha g_0 = 10 mS, V_P = 3 V e, a V_{GS} = V_{bi} (svuotamento trascurabile), è in saturazione. La corrente di saturazione, usando I_{DS}^{SAT} = g_0 [\f{V_P}{3} − (V_{bi} − V_{GS}) + \f{2(V_{bi} − V_{GS})^{3/2}}{3V_P^{1/2}}], è:
+=
+w V_{bi} − V_{GS} = 0 ⇒ I_{DS}^{SAT} = g_0V_P/3 = 10 mS · 1 V = 10 mA, con V_{DS,SAT} = V_P = 3 V.
+@N10.11
+q Con la stessa espressione di I_{DS}^{SAT}, la corrente di saturazione è nulla quando:
+a V_{bi} − V_{GS} = V_P, il canale è completamente svuotato già a tensione di drain nulla
+b =
+c V_{GS} = 0 sempre
+d V_{bi} − V_{GS} = 0 e V_{DS} = 0
+w g_0 [V_P/3 − V_P + 2V_P/3] = 0: il canale è chiuso su tutta la lunghezza.
+@N10.12
+q La transconduttanza g_m = ∂I_D/∂V_{GS}|_{V_{DS}} di un MESFET aumenta quando:
+a la lunghezza L del canale aumenta e la mobilità diminuisce
+b la mobilità µ_n diminuisce e il drogaggio si riduce
+c il drogaggio del canale è ridotto a zero
+d la lunghezza L diminuisce o la mobilità aumenta
+w g_m cresce con g_0 = qN_Dµ_nZh/L: un canale più corto o una mobilità più alta la aumentano.
+@N10.13
+q A causa delle resistenze parassite di source R_{sc}, R_s la transconduttanza estrinseca è:
+a g_m′ = g_m [1 + (R_{sc} + R_s)g_m], maggiore di g_m
+b =
+c g_m′ = \f{g_m}{1 + (R_{sc} + R_s)g_m}, minore di g_m
+d =
+w Parte di V_{GS} cade sulla resistenza serie, riducendo il controllo effettivo del gate. Esempio: g_m = 100 mS, R_{sc} + R_s = 5 Ω: g_m′ = 100/1,5 = 67 mS.
+@N10.14
+q In saturazione la transconduttanza del MESFET è g_{m,sat} = g_0 [1 − \r{(V_{bi} − V_{GS})/V_P}]. È quindi:
+a massima al pinch-off, dove il canale si chiude
+b indipendente da V_{GS} in saturazione
+c massima a V_{GS} = V_{bi}, nulla al pinch-off
+d negativa per V_{GS} > V_{bi} e positiva altrimenti
+w È la derivata di I_{DS}^{SAT} rispetto a V_{GS}: vale g_0 a V_{GS} = V_{bi} e 0 quando V_{bi} − V_{GS} = V_P.
+@N10.15
+q La frequenza a guadagno di corrente unitario di un FET è:
+a =
+b f_T = t_{tr}/2π, con t_{tr} ritardo di gate
+c =
+d f_T = 1/(2πt_{tr}), con t_{tr} = L/v_s
+w Canali più corti danno f_T più alta.
+@N10.16
+q Un FET ha L = 0,2 µm e gli elettroni viaggiano alla velocità di saturazione v_s = 1 × 10^7 cm/s. La sua f_T è circa:
+=
+w t_{tr} = L/v_s = 2 × 10^{−5} cm/1 × 10^7 cm/s = 2 ps; f_T = 1/(2π · 2 ps) ≃ 80 GHz.
+@N10.17
+q La figura di merito di Johnson è JFoM = f_T · V_{DS,max} = \f{v_sE_{crit}}{2π}. È quindi:
+a proporzionale alla lunghezza L del canale
+b indipendente dalla geometria, con un trade-off fra frequenza e potenza
+c inversamente proporzionale alla velocità di saturazione v_s
+d indipendente dal materiale e dipendente solo dalla geometria
+w f_T = v_s/2πL e V_{DS,max} = E_{crit}L, quindi L si semplifica: a parità di JFoM, f_T più alta significa V_{max} più bassa.
+@N10.18
+q Il dispositivo A ha f_T = 100 GHz e V_{max} = 10 V; il dispositivo B ha la stessa JFoM e V_{max} = 50 V. La frequenza di taglio di B è:
+=
+w f_T · V_{max} = 1000 GHz V, quindi f_{T,B} = 1000/50 = 20 GHz.
+@N10.19
+q A basso campo la velocità di deriva è v = µE con µ = qτ_{sc}/m^∗, dove τ_{sc} è:
+a il tempo di vita dei portatori minoritari
+b il tempo di transito nel canale
+c il tempo di vita del fotone
+d il tempo medio fra due eventi di scattering
+w Dopo ogni urto l’elettrone perde l’energia in eccesso (gas di elettroni in equilibrio termico); µ ↑ quando τ_{sc} ↑.
+@N10.20
+q Quando la temperatura di un semiconduttore aumenta (basso campo), la mobilità degli elettroni:
+a diminuisce, perché aumenta lo scattering da fononi
+b aumenta, perché gli elettroni hanno più energia
+c non cambia, perché la mobilità dipende solo dal drogaggio
+d aumenta, perché il drogaggio è ionizzato
+w T ↑ ⇒ scattering ↑ ⇒ τ_{sc} ↓ ⇒ µ ↓.
+@N10.21
+q Aumentando il drogaggio di un semiconduttore, la mobilità degli elettroni:
+a aumenta perché ci sono più elettroni
+b non cambia
+c diminuisce per lo scattering da impurità ionizzate
+d aumenta perché lo scattering da fononi è schermato
+w Il tasso totale è la somma 1/τ_{sc} = 1/τ_{sc,imp} + 1/τ_{sc,latt}; il termine delle impurità cresce con N_D (regola di Matthiessen).
+@N10.22
+q Due meccanismi di scattering hanno τ_{imp} = 0,2 ps e τ_{latt} = 0,3 ps. Il tempo di scattering totale è:
+=
+w 1/τ = 1/0,2 + 1/0,3 = 5 + 3,33 = 8,33 ps^{−1} ⇒ τ = 0,12 ps: sempre minore del più breve.
+@N10.23
+q A campo elettrico molto alto la mobilità (e la velocità) degli elettroni nel silicio:
+a la mobilità cala e la velocità satura, per il maggiore scattering
+b cresce linearmente con il campo perché i portatori sono più veloci
+c ha un picco pronunciato e poi diminuisce, come nel GaAs
+d diventa infinita perché il tempo di scattering si annulla
+w Energia ↑ ⇒ scattering ↑ ⇒ τ_{sc} ↓ ⇒ µ ↓: la velocità satura a v_s.
+@N10.24
+q La curva velocità–campo del GaAs mostra un picco seguito da una diminuzione perché:
+a le impurità sono ionizzate dall’alto campo
+b gli elettroni ricombinano con le lacune nel canale
+c l’energia dei fononi è troppo bassa per deviare gli elettroni
+d gli elettroni saltano in una valle più alta (effetto Gunn)
+w La mobilità differenziale negativa è sfruttata nei diodi Gunn. Il silicio non mostra il picco.
+@N10.25
+q Nei dispositivi ultra-scalati (sub-µm):
+a la mobilità è sempre maggiore che nel bulk e descrive il trasporto
+b gli elettroni possono viaggiare senza scattering (trasporto balistico)
+c gli elettroni raggiungono sempre l’equilibrio termico con il reticolo
+d la velocità di deriva è sempre v = µE con la mobilità del bulk
+w La mobilità è legata allo scattering, che nel trasporto balistico è assente.
+@N10.26
+q Quale affermazione sullo scattering da fononi è corretta?
+a i fononi sono quanti di vibrazione reticolare, con energia ℏω
+b i fononi sono particelle localizzate con scattering trascurabile
+c nei cristalli con due atomi esistono solo fononi ottici
+d i fononi possono essere emessi da un elettrone di qualsiasi energia
+w Le perturbazioni di potenziale degli atomi che vibrano deviano gli elettroni. I fononi non sono localizzati: energia ℏω ben definita significa quantità di moto ben definita, quindi per Heisenberg posizione indefinita.
+@N10.27
+q Lo scattering da lega è dovuto a:
+a i droganti ionizzati circondati da portatori liberi
+b le vibrazioni degli atomi del reticolo
+c la disposizione casuale degli atomi nel reticolo
+d gli urti reciproci fra elettroni
+w Scattering da impurità ionizzate, invece: droganti (N_D ↑ ⇒ scattering ↑) circondati da una nuvola di portatori liberi che li scherma parzialmente.
+@N10.28
+q Quale dei seguenti è un vantaggio dei semiconduttori a gap largo?
+a campo critico basso e alta mobilità a drogaggio elevato
+b campo critico alto e funzionamento ad alta temperatura
+c drogaggio facile sia n sia p con livelli superficiali
+d bassa tensione di breakdown ad alta temperatura
+w Lo svantaggio: poiché J ∝ nqµE, una corrente alta richiede n alta, cioè drogaggio pesante, che abbassa µ; inoltre ∆E_d e ∆E_a non possono essere entrambe piccole (es. donori superficiali ma accettori profondi: poche lacune).
+@N10.29
+q Quale soluzione si propone nei WBG per avere alta densità di portatori senza drogare il canale?
+a usare canali drogati molto spessi per aumentare i portatori
+b aumentare la temperatura per ionizzare i droganti
+c usare solo canali p con accettori profondi
+d usare il drogaggio di modulazione (MODFET) o eterostrutture polari
+w Drogare il canale abbassa la mobilità, e nei WBG donori e accettori non possono essere entrambi superficiali. In MODFET e polar FET i portatori arrivano in un canale non drogato.
+@N10.30
+q In un MODFET (modulation-doped FET) il canale è:
+a molto drogato per massimizzare la densità di portatori
+b fatto del materiale a gap largo, come lo strato donore
+c lo stesso strato dei donori, drogato allo stesso livello
+d non drogato e separato dallo strato donore da uno spacer
+w Gli elettroni dello strato donore cadono nel materiale a gap minore (GaAs) formando una buca triangolare con un 2-DEG; le impurità ionizzate sono lontane dagli elettroni, quindi lo scattering da impurità è soppresso.
+@N10.31
+q Il ruolo dello spacer di AlGaAs non drogato in un MODFET è:
+a aumentare il drogaggio della regione del 2-DEG
+b separare i donori ionizzati dal 2-DEG
+c annullare la curvatura delle bande all’interfaccia
+d formare il gate Schottky in cima alla struttura
+w Distanza fisica fra donori ionizzati ed elettroni = meno scattering da impurità, quindi alta mobilità nel 2-DEG.
+@N10.32
+q Quale è un vantaggio dell’HFET/MODFET rispetto a un FET a canale drogato?
+a una mobilità minore, che riduce le perdite
+b una regione attiva più spessa del FET a canale drogato
+c prestazioni migliori a bassa temperatura (niente freeze-out)
+d la densità di portatori non dipende dalla discontinuità di banda
+w Altri vantaggi: µ alta, si possono usare materiali superiori nel canale (regione attiva molto sottile) e la densità del 2-DEG dipende da ∆E_C fra strato donore e canale.
+@N10.33
+q Il canale parassita di un MODFET:
+a può formarsi nello strato donore se il drogaggio è sbagliato
+b si forma nel substrato sotto il 2-DEG
+c è solo un altro nome del 2-DEG
+d compare solo a bassa temperatura nel canale
+w È uno dei problemi dell’approccio con strato donore tutto drogato, insieme a una densità di 2-DEG non molto alta; il δ-doping (un foglio drogato di ∼ 1 nm) lo evita, a costo maggiore.
+@N10.34
+q Nel MODFET con δ-doping la neutralità di carica implica:
+a =
+b N_D = n_m + n_{par} + n_s ≃ n_m + n_s (n_m = portatori al metallo di gate, n_s = 2-DEG)
+c =
+d n_s = 0 all’equilibrio
+w La carica del canale parassita n_{par} si trascura.
+@N10.35
+q La densità superficiale del 2-DEG in funzione della tensione di gate è n_s(V_G) = \f{qN_Dd′ + ε(V_G − φ_B + ∆E_C/q)}{qD}, con D = d + ∆d. In questa formula ∆d è:
+a la distanza del 2-DEG dall’interfaccia
+b lo spessore del metallo di gate
+c la larghezza dell’elettrodo di gate
+d lo spessore del solo strato spacer
+w D è la distanza gate–2-DEG: d è lo spessore dell’AlGaAs e ∆d la penetrazione del 2-DEG nel GaAs.
+@N10.36
+q Per un MODFET con δ-doping, la lever rule dice che se il foglio drogato è a d′ = D/2 la carica dei donori si divide:
+a tutta sul gate, qualunque sia d′
+b tutta nel 2-DEG, qualunque sia d′
+c nel rapporto delle costanti dielettriche
+d in parti uguali fra gate e 2-DEG
+w Se d′ è vicino al gate la maggior parte della carica sta sul gate; se è vicino al canale, sta nel 2-DEG. (Il termine di gate si annulla a V_G = φ_B − ∆E_C/q.)
+@N10.37
+q La capacità di gate per unità di area del MODFET è:
+=
+w ∆n_s = \f{ε}{qD} ∆V_G, quindi ∆Q_{2DEG} = C_G∆V_G: l’AlGaAs si comporta come il dielettrico di un condensatore.
+@N10.38
+q Un MODFET ha C_G = 3,2 × 10^{−7} F/cm^2. Quando la tensione di gate varia di ∆V_G = 0,5 V la densità del 2-DEG varia di:
+=
+w ∆n_s = C_G∆V_G/q = 3,2 × 10^{−7} · 0,5/1,6 × 10^{−19} = 1 × 10^{12} cm^{−2}.
+@N10.39
+q La tensione di pinch-off di un MODFET è V_P = φ_B − \f{∆E_C}{q} − \f{qN_Dd′}{ε}. È la tensione di gate per cui:
+a la corrente di gate è massima
+b la densità del 2-DEG è massima
+c il canale è in saturazione
+d il 2-DEG è completamente svuotato, n_s(V_P) = 0
+w V_G > 0 ⇒ n_s ↑ (più corrente); V_G < V_P ⇒ niente canale.
+@N10.40
+q Un MODFET ha φ_B = 0,8 V, ∆E_C = 0,3 eV e qN_Dd′/ε = 0,9 V. Tensione di pinch-off e modo di funzionamento sono:
+a V_P = −0,4 V: depletion-mode (normally on)
+b V_P = +0,4 V: enhancement-mode (normally off)
+c V_P = −1,4 V: normally off
+d V_P = 0 V
+w V_P = 0,8 − 0,3 − 0,9 = −0,4 V: il canale esiste a V_G = 0 e si svuota con una tensione di gate negativa.
+@N10.41
+q La V_P di un MODFET diventa più negativa quando:
+a la barriera Schottky φ_B aumenta
+b N_D o d′ aumentano
+c la discontinuità ∆E_C della banda di conduzione diminuisce
+d N_D diminuisce
+w Il termine −qN_Dd′/ε cresce. Una φ_B maggiore o una ∆E_C minore rendono V_P più positiva.
+@N10.42
+q La polarizzazione spontanea del GaN è dovuta a:
+a lo strain per il disaccordo reticolare con il substrato
+b la differenza di elettronegatività fra Ga e N
+c i droganti ionizzati nella barriera
+d la tensione di gate applicata e la polarizzazione elettrica
+w La polarizzazione piezoelettrica P_{PZ} compare solo se il cristallo è sotto strain (dipende dalle costanti reticolari); nei III–N è sempre presente quando gli strati sono cresciuti uno sull’altro (AlGaN su GaN è in trazione). Totale P = P_{SP} + P_{PZ}.
+@N10.43
+q In uno strato spesso di semiconduttore polare il dipolo di polarizzazione ±Q_π alle estremità del cristallo è:
+a mai schermato, qualunque sia lo spessore
+b schermato solo dalla tensione applicata
+c schermato solo dal metallo di gate
+d schermato da una carica uguale e opposta
+w Spessore critico: V_{π,crit} = E_πd_{crit} ≃ E_G/q ⇒ d_{crit} = E_G/(qE_π); Q_{scr} = Q_π − εE_G/(qd). Per d > d_{crit} la banda di valenza attraversa E_F (o il livello dei donori superficiali E_{DD} raggiunge E_F) e si forma il dipolo di schermo.
+@N10.44
+q Uno strato di GaN ha E_G = 3,4 eV e un campo di polarizzazione E_π = 3 MV/cm. Lo spessore critico oltre cui inizia la schermatura è circa:
+=
+w d_{crit} = E_G/(qE_π) = 3,4 V/(3 × 10^6 V/cm) = 1,13 × 10^{−6} cm ≃ 11 nm.
+@N10.45
+q In GaN e AlGaN la carica di schermo può essere fornita da:
+a solo i droganti dello strato donore
+b solo la carica del metallo di gate
+c lacune in superficie o donori superficiali ionizzati
+d solo portatori liberi del substrato
+w N_{DD}^+ = [1 − F_D(E_{DD})]N_{DD} cresce con lo spessore; bilancio di carica Q_π = N_{DD}^+ + N_Dw_d.
+@N10.46
+q In un’eterostruttura AlGaN/GaN il 2-DEG:
+a richiede una barriera di AlGaN molto drogata
+b si forma alla superficie libera dell’AlGaN
+c si forma senza alcun drogaggio, grazie alla carica di polarizzazione
+d esiste solo se la tensione di gate è positiva
+w Gli elettroni vengono dai donori superficiali ionizzati; l’AlGaN cresciuto su GaN è sotto sforzo di trazione.
+@N10.47
+q Rispetto al MODFET, nell’HEMT polare:
+a il 2-DEG viene dalla carica di polarizzazione, non dal drogaggio
+b il 2-DEG ha origine da uno strato donore drogato
+c non c’è 2-DEG
+d il canale deve essere drogato
+w Nell’HEMT polare gli elettroni vengono dai donori superficiali ionizzati e le bande sono curvate dalla carica di polarizzazione; nel MODFET vengono da uno strato donore aggiunto con drogaggio.
+@N10.48
+q La resistenza di on di un HEMT GaN è R_{on} = R_{CH} + R_D. Per avere una tensione di breakdown elevata la distanza gate–drain L_{GD} deve essere:
+a minore, il che riduce anche R_D
+b zero, senza costo in R_D
+c indipendente dalla tensione di breakdown
+d maggiore, al costo di una R_D più alta
+w R_{CH} ∝ L_g; R_D cresce con V_{br} (è la regione di drift che sostiene la tensione di drain).
+@N10.49
+q La figura di merito di Baliga è:
+a v_sE_{crit}/2π, per le prestazioni in alta frequenza
+b µεE_{crit}^3, per la commutazione di potenza
+c µεE_{crit}, indipendente da V_{br}
+d f_T · L_g, per le prestazioni in alta frequenza
+w V_{br} = \f{1}{2}E_{crit}W_D e R_D ∝ \f{W_D}{µN_D} ∝ \f{W_D^2}{µεE_{crit}} ∝ \f{4V_{br}^2}{µεE_{crit}^3}. La JFoM invece riguarda i dispositivi ad alta frequenza.
+@N10.50
+q Un materiale ha campo critico 10 volte maggiore del silicio e gli stessi µ ed ε. A parità di tensione di breakdown, la resistenza di drift è minore di un fattore:
+=
+w R_D ∝ 1/E_{crit}^3: 10^3 = 1000.
+@N10.51
+q Raddoppiando la tensione di breakdown richiesta a un FET di potenza dello stesso materiale, la resistenza di drift R_D (drogaggio di drift ottimizzato) diventa:
+a due volte più grande
+b due volte più piccola
+c quattro volte più grande, perché R_D ∝ V_{br}^2
+d invariata
+w Da R_D ∝ 4V_{br}^2/(µεE_{crit}^3).

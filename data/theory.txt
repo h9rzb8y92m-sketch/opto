@@ -1,0 +1,386 @@
+@8.1|51|Visione umana|Human vision
+i Coni: centro della retina, colori, 3 tipi. Bastoncelli: periferia, più numerosi e sensibili, niente colore.
+i Fotopico (> 10 cd/m^2, coni, picco 555 nm) → mesopico → scotopico (< 0,1 cd/m^2, bastoncelli, picco ∼ 507 nm).
+i Cellule gangliari: picco nel blu (∼ 480 nm), regolano il ritmo circadiano.
+e Cones: centre of the retina, colour, 3 types. Rods: periphery, more numerous and sensitive, no colour.
+e Photopic (> 10 cd/m^2, cones, peak 555 nm) → mesopic → scotopic (< 0.1 cd/m^2, rods, peak ∼ 507 nm).
+e Ganglion cells: peak in the blue (∼ 480 nm), they set the circadian rhythm.
+@8.2|52|Come si genera luce bianca|Making white light
+i RGB: colore ben regolabile, ma tre bande strette → CRI 60–80.
+i Blu + fosforo giallo: il più diffuso, CRI 70–90.
+i Blu + fosfori verde/rosso o UV + 3 fosfori: resa migliore, più perdite di conversione. CLC: fosforo direttamente sul chip.
+e RGB: great colour tuning, but three narrow bands → CRI 60–80.
+e Blue + yellow phosphor: the most common, CRI 70–90.
+e Blue + green/red phosphors or UV + 3 phosphors: better rendering, larger conversion losses. CLC: phosphor directly on the chip.
+@8.3|52,53|Grandezze fotometriche|Photometric quantities
+= Φ_v = K_m ∫Φ_{e,λ} V(λ) dλ, K_m = 683 lm/W
+= I_v = \f{dΦ_v}{dΩ} [cd], E_v = \f{dΦ_v}{dA} = \f{I_v}{d^2} [lux]
+i Le grandezze fotometriche pesano la potenza con l’occhio: V(λ) vale 1 a 555 nm ed è piccola nel blu e nel rosso.
+i Sorgente isotropa: Φ_v = 4πI_v, cioè 1 cd ↔ 12,6 lm. Candela: 1/683 W a 555 nm in 1 sr.
+i Sfera integratrice: 4π (LED al centro) per tutti; 2π (LED a parete) solo senza emissione all’indietro.
+e Photometric quantities weight power with the eye: V(λ) is 1 at 555 nm and small in the blue and red.
+e Isotropic source: Φ_v = 4πI_v, i.e. 1 cd ↔ 12.6 lm. Candela: 1/683 W at 555 nm in 1 sr.
+e Integrating sphere: 4π (LED at the centre) for all; 2π (LED on the wall) only without backward emission.
+@8.4|53,54|Lo spazio CIE XYZ|The CIE XYZ space
+= x = \f{X}{X + Y + Z}, y = \f{Y}{X + Y + Z}, x + y + z = 1
+= u′ = \f{4x}{−2x + 12y + 3}, v′ = \f{9y}{−2x + 12y + 3}
+i ȳ(λ) = V(λ) → Y è proporzionale alla luminosità. Bordo curvo = colori spettrali; lato retto = porpora; bianco in x = y = 1/3.
+i Miscela di 2 sorgenti → segmento; di 3 → triangolo (gamut).
+i Ellissi di MacAdam: piccole nel blu, grandi nel verde → x, y non è uniforme; in u′, v′ la distanza ≈ differenza percepita.
+e ȳ(λ) = V(λ) → Y is proportional to luminosity. Curved edge = spectral colours; straight side = purples; white at x = y = 1/3.
+e Mixing 2 sources → segment; 3 sources → triangle (gamut).
+e MacAdam ellipses: small in the blue, large in the green → x, y is not uniform; in u′, v′ distance ≈ perceived difference.
+@8.5|54,55|Corpo nero e CCT|Blackbody and CCT
+i T ↑ → radianza ↑ su tutto lo spettro e picco verso il blu. Sole ≃ 5500 K.
+i CCT = temperatura del radiatore di Planck più simile alla sorgente (punto più vicino nel diagramma u, v).
+i A ≃ 2856 K (incandescenza), D65 ≃ 6500 K (luce diurna), E ≃ 5455 K. 2700 K caldo, 4500 K neutro.
+e T ↑ → radiance ↑ over the whole spectrum and peak towards the blue. Sun ≃ 5500 K.
+e CCT = temperature of the Planckian radiator most similar to the source (nearest point in the u, v diagram).
+e A ≃ 2856 K (incandescent), D65 ≃ 6500 K (daylight), E ≃ 5455 K. 2700 K warm, 4500 K neutral.
+@8.6|55,56|Indice di resa cromatica (CRI)|Colour rendering index (CRI)
+= R_i = 100 − 4.6 ∆E_i, R_a = \f{1}{8} Σ R_i
+i Confronta 8 campioni sotto la lampada e sotto un riferimento con la stessa CCT.
+i Dipende dalla forma dello spettro, non dalla CCT: stessa CCT può dare CRI molto diversi.
+i Incandescenza e D65: 100. Fosforo: 70–90. RGB: 60–80. R9 (rosso saturo) non è in R_a.
+e It compares 8 samples under the lamp and under a reference with the same CCT.
+e It depends on the shape of the spectrum, not on the CCT: the same CCT can give very different CRIs.
+e Incandescent and D65: 100. Phosphor: 70–90. RGB: 60–80. R9 (saturated red) is not in R_a.
+@8.7|56|Strumenti di laboratorio|Laboratory instruments
+i Prisma: spettro non lineare, risoluzione che dipende da λ, il vetro assorbe. Reticolo: lineare, risoluzione costante, alto throughput.
+i PWM: il duty cycle fissa la luminosità media, non la lunghezza d’onda.
+e Prism: non-linear spectrum, λ-dependent resolution, glass absorption. Grating: linear, constant resolution, high throughput.
+e PWM: the duty cycle sets the average brightness, not the wavelength.
+@9.1|59,60|I tre processi luce–materia|The three light–matter processes
+i Emissione spontanea: direzione e fase casuali → LED.
+i Assorbimento stimolato: hν promuove l’elettrone → fotorivelatori e celle solari.
+i Emissione stimolata: secondo fotone con stessa fase e direzione → amplificazione → laser.
+e Spontaneous emission: random direction and phase → LED.
+e Stimulated absorption: hν promotes the electron → photodetectors and solar cells.
+e Stimulated emission: second photon with the same phase and direction → amplification → laser.
+@9.2|60,61|Coefficienti di Einstein|Einstein coefficients
+= \f{A_{21}}{B_{21}} = \f{8πhν^3}{c^3}, g_1B_{12} = g_2B_{21}
+= \f{R_{st}}{R_{sp}} = \f{c^3}{8πhν^3} ρ(ν), \f{R_{st,2→1}}{R_{st,1→2}} = \f{N_2}{N_1}
+i R_{sp} = N_2A_{21} non dipende da ρ; i processi stimolati sono proporzionali a ρ(ν).
+i A_{21}/B_{21} ∝ ν^3: a λ corta la spontanea pesa di più, il laser è più difficile.
+i Amplificare = N_2 > N_1 (inversione), impossibile all’equilibrio termico: serve pompaggio.
+e R_{sp} = N_2A_{21} does not depend on ρ; the stimulated processes are proportional to ρ(ν).
+e A_{21}/B_{21} ∝ ν^3: at short λ spontaneous emission weighs more, lasing is harder.
+e Amplifying = N_2 > N_1 (inversion), impossible at thermal equilibrium: pumping is needed.
+@9.2.1|61|Semiconduttori e forma di riga|Semiconductors and lineshape
+i Non due livelli ma bande: densità congiunta ρ_J pesata con le probabilità di occupazione F_1, F_2.
+i Heisenberg: τ ↑ → riga stretta; τ ↓ → riga larga.
+e Not two levels but bands: joint density ρ_J weighted by the occupation probabilities F_1, F_2.
+e Heisenberg: τ ↑ → narrow line; τ ↓ → broad line.
+@9.2.2|62|Allargamento della riga|Line broadening
+i Doppler: disomogeneo, laser a gas, dipende da T.
+i Collisionale (fononi): omogeneo, perché i fononi si estendono su tutto il cristallo; dipende da T.
+i Smorzamento naturale: Heisenberg, non dipende da T.
+e Doppler: inhomogeneous, gas lasers, depends on T.
+e Collisional (phonons): homogeneous, because phonons extend over the whole crystal; depends on T.
+e Natural damping: Heisenberg, does not depend on T.
+@9.3|62,63|Cavità Fabry–Pérot e modi|Fabry–Pérot cavity and modes
+= λ_m = \f{2nL}{m}, ∆λ ≃ \f{λ^2}{2nL}
+i Interferenza costruttiva se L = mλ/2n. La curva di guadagno sceglie quali modi si amplificano.
+i Fibra ottica → modo singolo → modi ben separati → cavità corta. Laser da taglio → molti modi.
+e Constructive interference if L = mλ/2n. The gain curve selects which modes are amplified.
+e Optical fibre → single mode → well-separated modes → short cavity. Cutting laser → many modes.
+@9.4|63|Perdite e guadagno|Losses and gain
+= I(x) = I_0 e^{(g−α)x}
+i α = assorbimento interno + scattering + diffrazione; NON include la trasmissione degli specchi. Nella dispensa si chiama γ.
+i g < α → nessuna amplificazione.
+e α = internal absorption + scattering + diffraction; it does NOT include the mirror transmission. The handbook calls it γ.
+e g < α → no amplification.
+@9.4.1|64|Calcolo di g|Computing g
+= g(ν_0) = (N_2 − N_1) B_{21} \f{hν_0 n}{∆ν c}
+i g cresce con l’inversione e cala con la larghezza di riga ∆ν.
+e g grows with the inversion and decreases with the linewidth ∆ν.
+@9.4.2|64|Guadagno di soglia|Threshold gain
+= G = R_1R_2 e^{(g−α)2L} = 1
+= g_{th} = α + \f{1}{2L} ln\f{1}{R_1R_2}
+i Soglia = perdite interne (α, nella dispensa γ) + perdite degli specchi. L ↓ o R ↓ → g_{th} ↑.
+i Clamping: a regime g resta a g_{th}; il pompaggio in più diventa fotoni.
+e Threshold = internal losses (α, γ in the handbook) + mirror losses. L ↓ or R ↓ → g_{th} ↑.
+e Clamping: at steady state g stays at g_{th}; the extra pumping becomes photons.
+@9.5|65|Curve L–I e I–V|L–I and I–V curves
+i I < I_{TH}: “modo LED”, emissione spontanea, spettro largo.
+i I > I_{TH}: n = n_{th}, g = g_{th}; domina la stimolata, il processo più veloce; spettro stretto.
+i I–V ideale verticale (n fissata → quasi-livelli di Fermi fissati); quella reale no, per la resistenza serie.
+e I < I_{TH}: “LED mode”, spontaneous emission, broad spectrum.
+e I > I_{TH}: n = n_{th}, g = g_{th}; stimulated emission, the fastest process, dominates; narrow spectrum.
+e Ideal I–V vertical (n fixed → quasi-Fermi levels fixed); the real one is not, because of the series resistance.
+@9.6|66|Fattore di confinamento|Confinement factor
+= Γ = \f{V}{V_P}
+i V = regione attiva (portatori); V_P > V = volume in cui si propagano i fotoni.
+e V = active region (carriers); V_P > V = volume where the photons propagate.
+@9.6.1|65,66|Struttura SCH|SCH structure
+i Le buche confinano i portatori ma sono troppo sottili per confinare la luce.
+i La SCH aggiunge una guida d’onda: confinamento elettrico e ottico separati.
+e The wells confine the carriers but are too thin to confine light.
+e The SCH adds a waveguide: separate electrical and optical confinement.
+@9.7|66,67|Omogiunzione ed eterostruttura|Homojunction and heterostructure
+i Omogiunzione: ∆n ∼ 0,5 % → fotoni persi, Γ ≪ 1, I_{TH} altissima.
+i Doppia eterostruttura: n_{GaAs} > n_{AlGaAs} confina i fotoni (∆n ∼ 5 %); il gap minore confina i portatori ed evita il riassorbimento.
+e Homojunction: ∆n ∼ 0.5 % → photons lost, Γ ≪ 1, very high I_{TH}.
+e Double heterostructure: n_{GaAs} > n_{AlGaAs} confines photons (∆n ∼ 5 %); the smaller gap confines carriers and avoids reabsorption.
+@9.8|67|Gain-guided e index-guided|Gain-guided and index-guided
+i Gain-guided: contatto a striscia, guadagno solo dove J è alta, nessun confinamento laterale.
+i Index-guided: discontinuità laterali di indice → fotoni confinati.
+e Gain-guided: stripe contact, gain only where J is high, no lateral confinement.
+e Index-guided: lateral index steps → photons confined.
+@9.9|67,68|Corrente di soglia e potenza ottica|Threshold current and optical power
+= I_{TH} ≃ q \f{n_{th}}{τ_{sp}} dLW, N_{ph} = τ_{ph} \f{J − J_{TH}}{qd}
+= P_{OPT} = \f{hc^2τ_{ph}W(1 − R)}{2qnλ} (J − J_{TH})
+= I_{TH}(T) = I_{TH}(300 K) e^{(T−300)/T_0}
+i Bilancio: iniettati = spontanea + stimolata (SRH e Auger trascurate).
+i Fattore 1/2: solo metà dei fotoni va allo specchio d’uscita.
+i T ↑ → I_{TH} ↑, P_{OPT} ↓. T_0 grande = laser stabile.
+e Balance: injected = spontaneous + stimulated (SRH and Auger neglected).
+e Factor 1/2: only half of the photons go to the output mirror.
+e T ↑ → I_{TH} ↑, P_{OPT} ↓. Large T_0 = stable laser.
+@9.10|68,69|Mode hopping|Mode hopping
+i T ↑ → λ_0 ↑, ma a salti: la curva di guadagno si sposta e a un certo punto si amplifica un altro modo.
+e T ↑ → λ_0 ↑, but in jumps: the gain curve shifts and at some point another mode is amplified.
+@9.11|69|Risposta nel tempo e modulazione|Time response and modulation
+= t_r ≃ 2.2 τ, BW = \f{0.35}{t_r}
+i Laser τ_{st} ∼ 1 ns → 159 MHz; LED τ_{sp} ∼ 10 ns → 15,9 MHz.
+i Diretta: banda limitata (∼ 3,5 GHz) e deriva in frequenza. Esterna: laser a regime, ∼ 10 GHz.
+e Laser τ_{st} ∼ 1 ns → 159 MHz; LED τ_{sp} ∼ 10 ns → 15.9 MHz.
+e Direct: limited bandwidth (∼ 3.5 GHz) and frequency drift. External: laser at steady state, ∼ 10 GHz.
+@9.11.1|69,70|Limiti alla modulazione|Limits to modulation
+= τ_{ph} = \f{n}{c α_{TOT}}, α_{TOT} = α + \f{1}{2L} ln\f{1}{R_1R_2}
+i Oscillazioni di rilassamento: all’accensione n supera la soglia, il lampo stimolato la riporta sotto, poi si ripete smorzandosi.
+e Relaxation oscillations: at turn-on n reaches threshold, the stimulated burst takes it below, then it repeats with damping.
+@10.1|71,72|MESFET e JFET|MESFET and JFET
+i Isolamento del gate: ossido → MOSFET; Schottky → MESFET; pn inversa → JFET; eterogiunzione → HFET.
+i Il gate modula la profondità della SCR: conduce solo h − W(x).
+i JFET: corrente di gate molto minore. Substrato semi-isolante → niente perdite dal canale.
+e Gate isolation: oxide → MOSFET; Schottky → MESFET; reverse pn → JFET; heterojunction → HFET.
+e The gate modulates the depth of the SCR: only h − W(x) conducts.
+e JFET: much smaller gate current. Semi-insulating substrate → no leakage from the channel.
+@10.1.1|72,73|Regimi di funzionamento|Operating regimes
+i V_{DS} piccola: resistore controllato da V_{GS}.
+i V_{DS} > V_{DS}^{SAT}: pinch-off al drain, I_D quasi costante.
+e Small V_{DS}: resistor controlled by V_{GS}.
+e V_{DS} > V_{DS}^{SAT}: pinch-off at the drain, I_D almost constant.
+@10.1.2|73,74|I_D(V_{DS}) del MESFET|MESFET I_D(V_{DS})
+= g_0 = \f{qN_Dµ_nZh}{L}, V_P = \f{qN_Dh^2}{2ε}
+= V_{DS}^{SAT} = V_{GS} − V_{bi} + V_P
+= I_{DS}^{SAT} = g_0 [\f{V_P}{3} − (V_{bi} − V_{GS}) + \f{2(V_{bi} − V_{GS})^{3/2}}{3V_P^{1/2}}]
+i Ipotesi: µ costante e canale graduale (problema 1D).
+i Pinch-off: W(L) = h. V_P ∝ h^2.
+e Hypotheses: constant µ and gradual channel (1D problem).
+e Pinch-off: W(L) = h. V_P ∝ h^2.
+@10.1.3|74|Transconduttanza|Transconductance
+= g_m = \f{∂I_D}{∂V_{GS}}, g_m′ = \f{g_m}{1 + (R_{sc} + R_s)g_m}
+= g_{m,sat} = g_0 [1 − \r{(V_{bi} − V_{GS})/V_P}]
+i L ↓ e µ ↑ → g_m ↑. Le resistenze di source la riducono.
+e L ↓ and µ ↑ → g_m ↑. The source resistances reduce it.
+@10.1.4|74,75|f_T e figura di merito di Johnson|f_T and Johnson figure of merit
+= f_T = \f{1}{2πt_{tr}}, t_{tr} = \f{L}{v_s}
+= JFoM = f_T · V_{DS,max} = \f{v_sE_{crit}}{2π}
+i L si semplifica: la JFoM dipende solo dal materiale.
+i Stesso materiale: f_T ↑ ⇔ V_{max} ↓ (alta frequenza contro alta potenza).
+e L cancels out: the JFoM depends only on the material.
+e Same material: f_T ↑ ⇔ V_{max} ↓ (high frequency versus high power).
+@10.2.1|75|Trasporto a basso campo|Low-field transport
+= µ = \f{qτ_{sc}}{m^∗}, \f{1}{τ_{sc}} = \f{1}{τ_{imp}} + \f{1}{τ_{latt}}
+i T ↑ → fononi ↑ → µ ↓. Drogaggio ↑ → impurità ionizzate ↑ → µ ↓.
+i Matthiessen: τ totale sempre minore del più breve.
+e T ↑ → phonons ↑ → µ ↓. Doping ↑ → ionized impurities ↑ → µ ↓.
+e Matthiessen: the total τ is always shorter than the shortest one.
+@10.2.2|75,76|Trasporto ad alto campo|High-field transport
+i Si: la velocità satura a v_s. GaAs: picco e poi calo, perché gli elettroni saltano in una valle più alta (Gunn).
+e Si: the velocity saturates at v_s. GaAs: peak and then decrease, because electrons jump to a higher valley (Gunn).
+@10.2.3|76|Dispositivi ultra-scalati|Ultra-scaled devices
+i Sub-µm: trasporto balistico, senza urti → la mobilità non è applicabile.
+e Sub-µm: ballistic transport, without scattering → mobility does not apply.
+@10.2.4|76,77|Cause dello scattering|Causes of scattering
+i Fononi: quanti di vibrazione ℏω, non localizzati; emissione solo se l’elettrone ha energia > ℏω.
+i Impurità ionizzate: crescono con N_D. Lega: disposizione casuale degli atomi.
+e Phonons: vibration quanta ℏω, not localized; emission only if the electron energy is > ℏω.
+e Ionized impurities: grow with N_D. Alloy: random arrangement of the atoms.
+@10.3|77|Semiconduttori a gap largo|Wide-bandgap semiconductors
+i Pro: E_{crit} alto, velocità alta, alta temperatura.
+i Contro: J ∝ nµ richiede n alta → drogaggio → µ ↓; ∆E_d e ∆E_a mai entrambe piccole.
+i Soluzione: non drogare il canale → MODFET, polar FET.
+e Pros: high E_{crit}, high velocity, high temperature.
+e Cons: J ∝ nµ needs high n → doping → µ ↓; ∆E_d and ∆E_a never both small.
+e Solution: do not dope the channel → MODFET, polar FET.
+@10.4|77|MODFET: drogaggio di modulazione|MODFET: modulation doping
+i Canale non drogato separato dallo strato di donori → molti portatori e µ alta insieme.
+e Undoped channel separated from the donor layer → many carriers and high µ together.
+@10.4.1|78,79|Strato donore, spacer, 2-DEG|Donor layer, spacer, 2-DEG
+i Gli elettroni cadono nel GaAs (gap minore) → buca triangolare → 2-DEG di pochi nm.
+i Spacer non drogato: allontana i donori ionizzati → meno scattering.
+i Vantaggi: µ alta, niente freeze-out, densità legata a ∆E_C. Problema: canale parassita nell’AlGaAs.
+e Electrons fall into GaAs (smaller gap) → triangular well → 2-DEG a few nm thick.
+e Undoped spacer: keeps ionized donors away → less scattering.
+e Pros: high µ, no freeze-out, density tied to ∆E_C. Problem: parasitic channel in the AlGaAs.
+@10.4.2|79,80|δ-doping|δ-doping
+= N_D = n_m + n_{par} + n_s ≃ n_m + n_s
+i Si droga solo ∼ 1 nm: evita il canale parassita, ma costa di più.
+e Only ∼ 1 nm is doped: it avoids the parasitic channel, but costs more.
+@10.4.3|81|n_s(V_G) e lever rule|n_s(V_G) and lever rule
+= n_s(V_G) = \f{qN_Dd′ + ε(V_G − φ_B + ∆E_C/q)}{qD}, D = d + ∆d
+= C_G = \f{ε}{D}, ∆n_s = \f{C_G∆V_G}{q}
+i N_Dd′/D è la parte di carica che va nel 2-DEG: d′ = D/2 → metà e metà col gate.
+i d′ vicino al gate → carica sul gate; vicino al canale → nel 2-DEG.
+e N_Dd′/D is the part of the charge that goes to the 2-DEG: d′ = D/2 → half and half with the gate.
+e d′ close to the gate → charge on the gate; close to the channel → in the 2-DEG.
+@10.4.4|82|Pinch-off del MODFET|MODFET pinch-off
+= V_P = φ_B − \f{∆E_C}{q} − \f{qN_Dd′}{ε}
+i n_s(V_P) = 0. V_P < 0 → normally on; V_P > 0 → normally off. N_D ↑ o d′ ↑ → V_P più negativa.
+e n_s(V_P) = 0. V_P < 0 → normally on; V_P > 0 → normally off. N_D ↑ or d′ ↑ → more negative V_P.
+@10.5|82,83,84|Polarizzazione nel GaN|Polarization in GaN
+= P = P_{SP} + P_{PZ}, d_{crit} = \f{E_G}{qE_π}, Q_{scr} = Q_π − \f{εE_G}{qd}
+i Spontanea: sempre, per l’elettronegatività Ga/N. Piezoelettrica: solo con strain (AlGaN su GaN: trazione).
+i Il dipolo ±Q_π è schermato oltre d_{crit}, da lacune in superficie o da donori superficiali ionizzati.
+e Spontaneous: always, due to Ga/N electronegativity. Piezoelectric: only with strain (AlGaN on GaN: tensile).
+e The dipole ±Q_π is screened beyond d_{crit}, by surface holes or by ionized surface donors.
+@10.5.1|84,85,86|2-DEG polare|Polar 2-DEG
+= n_s = \f{Q_π^{NET} d_{AlGaN} − ε(φ_s − ∆E_C/q)}{qD}
+i Q_π^{NET} = Q_{AlGaN} − Q_{GaN} > 0: il 2-DEG si forma “gratis”, senza drogaggio.
+i Elettroni dai donori superficiali (polar FET), non da uno strato drogato (MODFET).
+e Q_π^{NET} = Q_{AlGaN} − Q_{GaN} > 0: the 2-DEG forms “for free”, without doping.
+e Electrons from surface donors (polar FET), not from a doped layer (MODFET).
+@10.6|86|R_{on} dei dispositivi GaN|R_{on} of GaN devices
+= R_{on} = R_{CH} + R_D
+i V_{br} ↑ richiede L_{GD} ↑ → R_D ↑. Con la µ altissima del 2-DEG non è critico.
+e V_{br} ↑ needs L_{GD} ↑ → R_D ↑. With the very high µ of the 2-DEG this is not critical.
+@10.6.1|86,87|Figura di merito di Baliga|Baliga figure of merit
+= R_D ∝ \f{4V_{br}^2}{µεE_{crit}^3}, BFoM = µεE_{crit}^3
+i Baliga → commutazione di potenza; Johnson → alta frequenza.
+i E_{crit} × 10 → R_D / 1000. V_{br} × 2 → R_D × 4.
+e Baliga → power switching; Johnson → high frequency.
+e E_{crit} × 10 → R_D / 1000. V_{br} × 2 → R_D × 4.
+@11|89|Assorbimento e raccolta|Absorption and collection
+i Fotorivelatore = assorbimento + raccolta. Senza campo la coppia ricombina dopo τ e non c’è corrente.
+e Photodetector = absorption + collection. Without a field the pair recombines after τ and there is no current.
+@11.1|89|Coefficiente di assorbimento|Absorption coefficient
+= I(x) = I_0 e^{−αx}
+i 1/α = profondità di penetrazione: 63 % assorbito. Dopo 2/α: 86 %. Dopo 3/α: 95 %.
+i α dipende da materiale e lunghezza d’onda.
+e 1/α = penetration depth: 63 % absorbed. After 2/α: 86 %. After 3/α: 95 %.
+e α depends on material and wavelength.
+@11.2|89,90|Fotoconduttività, EQE e IQE|Photoconductivity, EQE and IQE
+= ∆σ = q(µ_n + µ_p)∆n, ∆n = Gτ_n
+= I_{PH} ≃ qµ_nGτ_n \f{V}{ℓ} A
+= η_{EQE} = \f{I_{PH}/q}{P_{OPT}/hν}
+i Semiconduttore uniforme e polarizzato → solo drift.
+i EQE: raccolti/incidenti. IQE: fotogenerati/assorbiti. EQE < IQE.
+e Uniform, biased semiconductor → drift only.
+e EQE: collected/incident. IQE: photogenerated/absorbed. EQE < IQE.
+@11.3|90|Teorema di Shockley–Ramo|Shockley–Ramo theorem
+= i_e = \f{qv_e}{L}, i_h = \f{qv_h}{L}, Q = \f{q}{L}[(L − ℓ) + ℓ] = q
+i Un fotone → 2 portatori ma carica raccolta q, non 2q: insieme percorrono L una sola volta.
+i Vale ovunque avvenga l’assorbimento.
+e One photon → 2 carriers but collected charge q, not 2q: together they cross L only once.
+e It holds wherever the absorption takes place.
+@11.4|91|Fotodiodo pn|pn photodiode
+= I = I_0(e^{qV/k_BT} − 1) − I_{PH}, I_{PH} = qAG(L_n + L_p)
+i In inversa la SCR si allarga e il campo separa le coppie.
+i Limiti: volume attivo piccolo, diffusione lenta, ritardo RC della capacità di giunzione.
+e In reverse bias the SCR widens and the field separates the pairs.
+e Limits: small active volume, slow diffusion, RC delay from the junction capacitance.
+@11.4.1|91,92|Responsività|Responsivity
+= R_λ = \f{i_{ph}}{P_λ} = \f{qλη_{EQE}}{hc} = η_{EQE} \f{λ[nm]}{1240}
+i η costante → retta in λ. Taglio a λ_c = 1240/E_G.
+e Constant η → straight line in λ. Cut-off at λ_c = 1240/E_G.
+@11.4.2|92,93|Zone morte|Dead zones
+i Zona utile: L_n + W_{SCR} + L_p.
+i λ corta → α alto → superficie. λ lunga → α basso → in profondità. Fuori dalla zona utile: ricombinazione.
+e Useful region: L_n + W_{SCR} + L_p.
+e Short λ → high α → surface. Long λ → low α → deep. Outside the useful region: recombination.
+@11.5|93,94|Fotodiodo pin|pin photodiode
+= C = \f{εA}{W}
+i Strato intrinseco → regione con campo più lunga → responsività ↑ e capacità ↓.
+e Intrinsic layer → longer region with field → responsivity ↑ and capacitance ↓.
+@11.6|94,95|Fotodiodo a valanga (APD)|Avalanche photodiode (APD)
+i Ionizzazione da impatto: l’elettrone accelerato crea nuove coppie → EQE > 1.
+i n^+–p–π–p^+: valanga nello strato p, fotogenerazione nello strato π. Per ambienti molto bui.
+e Impact ionization: the accelerated electron creates new pairs → EQE > 1.
+e n^+–p–π–p^+: avalanche in the p layer, photogeneration in the π layer. For very dark environments.
+@11.7|95,96|Sensori CMOS e CCD|CMOS and CCD sensors
+i CMOS: fotodiodo + 3 transistor (reset, buffer, select), lettura per pixel.
+i CCD: strutture MOS, non fotodiodi; carica in buca spostata dai gate (registro a scorrimento), più lento.
+e CMOS: photodiode + 3 transistors (reset, buffer, select), read pixel by pixel.
+e CCD: MOS structures, not photodiodes; charge in a well shifted by the gates (shift register), slower.
+@12.1|97,98|Generazione e raccolta|Generation and collection
+= G(x) = N_0αe^{−αx}, J_L = q ∫_0^W G(x) CP(x) dx
+i CP = 1 nella SCR; fuori decade come e^{−x/L}: a distanza L_n vale 0,37.
+i Buona passivazione → CP alta anche vicino alle superfici.
+e CP = 1 in the SCR; outside it decays as e^{−x/L}: at distance L_n it is 0.37.
+e Good passivation → high CP near the surfaces too.
+@12.2|98|EQE della cella|EQE of the cell
+i Blu → ricombinazione superficiale frontale. Rosso → superficiale posteriore. Verde → bassa lunghezza di diffusione.
+i λ > hc/E_G → EQE = 0. La IQE esclude i fotoni riflessi.
+e Blue → front surface recombination. Red → back surface recombination. Green → low diffusion length.
+e λ > hc/E_G → EQE = 0. The IQE leaves out the reflected photons.
+@12.3|98,99|Curva I–V|I–V curve
+= I = I_{PH} − I_0(e^{qV/k_BT} − 1)
+i Fotocorrente opposta alla corrente di diodo. Potenza massima nel punto (V_{MP}, I_{MP}).
+e Photocurrent opposite to the diode current. Maximum power at the point (V_{MP}, I_{MP}).
+@12.3.1|99|Corrente di cortocircuito|Short-circuit current
+= I_{sc} ≃ I_{PH} = AqG(L_n + L_p), L = \r{Dτ}
+i Serve τ lungo: l’opposto di un LED. Per questo il Si (gap indiretto) va bene; il limite è il basso α.
+i E_G ↑ → meno fotoni utili → J_{sc} ↓.
+e A long τ is needed: the opposite of a LED. That is why Si (indirect gap) works; its limit is the low α.
+e E_G ↑ → fewer useful photons → J_{sc} ↓.
+@12.3.2|99,100|Tensione a circuito aperto|Open-circuit voltage
+= V_{oc} = \f{k_BT}{q} ln(\f{I_{PH}}{I_0} + 1)
+i × 10 di luce → + 60 mV. E_G ↑ → I_0 ↓ → V_{oc} ↑.
+e × 10 light → + 60 mV. E_G ↑ → I_0 ↓ → V_{oc} ↑.
+@12.3.3|100|Fill factor|Fill factor
+= FF = \f{V_{MP}I_{MP}}{V_{oc}I_{sc}} ≤ 1
+i Quanto la curva è “squadrata”: rapporto fra i due rettangoli.
+e How “square” the curve is: ratio between the two rectangles.
+@12.4|100|Efficienza di conversione|Conversion efficiency
+= η = \f{P_{MP}}{P_{in}} = \f{V_{oc}I_{sc}FF}{P_{in}}
+i P_{in} ≃ 1 kW/m^2 = 100 mW/cm^2.
+e P_{in} ≃ 1 kW/m^2 = 100 mW/cm^2.
+@12.5|100,101|Circuito equivalente|Equivalent circuit
+= I = I_{PH} − I_0(e^{q(V + IR_s)/k_BT} − 1) − \f{V + IR_s}{R_{SH}}
+i R_s: contatti e materiale. R_{SH}: perdite a bordi e difetti. Ideale: R_s = 0, R_{SH} = ∞.
+i R_s ↑ → FF ↓, V_{oc} intatta. R_{SH} ↓ → FF ↓ e V_{oc} ↓, I_{sc} intatta.
+e R_s: contacts and material. R_{SH}: leakage at edges and defects. Ideal: R_s = 0, R_{SH} = ∞.
+e R_s ↑ → FF ↓, V_{oc} untouched. R_{SH} ↓ → FF ↓ and V_{oc} ↓, I_{sc} untouched.
+@12.5.1|101,102|Rs, RSH e fill factor|Rs, RSH and fill factor
+= FF′ = FF(1 − \f{R_s}{R_{CH}}), FF′ = FF(1 − \f{R_{CH}}{R_{SH}})
+= R_{CH} = \f{V_{MP}}{I_{MP}} ≃ \f{V_{oc}}{I_{sc}}
+i Carico = R_{CH} → massimo trasferimento di potenza. Valore tipico ∼ 67 mΩ: una saldatura conta.
+e Load = R_{CH} → maximum power transfer. Typical value ∼ 67 mΩ: a solder joint matters.
+@12.6|102,103|Effetto della temperatura|Temperature effect
+= \f{dV_{oc}}{dT} ≃ −2.2 mV/°C, \f{1}{P_{MP}} \f{dP_{MP}}{dT} ≃ −0.5 %/°C
+i T ↑ → n_i ↑ → I_0 ↑ → V_{oc} ↓ (effetto dominante); E_G ↓ → I_{sc} ↑ appena.
+i E_{ph} > E_G: l’eccesso diventa calore (termalizzazione). E_{ph} < E_G: non assorbito.
+e T ↑ → n_i ↑ → I_0 ↑ → V_{oc} ↓ (dominant effect); E_G ↓ → I_{sc} ↑ slightly.
+e E_{ph} > E_G: the excess becomes heat (thermalization). E_{ph} < E_G: not absorbed.
+@12.7|103|Limite di Shockley–Queisser|Shockley–Queisser limit
+= η_{ULT} = \f{hν_g Q_s}{P_s}
+i Ogni fotone con E_{ph} > E_G dà una carica q a V = E_G/q; il Sole è un corpo nero.
+i Zero per gap nullo o infinito → massimo ∼ 44 % a ∼ 1,1 eV: il silicio è quasi ideale.
+e Every photon with E_{ph} > E_G gives one charge q at V = E_G/q; the Sun is a blackbody.
+e Zero for null or infinite gap → maximum ∼ 44 % at ∼ 1.1 eV: silicon is almost ideal.
+@12.8|104|Celle multi-gap|Multi-gap cells
+i Fotoni diversi in celle con gap adatto → meno termalizzazione e meno perdite sotto il gap.
+e Different photons in cells with a suitable gap → less thermalization and fewer sub-gap losses.
+@12.9|104,105|Celle tandem|Tandem cells
+= P_{4T} = qV_1N_1 + qV_2N_2, P_{2T} = q(V_1 + V_2)N
+i Cella superiore: gap alto (blu). Inferiore: gap basso (rosso).
+i 4T: celle indipendenti, migliore ma difficile. 2T: serie, limitata dalla corrente minore.
+i Giunzione tunnel p^{++}/n^{++}: collega le due celle con resistenza quasi nulla.
+e Top cell: large gap (blue). Bottom cell: small gap (red).
+e 4T: independent cells, better but difficult. 2T: series, limited by the smaller current.
+e p^{++}/n^{++} tunnel junction: connects the two cells with almost no resistance.
+@12.10|105,106|Gestione della luce|Light management
+= F_{ABS} = (1 − R)(1 − e^{−αw}), R = (\f{n_a − n_s}{n_a + n_s})^2
+= d_{ARC} = \f{λ}{4n_{ARC}}, ∆V_{oc} = \f{k_BT}{q} ln X
+i ARC: λ/4 e n_0 < n_{ARC} < n_s. Testurizzazione: riduce R anche ad angoli diversi.
+i Concentrazione, bassa iniezione: J_{sc} ∝ X, V_{oc} ∝ ln X, potenza ∝ X ln X, efficienza ∝ ln X.
+i Alta iniezione: radiativa (n^2) e Auger (n^3) → efficienza ↓. Si concentra per ridurre l’area. Attenzione a calore e R_s.
+e ARC: λ/4 and n_0 < n_{ARC} < n_s. Texturing: reduces R at different angles too.
+e Concentration, low injection: J_{sc} ∝ X, V_{oc} ∝ ln X, power ∝ X ln X, efficiency ∝ ln X.
+e High injection: radiative (n^2) and Auger (n^3) → efficiency ↓. Concentration is used to reduce the area. Mind heat and R_s.
+@12.11|107|Celle industriali|Industrial cells
+i Mono-Si: meno difetti, efficienza alta, costoso. Poly-Si: economico, difetti ai bordi dei grani, efficienza minore.
+e Mono-Si: fewer defects, high efficiency, expensive. Poly-Si: cheap, grain-boundary defects, lower efficiency.
