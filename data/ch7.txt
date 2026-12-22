@@ -1,0 +1,294 @@
+@N7.1|7.1|a
+q L’efficienza complessiva di un LED si fattorizza come: || The overall efficiency of an LED factorises as:
+a η_{ext} = η_{inj} η_{IQE} η_{extr}
+b η_{ext} = η_{inj} + η_{IQE} + η_{extr}
+c η_{ext} = η_{IQE}/η_{extr}
+d soltanto η_{ext} = η_{inj} η_{extr} || η_{ext} = η_{inj} η_{extr} only
+w Iniezione nella buca × conversione radiativa interna × fotoni che escono dal chip. || Injection into the well × internal radiative conversion × photons leaving the chip.
+@N7.2|7.1|a
+q Un LED a 450 nm (hν = 2.76 eV) lavora a V = 3.0 V, I = 20 mA ed emette P_{opt} = 24 mW. L’efficienza wall-plug è: || An LED at 450 nm (hν = 2.76 eV) operates at V = 3.0 V, I = 20 mA and emits P_{opt} = 24 mW. The wall-plug efficiency is:
+a 0.40
+b 0.44
+c 0.87
+d 0.24
+w η_{WPE} = P_{opt}/(V I) = 24/60 = 0.40. || η_{WPE} = P_{opt}/(V I) = 24/60 = 0.40.
+@N7.3|7.1|c
+q Un LED a 450 nm (hν = 2.76 eV) lavora a V = 3.0 V, I = 20 mA ed emette P_{opt} = 24 mW. L’efficienza quantica esterna è: || An LED at 450 nm (hν = 2.76 eV) operates at V = 3.0 V, I = 20 mA and emits P_{opt} = 24 mW. The external quantum efficiency is:
+a 0.40
+b 0.92
+c 0.44
+d 0.24
+w η_{ext} = \f{P_{opt}/hν}{I/q} = \f{0.024/2.76}{0.020} = 0.435 (oppure η_{WPE} · V/(hν/q) = 0.40 · 3.0/2.76). || η_{ext} = \f{P_{opt}/hν}{I/q} = \f{0.024/2.76}{0.020} = 0.435 (equivalently η_{WPE} · V/(hν/q) = 0.40 · 3.0/2.76).
+@N7.4|7.2|b
+q Il picco dello spettro di emissione di un LED a temperatura T si trova a: || The peak of the emission spectrum of an LED at temperature T is located at:
+a E_g
+b E_g + k_BT/2
+c E_g + k_BT
+d E_g − k_BT/2
+w Il prodotto \r{E − E_g} e^{−E/k_BT} è massimo per E − E_g = k_BT/2. || The product \r{E − E_g} e^{−E/k_BT} is maximum at E − E_g = k_BT/2.
+@N7.5|7.2|d
+q Un LED emette a circa 620 nm. La sua larghezza spettrale a 300 K (FWHM = 1.8 k_BT) è circa: || An LED emits at about 620 nm. Its spectral width at 300 K (FWHM = 1.8 k_BT) is about:
+a 3 nm
+b 47 nm
+c 1.4 nm
+d 14 nm
+w FWHM = 1.8 · 25.85 = 46.5 meV; ∆λ = λ^2∆E/hc = 620^2 · 0.0465/1240 = 14.4 nm. (47 è il valore in meV, non in nm.) || FWHM = 1.8 · 25.85 = 46.5 meV; ∆λ = λ^2∆E/hc = 620^2 · 0.0465/1240 = 14.4 nm. (47 is the value in meV, not in nm.)
+@N7.6|7.2|c
+q La velocità di modulazione di un LED è limitata a circa 1 Gb/s perché: || The modulation speed of an LED is limited to about 1 Gb/s because:
+a la fibra non ha dispersione || the fibre has no dispersion
+b il tempo di vita del fotone nella cavità è lungo || the photon lifetime in the cavity is long
+c il tempo di vita spontaneo è 1–100 ns, quindi il tempo di salita è lungo || the spontaneous lifetime is 1–100 ns, so the rise time is long
+d c’è lo spostamento di Varshni || of the Varshni shift
+w Un laser, con l’emissione stimolata e un tempo di vita di circa 1 ns o meno, è più veloce. || A laser, with stimulated emission and a lifetime of about 1 ns or less, is faster.
+@N7.7|7.3|a
+q Quando la corrente iniettata in un LED aumenta (band filling), lo spettro: || When the injected current of an LED increases (band filling), the spectrum:
+a si allarga e la lunghezza d’onda di picco diminuisce || broadens and its peak wavelength decreases
+b si restringe e la lunghezza d’onda di picco aumenta || narrows and its peak wavelength increases
+c non cambia || does not change
+d si allarga e la lunghezza d’onda di picco aumenta || broadens and its peak wavelength increases
+w Si popolano stati più alti: FWHM ↑, E_{pk} ↑, cioè λ_{pk} ↓ (blue shift). Il riscaldamento invece dà un red shift. || Higher states are populated: FWHM ↑, E_{pk} ↑, i.e. λ_{pk} ↓ (blue shift). Heating, on the other hand, gives a red shift.
+@N7.8|7.3|d
+q Un materiale ha E_g(0) = 2.0 eV e parametri di Varshni α = 5 × 10^{−4} eV/K, β = 200 K. A 400 K il gap è: || A material has E_g(0) = 2.0 eV, Varshni parameters α = 5 × 10^{−4} eV/K, β = 200 K. At 400 K the gap is:
+a 1.91 eV
+b 1.95 eV
+c 2.00 eV
+d 1.87 eV
+w E_g = 2.0 − 5 × 10^{−4} · 400^2/(400 + 200) = 2.0 − 0.133 = 1.867 eV (a 300 K: 1.91 eV). || E_g = 2.0 − 5 × 10^{−4} · 400^2/(400 + 200) = 2.0 − 0.133 = 1.867 eV (at 300 K: 1.91 eV).
+@N7.9|7.3.1|b
+q A bassa corrente la curva L–I di un LED dominato dalla ricombinazione SRH è: || At low current the L–I curve of an LED dominated by SRH recombination is:
+a lineare, L ∝ I || linear, L ∝ I
+b quadratica, L ∝ I^2 || quadratic, L ∝ I^2
+c cubica, L ∝ I^3 || cubic, L ∝ I^3
+d saturata || saturated
+w Con n ∝ J (domina la SRH), L ∝ Bn^2 ∝ J^2; quando domina la radiativa Bn^2 ≃ J/qd e L ∝ J. || With n ∝ J (SRH-dominated), L ∝ Bn^2 ∝ J^2; when radiative recombination dominates Bn^2 ≃ J/qd and L ∝ J.
+@N7.10|7.3.2|b
+q Nel modello ABC con A = 4 × 10^6 s^{−1}, B = 10^{−11} cm^3/s, C = 10^{−30} cm^6/s la densità di portatori al picco di efficienza è: || Consider the ABC model with A = 4 × 10^6 s^{−1}, B = 10^{−11} cm^3/s, C = 10^{−30} cm^6/s. The carrier density at the efficiency peak is:
+a 10^{18} cm^{−3}
+b 2 × 10^{18} cm^{−3}
+c 4 × 10^{18} cm^{−3}
+d 2 × 10^{17} cm^{−3}
+w n_{pk} = \r{A/C} = \r{4 × 10^{36}} = 2 × 10^{18} cm^{−3}. || n_{pk} = \r{A/C} = \r{4 × 10^{36}} = 2 × 10^{18} cm^{−3}.
+@N7.11|7.3.2|d
+q Nel modello ABC con A = 4 × 10^6 s^{−1}, B = 10^{−11} cm^3/s, C = 10^{−30} cm^6/s l’efficienza interna di picco è: || Consider the ABC model with A = 4 × 10^6 s^{−1}, B = 10^{−11} cm^3/s, C = 10^{−30} cm^6/s. The peak internal efficiency is:
+a 0.83
+b 0.50
+c 0.95
+d 0.71
+w η_{pk} = \f{B}{B + 2\r{AC}} = \f{10}{10 + 2 · 2} = 10/14 = 0.714 (in unità di 10^{−12}). || η_{pk} = \f{B}{B + 2\r{AC}} = \f{10}{10 + 2 · 2} = 10/14 = 0.714 (in units of 10^{−12}).
+@N7.12|7.3.2|a
+q Il droop di efficienza ad alta corrente è dovuto soprattutto a: || The efficiency droop at high current is mainly due to:
+a ricombinazione Auger || Auger recombination
+b ricombinazione SRH || SRH recombination
+c aumento del coefficiente radiativo B || the increase of the radiative coefficient B
+d ricombinazione superficiale || surface recombination
+w Cn^3 supera Bn^2 oltre n_{pk} e η_{IQE} cala. || Cn^3 grows faster than Bn^2: above n_{pk} the efficiency η_{IQE} falls.
+@N7.13|7.4|c
+q L’indice di rifrazione del semiconduttore di un LED è n_s = 2.5. Angolo critico ed efficienza di estrazione (un solo cono di fuga, η ≃ \f{1}{4}(1/n_s)^2) sono circa: || The refractive index of an LED semiconductor is n_s = 2.5. The critical angle and the extraction efficiency (single escape cone, η ≃ \f{1}{4}(1/n_s)^2) are about:
+a 24° e 16 % || 24° and 16 %
+b 66° e 4 % || 66° and 4 %
+c 24° e 4 % || 24° and 4 %
+d 40° e 25 % || 40° and 25 %
+w α_c = arcsin(1/2.5) = 23.6°; η = \f{1}{2}(1 − cos α_c) = 0.042, e l’approssimazione di Taylor dà \f{1}{4} · 0.16 = 0.04. || α_c = arcsin(1/2.5) = 23.6°; η = \f{1}{2}(1 − cos α_c) = 0.042, and the Taylor approximation gives \f{1}{4} · 0.16 = 0.04.
+@N7.14|7.4|d
+q Quale di questi NON migliora l’efficienza di estrazione della luce di un LED? || Which of these does NOT improve the light extraction efficiency of an LED?
+a una cupola o lente sul chip con 1 < n′ < n_s || a dome or lens on the chip with 1 < n′ < n_s
+b sagomare il chip || shaping the chip
+c tecnologia a film sottile con specchio e superficie ruvida || thin-film technology with a mirror and roughened surface
+d aumentare il drogaggio della regione attiva || increasing the doping of the active region
+w L’estrazione è un problema geometrico e ottico (riflessione totale interna); il drogaggio cambia le proprietà elettriche e di ricombinazione. || Extraction is a geometric and optical problem (total internal reflection); doping changes the electrical and recombination properties.
+@N7.15|7.5|b
+q La potenza ottica segue OP = OP_{300} exp[−(T − 300)/T_1] con T_1 = 100 K. A 350 K il rapporto OP/OP_{300} è: || The optical power follows OP = OP_{300} exp[−(T − 300)/T_1] with T_1 = 100 K. At 350 K the ratio OP/OP_{300} is:
+a 0.37
+b 0.61
+c 0.78
+d 0.50
+w e^{−50/100} = 0.607. || e^{−50/100} = 0.607.
+@N7.16|7.5|c
+q Un LED con T_1 = 150 K perde metà della potenza ottica (rispetto a 300 K) a circa: || An LED with T_1 = 150 K loses half of its optical power (relative to 300 K) at about:
+a 450 K
+b 350 K
+c 404 K
+d 600 K
+w ∆T = T_1 ln 2 = 150 · 0.693 = 104 K, cioè T = 404 K. || ∆T = T_1 ln 2 = 150 · 0.693 = 104 K, i.e. T = 404 K.
+@N7.17|7.5|a
+q I LED rossi AlGaInP hanno T_1 minore dei LED blu GaInN perché: || Red AlGaInP LEDs have a lower T_1 than blue GaInN LEDs because:
+a la loro ∆E_c è piccolissima (∼ 0.05 eV), quindi fuga termica e overflow sono facili || their ∆E_c is tiny (∼ 0.05 eV), so thermal escape and overflow are easy
+b hanno un’efficienza di estrazione maggiore || they have a higher extraction efficiency
+c il loro gap è più largo || their gap is wider
+d il loro B non dipende da T || their B does not depend on T
+w Le strutture a base di GaN hanno ∆E_c ∼ 0.5 eV: barriera alta, poca fuga e poco overflow. || GaN-based structures have ∆E_c ∼ 0.5 eV: a high barrier, little escape and little overflow.
+@N7.18|7.6.1|a
+q La mappa termica di un LED è dV/dT = −2.5 mV/K alla corrente di lavoro. Dopo l’autoriscaldamento la tensione diretta è scesa di 30 mV. L’aumento della temperatura di giunzione è: || The thermal map of an LED is dV/dT = −2.5 mV/K at the working current. After self-heating the forward voltage has dropped by 30 mV. The junction temperature rise is:
+a 12 K
+b 75 K
+c 30 K
+d 1.2 K
+w ∆T = ∆V/(dV/dT) = 30/2.5 = 12 K. || ∆T = ∆V/(dV/dT) = 30/2.5 = 12 K.
+@N7.19|7.6.1|c
+q Un LED dissipa P_J = P_{el} − P_{opt} = 0.65 W con R_{TH} = 25.7 K/W. La giunzione è più calda dell’ambiente di: || An LED dissipates P_J = P_{el} − P_{opt} = 0.65 W with R_{TH} = 25.7 K/W. The junction is hotter than the ambient by:
+a 39.5 K
+b 1.7 K
+c 16.7 K
+d 25.7 K
+w ∆T = R_{TH}P_J = 25.7 · 0.65 = 16.7 K. || ∆T = R_{TH}P_J = 25.7 · 0.65 = 16.7 K.
+@N7.20|7.1|a
+q L’efficienza di iniezione η_{inj} è: || The injection efficiency η_{inj} is:
+a il rapporto fra gli elettroni raccolti nella buca e quelli che vi entrano || the ratio between the electrons collected in the well and those entering the well
+b il rapporto fra fotoni emessi ed elettroni iniettati || the ratio between photons emitted and electrons injected
+c il rapporto fra fotoni estratti e fotoni generati || the ratio between photons extracted and photons generated
+d il rapporto P_{opt}/(V I) || the ratio P_{opt}/(V I)
+w È ridotta dalla fuga dei portatori e dall’overflow. || It is reduced by carrier escape and overflow.
+@N7.21|7.2|a
+q In un LED le uniche transizioni radiative permesse sono verticali nel diagramma E–k per: || In the LED, the only allowed radiative transitions are vertical in the E–k diagram because of:
+a la conservazione di energia e quantità di moto || conservation of energy and of momentum
+b il principio di esclusione di Pauli || the Pauli exclusion principle
+c la legge di Varshni || the Varshni law
+d la neutralità di carica || charge neutrality
+w Il fotone porta una quantità di moto trascurabile. || The photon carries negligible momentum.
+@N7.22|7.2|c
+q La densità congiunta degli stati di un semiconduttore a gap diretto varia come: || The joint density of states of a direct semiconductor varies as:
+a E − E_g
+b una costante || a constant
+c \r{E − E_g}
+d e^{−E/k_BT}
+w JDOS = \f{1}{2π^2} (\f{2m_r^∗}{ℏ^2})^{3/2} \r{E − E_g}. || JDOS = \f{1}{2π^2} (\f{2m_r^∗}{ℏ^2})^{3/2} \r{E − E_g}.
+@N7.23|7.2|b
+q L’occupazione degli stati ad alta energia che emettono nella coda dello spettro segue: || The occupation of the high-energy states that emit in the tail of the spectrum follows:
+a Fermi–Dirac con E_F a metà gap || Fermi–Dirac with E_F at midgap
+b la statistica di Maxwell–Boltzmann, f ∝ e^{−E/k_BT} || Maxwell–Boltzmann statistics, f ∝ e^{−E/k_BT}
+c la statistica di Bose–Einstein || Bose–Einstein statistics
+d una distribuzione uniforme || a uniform distribution
+w Lo spettro totale è I(E) ∝ \r{E − E_g} e^{−E/k_BT}. || The total spectrum is I(E) ∝ \r{E − E_g} e^{−E/k_BT}.
+@N7.24|7.2|d
+q Oltre alla modulazione lenta, i LED limitano la banda dei collegamenti in fibra perché: || The reason why LEDs limit the bandwidth of fibre links, besides their slow modulation, is that:
+a il loro spettro è una riga singola || their spectrum is a single line
+b emettono nell’ultravioletto || they emit in the ultraviolet
+c non hanno ricombinazione radiativa || they have no radiative recombination
+d il loro spettro è relativamente largo e la fibra ha dispersione cromatica || their spectrum is relatively wide and the fibre has chromatic dispersion
+w Lunghezze d’onda diverse viaggiano a velocità diverse nella fibra. || Different wavelengths travel at different speeds in the fibre.
+@N7.25|7.4|c
+q I quattro passi del processo ThinGaN sono, nell’ordine: || The four steps of the ThinGaN process are, in order:
+a rimozione del substrato, specchio, irruvidimento, wafer bonding || substrate removal, mirror, roughening, wafer bonding
+b drogaggio, specchio, attacco chimico, ricottura || doping, mirror, etching, annealing
+c contatto p ad alta riflettività (specchio), wafer bonding, rimozione del substrato (laser lift-off), irruvidimento della superficie || high-reflectivity p-contact (mirror), wafer bonding, substrate removal (laser lift-off), surface roughening
+d irruvidimento della superficie, bonding, specchio, lift-off || surface roughening, bonding, mirror, lift-off
+w Il costoso substrato di zaffiro può essere riciclato. || The costly sapphire substrate can be recycled.
+@N7.26|7.3|a
+q Quando la temperatura di un LED aumenta, il suo colore si sposta verso: || When the temperature of an LED increases, its colour changes towards:
+a lunghezze d’onda maggiori (red shift), perché E_g ed E_{pk} diminuiscono || longer wavelengths (red shift), because E_g and E_{pk} decrease
+b lunghezze d’onda minori (blue shift) || shorter wavelengths (blue shift)
+c nessun cambiamento, se la corrente è costante || no change, if the current is constant
+d l’infrarosso, solo per i LED blu || the infrared only for blue LEDs
+w Varshni: E_g(T) = E_g(0) − αT^2/(T + β). || Varshni: E_g(T) = E_g(0) − αT^2/(T + β).
+@N7.27|7.6|d
+q A corrente costante, quando la temperatura di giunzione sale, la tensione diretta del LED: || At constant current, when the junction temperature rises, the forward voltage of the LED:
+a aumenta di circa 1 V/K || increases by about 1 V/K
+b non cambia || does not change
+c aumenta di circa 2 mV/K || increases by about 2 mV/K
+d diminuisce, con pendenza fra circa −2 e −4 mV/K || decreases, with a slope of about −2 to −4 mV/K
+w È il principio della mappa termica e del LED usato come termometro. || This is the principle of the thermal map and of the LED used as a thermometer.
+@N7.28|7.1|b
+q L’efficienza wall-plug di un LED è η_{WPE} = P_{opt}/(V I) con: || The wall-plug efficiency of an LED is η_{WPE} = P_{opt}/(V I) with:
+a V = 0
+b V = V_{ON}
+c V = E_g in joule || V = E_g in joules
+d V uguale alla potenza ottica || V equal to the optical power
+w V I è la potenza elettrica iniettata, con V = V_{ON} ≃ E_g/q; P_{opt} è la potenza ottica emessa nello spazio libero. || V I is the injected electrical power, with V = V_{ON} ≃ E_g/q; P_{opt} is the optical power emitted into free space.
+@N7.29|7.1|b
+q La relazione fra l’efficienza quantica esterna e le altre è: || The relation between the external quantum efficiency and the others is:
+a η_{ext} = η_{int} + η_{extr}
+b η_{ext} = η_{int} η_{extr}, con η_{int} = η_{inj} η_{IQE} || η_{ext} = η_{int} η_{extr}, with η_{int} = η_{inj} η_{IQE}
+c η_{ext} = η_{extr}/η_{int}
+d η_{ext} = η_{WPE} hν
+w Ogni stadio lascia passare solo una frazione: le efficienze si moltiplicano, non si sommano. || Each stage lets only a fraction through: the efficiencies multiply, they do not add up.
+@N7.30|7.1|d
+q L’efficienza di estrazione di un LED è limitata soprattutto da: || The extraction efficiency of an LED is mainly limited by:
+a la ricombinazione Auger || the Auger recombination
+b il tempo di vita SRH || the SRH lifetime
+c lo spostamento di Varshni || the Varshni shift
+d riflessione totale interna e riassorbimento nel semiconduttore o nei contatti metallici || total internal reflection and re-absorption in the semiconductor or in the metal contacts
+w Auger e SRH riguardano η_{IQE}; qui il fotone esiste già ma resta intrappolato o viene riassorbito. || Auger and SRH concern η_{IQE}; here the photon already exists but it is trapped or re-absorbed.
+@N7.31|7.2|c
+q La larghezza spettrale di un LED è: || The spectral width of an LED is:
+a una riga singola, come quella di un laser || a single line, like that of a laser
+b più larga di tutto lo spettro visibile || wider than the whole visible spectrum
+c relativamente stretta rispetto a tutto il visibile, e più stretta della banda di un singolo colore percepito || relatively narrow compared with the whole visible spectrum, and narrower than the band of a single perceived colour
+d larga come lo spettro di un corpo nero || as wide as the spectrum of a blackbody
+w FWHM = 1.8 k_BT ≃ 47 meV a 300 K, cioè alcune decine di nm al massimo. || FWHM = 1.8 k_BT ≃ 47 meV at 300 K, i.e. some tens of nm at most.
+@N7.32|7.3|a
+q La dipendenza del gap dalla temperatura (Varshni) è dovuta a: || The temperature dependence of the bandgap (Varshni) is due to:
+a espansione reticolare e interazione elettrone–reticolo dipendenti dalla temperatura, che spostano la posizione relativa di CB e VB || the temperature-dependent lattice expansion and the temperature-dependent electron–lattice interaction, which shift the relative position of CB and VB
+b variazione del drogaggio con la temperatura || the change of the doping with temperature
+c riscaldamento Auger dei portatori || Auger heating of the carriers
+d variazione della velocità di ricombinazione superficiale || the change of the surface recombination velocity
+w E_g(T) = E_g(0) − αT^2/(T + β). || E_g(T) = E_g(0) − αT^2/(T + β).
+@N7.33|7.5|d
+q Una temperatura caratteristica T_1 più grande significa che, in un LED: || A larger characteristic temperature T_1 of an LED means that:
+a la potenza ottica è più sensibile alla temperatura || the optical power is more sensitive to temperature
+b il dispositivo ha un’efficienza maggiore a 300 K || the device has a higher efficiency at 300 K
+c la giunzione raggiunge una temperatura più alta || the junction reaches a higher temperature
+d la potenza ottica è meno sensibile alla temperatura (meglio) || the optical power is less sensitive to temperature (better)
+w OP = OP_{300} exp[−(T − 300)/T_1]: più grande è T_1, più piccolo è il calo. || OP = OP_{300} exp[−(T − 300)/T_1]: the larger T_1, the smaller the decay.
+@M1.9|7.3.2|c
+q Nel modello ABC il calo di efficienza ad alta corrente è dovuto a: || In the ABC model the efficiency drop at high current is due to:
+a il termine An || the term An
+b il termine Bn^2 || the term Bn^2
+c il termine Cn^3 || the term Cn^3
+d la diminuzione di B con il drogaggio || the decrease of B with doping
+w La ricombinazione Auger ∝ n^3 domina ad alta densità di portatori. || Auger recombination ∝ n^3 dominates at high carrier density.
+@M1.10|7.4|a
+q Un chip LED planare con n_s = 3.5 in aria emette in tutte le direzioni. L’efficienza di estrazione è circa: || A planar LED chip with n_s = 3.5 in air, emitting in all directions. The extraction efficiency is about:
+a 2 %
+b 7 %
+c 25 %
+d 50 %
+w η ≃ \f{1}{4}(1/n_s)^2 = 1/49 ≃ 2 %. || η ≃ \f{1}{4}(1/n_s)^2 = 1/49 ≃ 2 %.
+@M1.11|7.3|b
+q Un LED si scalda a corrente costante. La sua emissione: || An LED heats up at constant current. Its emission:
+a si sposta a energia maggiore e si restringe || shifts to higher energy and narrows
+b si sposta a energia minore (restringimento del gap) e si allarga, con intensità minore || shifts to lower energy (bandgap shrinkage) and broadens, with lower intensity
+c mantiene lo stesso picco e cala solo l’intensità || keeps the same peak and only the intensity decreases
+d si restringe perché B cresce con T || narrows because B grows with T
+w Varshni: E_g ↓; FWHM = 1.8 k_BT ↑; SRH, fuga e overflow riducono l’intensità. || Varshni: E_g ↓; FWHM = 1.8 k_BT ↑; SRH, escape and overflow reduce the intensity.
+@M1.13|7.1|b
+q Un LED ha η_{inj} = 0.9, η_{IQE} = 0.8 e η_{extr} = 0.2. La sua efficienza quantica esterna è circa: || An LED has η_{inj} = 0.9, η_{IQE} = 0.8 and η_{extr} = 0.2. Its external quantum efficiency is about:
+a 0.72
+b 0.14
+c 0.9
+d 0.014
+w η_{ext} = 0.9 · 0.8 · 0.2 = 0.144. (0.72 dimentica l’estrazione.) || η_{ext} = 0.9 · 0.8 · 0.2 = 0.144. (0.72 forgets the extraction.)
+@M1.14|7.4|d
+q L’angolo critico di riflessione totale interna all’interfaccia semiconduttore–aria (n_s = 3.5) è circa: || The critical angle of total internal reflection at the semiconductor–air interface (n_s = 3.5) is about:
+a 29°
+b 45°
+c 73°
+d 17°
+w α_c = arcsin(1/3.5) = 16.6°. || α_c = arcsin(1/3.5) = 16.6°.
+@M2.7|7.5|a
+q I LED rossi AlGaInP sono più sensibili alla temperatura di quelli blu GaInN perché: || Red AlGaInP LEDs are more sensitive to temperature than blue GaInN ones because:
+a la loro ∆E_c è piccola (∼ 0.05 eV), quindi fuga e overflow aumentano con T (T_1 basso) || their ∆E_c is small (∼ 0.05 eV), so escape and overflow increase with T (low T_1)
+b il loro coefficiente B cresce con T || their coefficient B grows with T
+c hanno un’efficienza di estrazione maggiore || they have a higher extraction efficiency
+d il loro T_1 è più alto || their T_1 is higher
+w Barriera di confinamento piccola → i portatori scappano facilmente quando T aumenta. Nel GaN la barriera è ∼ 0.5 eV. || Small confinement barrier → carriers escape easily when T increases. In GaN the barrier is ∼ 0.5 eV.
+@M2.9|7.6|b
+q Per misurare la temperatura di giunzione di un LED si usa: || To measure the junction temperature of an LED one uses:
+a una termocamera sulla superficie del chip || a thermal camera on the chip surface
+b la tensione diretta a corrente costante, calibrata con una mappa termica (da circa −2 a −4 mV/°C) || the forward voltage at constant current, calibrated on a thermal map (about −2 to −4 mV/°C)
+c solo la lunghezza d’onda di picco || only the peak wavelength
+d la corrente a tensione costante, che è indipendente da T || the current at constant voltage, which is independent of T
+w Metodo in due passi; la termocamera vede solo la superficie. || Two-step method; the thermal camera sees only the surface.
+@M2.10|7.2|c
+q Un LED emette a 300 K. Con k_BT ≃ 26 meV, la sua larghezza spettrale (FWHM) è circa: || An LED emits at 300 K. Using k_BT ≃ 26 meV, its spectral width (FWHM) is about:
+a 26 meV
+b 13 meV
+c 47 meV
+d 120 meV
+w FWHM = 1.8 k_BT = 1.8 · 26 ≃ 47 meV. || FWHM = 1.8 k_BT = 1.8 · 26 ≃ 47 meV.
+@M2.13|7.5|c
+q La potenza ottica di un LED segue OP = OP_{300} exp[−(T − 300)/T_1] con T_1 = 50 K. A 350 K la potenza rispetto a 300 K è: || The optical power of an LED follows OP = OP_{300} exp[−(T − 300)/T_1] with T_1 = 50 K. At 350 K the power relative to 300 K is:
+a 0.61
+b 0.5
+c 0.37
+d 0.14
+w e^{−50/50} = e^{−1} = 0.37. Un T_1 basso (AlGaInP rosso) significa alta sensibilità. || e^{−50/50} = e^{−1} = 0.37. A low T_1 (red AlGaInP) means high sensitivity.

@@ -8,7 +8,7 @@ for l in open('data/theory.txt'):
         k,p,a,b=l[1:].split('|'); cur=T[k]=dict(p=[int(x) for x in p.split(',')],ti=a,te=b,f=[],i=[],e=[])
     elif l: cur[{'=':'f','i':'i','e':'e'}[l[0]]].append(l[2:])
 O=[];o=None
-for f in ('data/open1.txt','data/open2.txt'):
+for f in ('data/open1.txt','data/open2.txt','data/open3.txt'):
     for l in open(f):
         l=l.rstrip('\n')
         if l.startswith('@'):
@@ -21,7 +21,7 @@ for f in ('data/open1.txt','data/open2.txt'):
         elif l: raise SystemExit(l)
 assert all(x['s'] in T for x in O)
 Q=json.load(open('data/mcq.json')); assert all(q['s'] in T for q in Q)
-order={k:i for i,k in enumerate(['H8','HM','N8','N9','N10','N11','N12','S1','S2','S3'])}
+order={k:i for i,k in enumerate(['N7','M1','M2','H8','HM','N8','N9','N10','N11','N12','S1','S2','S3'])}
 O.sort(key=lambda x:(int(x['s'].split('.')[0]),order[x['id'].split('.')[0]],int(x['id'].split('.')[1])))
 pg=json.load(open('build/pages.json'))
 D=dict(q=[dict(id=q['id'],s=q['s'],a=q['a'],it=q['it'],en=q['en']) for q in Q],t=T,o=O,p=pg['p'],a=pg['a'],sfx=json.load(open('build/sfx.json')),brand=json.loads(open('build/brand.json').read()))
@@ -33,9 +33,11 @@ for st in ('italic','normal'):
         F.append(('STIX Two Text','400',st,N+f'@fontsource/stix-two-text/files/stix-two-text-{sub}-400-{st}.woff2',ur))
 css=''.join(f"@font-face{{font-family:'{n}';font-weight:{w};font-style:{s};font-display:block;src:url(data:font/woff2;base64,{b(p)}) format('woff2');{'unicode-range:'+u+';' if u else ''}}}" for n,w,s,p,u in F)
 js=json.dumps(D,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
-import os; os.makedirs('dist',exist_ok=True)
 html=f'''<!DOCTYPE html>
-<html lang="it"><head><meta charset="utf-8"><title>SOGLIA</title><meta name="claude:search" content="Italian and English study app for a university optoelectronics midterm: multiple-choice quizzes by chapter, mock exams graded out of 30, open questions with step-by-step answers, theory cards with handbook pages, statistics and a study plan. Portrait phone and tablet layout, white and laser blue, with an emission line that narrows as you improve."><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name="theme-color" content="#000"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><style>{css}{open('src/app.css').read()}</style></head>
+<html lang="it" class="boot"><head><meta charset="utf-8"><title>OPTO</title><meta name="claude:search" content="Italian and English study app for a university optoelectronics midterm: multiple-choice quizzes by chapter, mock exams graded out of 30, open questions with step-by-step answers, theory cards with handbook pages, statistics and a study plan. Portrait phone and tablet layout, black or white with laser blue, with an emission line that narrows as you improve."><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name="theme-color" content="#000000"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="OPTO"><meta name="apple-mobile-web-app-status-bar-style" content="default"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png"><link rel="manifest" href="manifest.webmanifest"><meta name="mobile-web-app-capable" content="yes"><style>{css}{open('src/app.css').read()}</style></head>
 <body><div id="app"><div id="blob"></div></div><div id="rot"></div><script>window.__D={js}</script><script>{open('src/app.js').read()}</script></body></html>'''
+import os; os.makedirs('dist',exist_ok=True)
 open('dist/index.html','w').write(html); print(len(Q),len(O),len(T),round(len(html)/1e6,2),'MB')
-import shutil; shutil.copy('dist/index.html','ios/SOGLIA/index.html')
+import shutil,os
+for f in ('sw.js','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png'): shutil.copy('src/'+f,'dist/'+f)
+shutil.copy('dist/index.html','ios/OPTO/index.html')

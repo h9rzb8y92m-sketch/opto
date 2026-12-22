@@ -1,0 +1,86 @@
+@N7.34|7.4
+i Ricava l’efficienza di estrazione della luce di un LED planare con il cono di fuga, per una sorgente puntiforme in un semiconduttore di indice n_s circondato da aria. Valutala per n_s = 2,5 ed elenca i modi per migliorarla.
+e Derive the light extraction efficiency of a planar LED using the escape cone, for a point source in a semiconductor of refractive index n_s surrounded by air. Evaluate for n_s = 2.5 and list ways of improving it.
+- Snell: n_s sin α = sin β; riflessione totale per α > α_c. Escono solo i fotoni nel cono di semiangolo α_c. || Snell: n_s sin α = sin β; total internal reflection for α > α_c. Only photons inside the cone of half-angle α_c can leave.
+= α_c = arcsin(\f{1}{n_s})
+- Area della calotta su una sfera di raggio r, divisa per l’area totale 4πr^2 (caso migliore: nessuna perdita per riflessione). || Cap area on a sphere of radius r, divided by the total 4πr^2 (best case: no reflection losses).
+= ∫_0^{α_c} 2πr sin α · r dα = 2πr^2(1 − cos α_c)
+= η_{extr} = \f{1}{2}(1 − cos α_c) ≃ \f{1}{4}α_c^2 ≃ \f{1}{4} \f{1}{n_s^2}
+- n_s = 2,5: α_c = 23,6°, η ≃ 4 %. || n_s = 2.5: α_c = 23.6°, η ≃ 4 %.
+- Rimedi: cupola con 1 < n′ < n_s (ospita anche i fosfori), chip sagomato, film sottile (specchio, wafer bonding, laser lift-off, superficie ruvida). || Remedies: dome with 1 < n′ < n_s (also hosts phosphors), chip shaping, thin film (mirror, wafer bonding, laser lift-off, rough surface).
+@N7.35|7.6.1
+i Spiega il metodo in due passi per misurare la resistenza termica di un LED. Come si ottiene la temperatura di giunzione e come si estrae R_{TH}?
+e Explain the two-step method to measure the thermal resistance of an LED. How is the junction temperature obtained, and how is R_{TH} extracted?
+- La tensione diretta a corrente fissa dipende da T (E_g via Varshni, n_i, DOS): da −2 a −4 mV/K. || The forward voltage at fixed current depends on T (E_g through Varshni, n_i, DOS): −2 to −4 mV/K.
+- Passo 1, mappa termica: LED a temperature controllate, impulsi di corrente brevi (niente autoriscaldamento) → V_F(T). || Step 1, thermal map: LED at controlled temperatures, short current pulses (no self-heating) → V_F(T).
+- Passo 2: LED a temperatura ambiente, corrente costante fino a regime; la V finale si converte in T_j con la mappa. || Step 2: LED at ambient temperature, constant current until steady state; the final V is converted into T_j with the map.
+- Si ripete a più correnti e si traccia T_j − T_{amb} in funzione della potenza di calore. || Repeat at several currents and plot T_j − T_{amb} against the heat power.
+= P_J = VI − P_{opt}, ∆T = R_{TH}P_J
+- La pendenza della retta è R_{TH} (es. 25,7 K/W). Una termocamera vede solo la superficie: il LED è il termometro di se stesso. || The slope of the line is R_{TH} (e.g. 25.7 K/W). A thermal camera sees only the surface: the LED is its own thermometer.
+@N7.36|7.1
+i Un LED a 450 nm è pilotato a 20 mA e 3,0 V, con 24 mW ottici in uscita. Calcola η_{WPE} e η_{ext}, la potenza di calore e la larghezza spettrale in nm a 300 K. Spiega poi come entrano le efficienze di iniezione e di estrazione, se η_{IQE} = 0,8.
+e An LED at 450 nm is driven at 20 mA and 3.0 V, with 24 mW of optical output. Compute η_{WPE} and η_{ext}, the heat power, and the spectral width in nm at 300 K. Then explain how the injection efficiency and extraction efficiency enter, if η_{IQE} = 0.8.
+- P_{el} = 3,0 · 0,020 = 60 mW → η_{WPE} = 24/60 = 0,40. || P_{el} = 3.0 · 0.020 = 60 mW → η_{WPE} = 24/60 = 0.40.
+- hν = 1240/450 = 2,76 eV → η_{ext} = 0,024/(2,76 · 0,020) = 0,435. || hν = 1240/450 = 2.76 eV → η_{ext} = 0.024/(2.76 · 0.020) = 0.435.
+- Calore: P_J = 60 − 24 = 36 mW. || Heat: P_J = 60 − 24 = 36 mW.
+- FWHM = 1,8 k_BT = 46,5 meV → ∆λ = λ^2∆E/hc = 450^2 · 0,0465/1240 = 7,6 nm. || FWHM = 1.8 k_BT = 46.5 meV → ∆λ = λ^2∆E/hc = 450^2 · 0.0465/1240 = 7.6 nm.
+- η_{inj} η_{extr} = 0,435/0,8 = 0,54; per esempio η_{inj} = 0,9 ed η_{extr} = 0,60 (chip a film sottile). || η_{inj} η_{extr} = 0.435/0.8 = 0.54; for example η_{inj} = 0.9 and η_{extr} = 0.60 (thin-film chip).
+- η_{WPE}/η_{ext} = hν/(qV) = 0,92: la tensione è circa l’8–9 % sopra l’energia del fotone. || η_{WPE}/η_{ext} = hν/(qV) = 0.92: the voltage is about 8–9 % above the photon energy.
+@N7.37|7.3
+i Confronta come cambia lo spettro di un LED quando aumenta la corrente e quando aumenta la temperatura (posizione del picco, larghezza, intensità) e spiega le ragioni fisiche. Collega la risposta a un esempio misurato.
+e Compare how the emission spectrum of an LED changes when the current increases and when the temperature increases (peak position, width, intensity), and give the physical reasons. Relate your answer to a measured example.
+- Corrente ↑: band filling → contano stati a energia maggiore → FWHM ↑ e λ_{pk} ↓ (blue shift, in parte compensato da non parabolicità ed emissione stimolata). || Current ↑: band filling → higher-energy states contribute → FWHM ↑ and λ_{pk} ↓ (blue shift, partly compensated by non-parabolicity and stimulated emission).
+- L’intensità cresce: lineare se domina la radiativa, poi meno che lineare per il droop. || The intensity grows: linearly if radiative recombination dominates, then sub-linearly because of droop.
+- Temperatura ↑: E_g ↓ (Varshni) → E_{pk} ↓ → λ_{pk} ↑ (red shift); FWHM = 1,8 k_BT ↑; intensità ↓ (SRH, fuga, overflow). || Temperature ↑: E_g ↓ (Varshni) → E_{pk} ↓ → λ_{pk} ↑ (red shift); FWHM = 1.8 k_BT ↑; intensity ↓ (SRH, escape, overflow).
+= E_g(T) = E_g(0) − \f{αT^2}{T + β}, OP = OP_{300} e^{−(T − 300)/T_1}
+- In sintesi: la larghezza cresce in entrambi i casi, il picco si sposta in versi opposti. || In short: the width grows in both cases, the peak moves in opposite directions.
+- Esempio, dati LAB2: il LED verde va verso il blu con la corrente a T costante; con la temperatura va verso il rosso e perde intensità. Da lì si ricavano α, β e T_1. || Example, LAB2 data: the green LED blue-shifts with current at constant T; with temperature it red-shifts and loses intensity. From there one obtains α, β and T_1.
+@N7.38|7.2
+i Ricava la forma dello spettro di emissione di un LED e trova la posizione del picco e la larghezza.
+e Derive the shape of the LED emission spectrum and find the position of its peak and its width.
+- Bande paraboliche, transizioni verticali (energia e quantità di moto). || Parabolic bands, vertical transitions (energy and momentum).
+= E = E_g + \f{ℏ^2k^2}{2m_r^∗}, JDOS ∝ \r{E − E_g}
+- Gli stati ad alta energia si occupano secondo Maxwell–Boltzmann, f ∝ e^{−E/k_BT}. || High-energy states are occupied according to Maxwell–Boltzmann, f ∝ e^{−E/k_BT}.
+= I(E) ∝ \r{E − E_g} e^{−E/k_BT}
+- Si impone dI/dE = 0. || Set dI/dE = 0.
+= \f{1}{2(E − E_g)} = \f{1}{k_BT} ⇒ E_{pk} = E_g + \f{k_BT}{2}
+- FWHM ≃ 1,8 k_BT (≃ 47 meV a 300 K). Con T cresce la larghezza; E_g cala di più di k_BT/2, quindi nel complesso il picco va a energia minore. || FWHM ≃ 1.8 k_BT (≃ 47 meV at 300 K). The width grows with T; E_g decreases more than k_BT/2 grows, so overall the peak moves to lower energy.
+@N7.39|7.3.1
+i Ricava la caratteristica luce–corrente (L–I) di un LED nei due limiti di ricombinazione dominata da SRH e dalla radiativa.
+e Derive the light–current (L–I) characteristic of an LED, in the two limits of SRH-dominated and radiative-dominated recombination.
+- Continuità a regime, alta iniezione n ≃ p, A′ = v_{th}σ_n. || Steady-state continuity, high injection n ≃ p, A′ = v_{th}σ_n.
+= \f{J}{qd} = Bn^2 + A′N_Tn, L ∝ Bn^2
+- Domina la radiativa: Bn^2 ≃ J/qd → L ∝ J (un fotone per elettrone). || Radiative dominant: Bn^2 ≃ J/qd → L ∝ J (one photon per electron).
+- Domina la SRH: n ∝ J → L ∝ Bn^2 ∝ J^2. || SRH dominant: n ∝ J → L ∝ Bn^2 ∝ J^2.
+- Fisica: a bassa corrente pochi portatori trovano facilmente una trappola (L ∼ I^2); poi le trappole saturano (L ∼ I); ad alta corrente Cn^3 porta al droop. || Physics: at low current the few carriers easily find a trap (L ∼ I^2); then the traps saturate (L ∼ I); at high current Cn^3 leads to droop.
+@N7.40|7.1
+i Definisci le efficienze di un LED (iniezione, quantica interna, estrazione, quantica esterna, wall-plug), mostra come si combinano e di’ che cosa limita ciascuna.
+e Define the efficiencies of an LED (injection, internal quantum, extraction, external quantum, wall-plug), show how they combine and say what limits each of them.
+- Iniezione: frazione degli elettroni raccolti nella buca. Limiti: fuga e overflow. || Injection: fraction of the electrons collected in the well. Limits: escape and overflow.
+= η_{inj} = \f{I_{inj}}{I_{ent}}
+- Quantica interna: fotoni per elettrone iniettato. Limiti: SRH, Auger, superficie. || Internal quantum: photons per injected electron. Limits: SRH, Auger, surface.
+= η_{IQE} = \f{P_{INT}/hν}{I/q}
+- Estrazione: fotoni usciti su generati. Limiti: riassorbimento (semiconduttore, contatti) e riflessione totale interna. || Extraction: photons out over generated. Limits: re-absorption (semiconductor, contacts) and total internal reflection.
+= η_{extr} = \f{P_{OPT}/hν}{P_{INT}/hν}
+- Esterna e wall-plug, con V = V_{ON} ≃ E_g/q. || External and wall-plug, with V = V_{ON} ≃ E_g/q.
+= η_{ext} = \f{P_{OPT}/hν}{I/q} = η_{inj} η_{IQE} η_{extr}
+= η_{WPE} = \f{P_{OPT}}{V I} = η_{ext} \f{hν}{qV}
+@M1.18|7.3.2
+i Scrivi il modello ABC di un LED, ricava η_{IQE}(n), trova la densità di portatori al picco di efficienza e il valore di picco. Valutali per A = 10^6 s^{−1}, B = 10^{−11} cm^3/s, C = 10^{−30} cm^6/s e spiega il droop.
+e Write the ABC model of an LED, derive η_{IQE}(n), find the carrier density at the efficiency peak and the peak value. Evaluate them for A = 10^6 s^{−1}, B = 10^{−11} cm^3/s, C = 10^{−30} cm^6/s and explain the droop.
+- Regime stazionario (qui V è il volume della regione attiva). || Steady state (here V is the volume of the active region).
+= \f{η_{inj}I}{qV} = An + Bn^2 + Cn^3
+= η_{IQE} = \f{Bn^2}{An + Bn^2 + Cn^3} = \f{Bn}{A + Bn + Cn^2}
+- Derivata nulla: B(A − Cn^2) = 0. || Zero derivative: B(A − Cn^2) = 0.
+= n_{pk} = \r{\f{A}{C}}, η_{pk} = \f{B}{B + 2\r{AC}}
+- Numeri: n_{pk} = 10^{18} cm^{−3}, \r{AC} = 10^{−12} → η_{pk} = 10/12 ≃ 83 %. || Numbers: n_{pk} = 10^{18} cm^{−3}, \r{AC} = 10^{−12} → η_{pk} = 10/12 ≃ 83 %.
+- n bassa: domina la SRH. n alta: Auger Cn^3 prevale e l’efficienza cala (droop). || Low n: SRH dominates. High n: Auger Cn^3 takes over and the efficiency falls (droop).
+@M2.17|7.2
+i Ricava la forma dello spettro di emissione di un LED. Trova la posizione del picco e la larghezza a metà altezza, e di’ come cambiano con la temperatura e con la corrente.
+e Derive the shape of the LED emission spectrum. Find the position of the peak and the full width at half maximum, and say how they change with temperature and with current.
+- Transizioni verticali → JDOS ∝ \r{E − E_g}; portatori ad alta energia → Boltzmann. || Vertical transitions → JDOS ∝ \r{E − E_g}; high-energy carriers → Boltzmann.
+= I(E) ∝ \r{E − E_g} e^{−E/k_BT}
+- dI/dE = 0 dà il picco. || dI/dE = 0 gives the peak.
+= E_{pk} = E_g + \f{k_BT}{2}, FWHM ≃ 1.8 k_BT
+- Temperatura ↑: E_g ↓ (Varshni) → red shift; FWHM ↑; intensità ↓ (SRH, fuga, overflow). || Temperature ↑: E_g ↓ (Varshni) → red shift; FWHM ↑; intensity ↓ (SRH, escape, overflow).
+- Corrente ↑: band filling → FWHM ↑ e λ_{pk} ↓ (blue shift). || Current ↑: band filling → FWHM ↑ and λ_{pk} ↓ (blue shift).

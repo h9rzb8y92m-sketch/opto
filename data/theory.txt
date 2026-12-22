@@ -1,3 +1,67 @@
+@7.1|41|Efficienze del LED|LED efficiencies
+= η_{ext} = η_{inj} η_{IQE} η_{extr}, η_{WPE} = \f{P_{OPT}}{V I}
+= η_{ext} = \f{P_{OPT}/hν}{I/q}
+i η_{inj}: elettroni raccolti nella buca / entrati. La riducono fuga e overflow.
+i η_{IQE}: fotoni generati / elettroni iniettati. La riducono SRH, Auger, superficie.
+i η_{extr}: fotoni usciti / generati. La riducono riflessione totale interna e riassorbimento.
+e η_{inj}: electrons collected in the well / entering. Reduced by escape and overflow.
+e η_{IQE}: photons generated / electrons injected. Reduced by SRH, Auger, surface.
+e η_{extr}: photons out / generated. Reduced by total internal reflection and re-absorption.
+@7.2|41,42|Spettro di emissione|Emission spectrum
+= I(E) ∝ \r{E − E_g} e^{−E/k_BT}
+= E_{pk} = E_g + \f{k_BT}{2}, FWHM = 1.8 k_BT
+i Solo transizioni verticali: si conservano energia e quantità di moto.
+i JDOS che cresce × coda di Boltzmann che cala → campana asimmetrica. A 300 K ≃ 47 meV.
+i τ spontaneo 1–100 ns → modulazione ∼ 1 Gb/s; spettro largo + dispersione della fibra → per le comunicazioni meglio il laser.
+e Only vertical transitions: energy and momentum are conserved.
+e Rising JDOS × falling Boltzmann tail → asymmetric bell. At 300 K ≃ 47 meV.
+e Spontaneous τ 1–100 ns → modulation ∼ 1 Gb/s; broad spectrum + fibre dispersion → a laser is better for communications.
+@7.3|43|Effetto di corrente e temperatura|Effect of current and temperature
+= E_g(T) = E_g(0) − \f{αT^2}{T + β}
+i Corrente ↑ (band filling): FWHM ↑, E_{pk} ↑, λ_{pk} ↓ → blue shift.
+i Temperatura ↑ (Varshni): E_g ↓, λ_{pk} ↑ → red shift; FWHM ↑, intensità ↓.
+i Occhio: a pagina 43 la dispensa scrive “energie minori” per la corrente, ma la sua formula (λ_{pk} ↓) dice energie maggiori.
+e Current ↑ (band filling): FWHM ↑, E_{pk} ↑, λ_{pk} ↓ → blue shift.
+e Temperature ↑ (Varshni): E_g ↓, λ_{pk} ↑ → red shift; FWHM ↑, intensity ↓.
+e Careful: on page 43 the handbook writes “lower energies” for the current, but its own formula (λ_{pk} ↓) means higher energies.
+@7.3.1|43,44|Curva L–I|L–I curve
+= \f{J}{qd} = Bn^2 + A′N_Tn, L ∝ Bn^2
+i Bassa corrente: domina la SRH, n ∝ J → L ∝ I^2.
+i Poi le trappole saturano e domina la radiativa → L ∝ I.
+e Low current: SRH dominates, n ∝ J → L ∝ I^2.
+e Then the traps saturate and radiative recombination dominates → L ∝ I.
+@7.3.2|44,45|Modello ABC e droop|ABC model and droop
+= η_{IQE} = \f{Bn^2}{An + Bn^2 + Cn^3}
+= n_{pk} = \r{A/C}, η_{pk} = \f{B}{B + 2\r{AC}}
+i An = SRH, Bn^2 = radiativa, Cn^3 = Auger.
+i n bassa → SRH; n alta → Auger → l’efficienza cala (droop).
+e An = SRH, Bn^2 = radiative, Cn^3 = Auger.
+e Low n → SRH; high n → Auger → the efficiency falls (droop).
+@7.4|45,46|Cono di fuga|Escape cone
+= α_c = arcsin(\f{n_{air}}{n_s}), η_{extr} = \f{1}{2}(1 − cos α_c) ≃ \f{1}{4} \f{n_{air}^2}{n_s^2}
+i n_s = 2,5 → 24° e 4 %. n_s = 3,5 → 17° e 2 %.
+i Rimedi: cupola con n intermedio, chip sagomato, film sottile.
+i ThinGaN: specchio p → wafer bonding → laser lift-off → superficie ruvida.
+e n_s = 2.5 → 24° and 4 %. n_s = 3.5 → 17° and 2 %.
+e Remedies: dome with intermediate n, shaped chip, thin film.
+e ThinGaN: p mirror → wafer bonding → laser lift-off → rough surface.
+@7.5|46,47|Potenza ottica e temperatura|Optical power and temperature
+= OP = OP_{300} e^{−(T − 300)/T_1}
+i T_1 alto = poco sensibile = meglio. Metà potenza a ∆T = T_1 ln 2.
+i Rosso (AlGaInP): ∆E_c ∼ 0,05 eV → fuga e overflow → T_1 basso. Blu e verde (GaInN): barriera ∼ 0,5 eV → T_1 alto.
+e High T_1 = less sensitive = better. Half power at ∆T = T_1 ln 2.
+e Red (AlGaInP): ∆E_c ∼ 0.05 eV → escape and overflow → low T_1. Blue and green (GaInN): barrier ∼ 0.5 eV → high T_1.
+@7.6|47|Temperatura di giunzione|Junction temperature
+i La termocamera vede solo la superficie: si usa la tensione diretta a corrente fissa, che dipende da T.
+e The thermal camera sees only the surface: use the forward voltage at fixed current, which depends on T.
+@7.6.1|47,48,49|Resistenza termica|Thermal resistance
+= ∆T = R_{TH} P_J, P_J = VI − P_{opt}
+i Passo 1: mappa termica V(T) con impulsi brevi, da −2 a −4 mV/°C.
+i Passo 2: corrente costante fino a regime, V finale → T_j.
+i Retta di T_j in funzione di P_J: la pendenza è R_{TH}. Il LED fa da termometro.
+e Step 1: thermal map V(T) with short pulses, −2 to −4 mV/°C.
+e Step 2: constant current until steady state, final V → T_j.
+e Straight line of T_j against P_J: the slope is R_{TH}. The LED acts as a thermometer.
 @8.1|51|Visione umana|Human vision
 i Coni: centro della retina, colori, 3 tipi. Bastoncelli: periferia, più numerosi e sensibili, niente colore.
 i Fotopico (> 10 cd/m^2, coni, picco 555 nm) → mesopico → scotopico (< 0,1 cd/m^2, bastoncelli, picco ∼ 507 nm).

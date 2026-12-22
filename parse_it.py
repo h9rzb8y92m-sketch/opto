@@ -45,6 +45,14 @@ for k,e in en.items():
             assert l in t or 'rest' in t,(k,l); o.append(num(e['o'][i]))
             if eng.search(o[-1]): print('ENGLISH in IT',k,l,o[-1])
     Q.append(dict(id=k,s=e['s'],a=e['a'],en=[e['q'],e['o'],e['w']],it=[t['q'],o,t['w']]))
+for b in re.split(r'(?m)^@',open('data/ch7.txt').read())[1:]:
+    L=b.strip('\n').split('\n'); k,sec,a=L[0].split('|'); d={}
+    for l in L[1:]:
+        if l.strip(): d[l[0]]=[x.strip() for x in l[2:].split(' || ')]
+    assert set(d)==set('qabcdw') and all(len(x)<3 for x in d.values()),k
+    assert all(len(d[x])==2 for x in 'qw'),k
+    g=lambda x,i:num(d[x][0]) if i==0 else d[x][-1]
+    Q.append(dict(id=k,s=sec,a='abcd'.index(a),en=[g('q',1),[g(x,1) for x in 'abcd'],g('w',1)],it=[g('q',0),[g(x,0) for x in 'abcd'],g('w',0)]))
 json.dump(Q,open('data/mcq.json','w'),ensure_ascii=False,indent=0)
 print(len(Q)); 
 from collections import Counter; print(sorted(Counter(q['s'] for q in Q).items(),key=lambda x:[int(y) for y in x[0].split('.')]))
