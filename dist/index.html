@@ -27,7 +27,7 @@ h2{font:700 1.18rem/1.2 Gabarito,sans-serif;letter-spacing:-.005em}
 .p{transition:transform .09s ease-out} .p.dn{transform:scale(.955)}
 /* home */
 .word{font:800 1.5rem/1 Gabarito,sans-serif;letter-spacing:.01em}
-.days{margin-left:auto;text-align:right;font-size:.86rem;line-height:1.25;color:var(--mut)} .days b{color:var(--ink);font-weight:700}
+.days{margin:-.5rem -.6rem -.5rem auto;padding:.5rem .6rem;min-height:2.75rem;border-radius:1rem;text-align:right;font-size:.86rem;line-height:1.25;color:var(--mut)} .days b{color:var(--ink);font-weight:700}
 .curve{display:block;width:calc(100% + 2.7rem);margin:0 -1.35rem;height:34vh;height:34dvh;min-height:11rem;max-height:24rem;touch-action:pan-y}
 .ready{display:flex;align-items:flex-end;gap:1rem;margin-top:.5rem}
 .ready .big{font:800 3.6rem/.85 Gabarito,sans-serif;letter-spacing:-.03em} .ready .big small{font-size:1.5rem;letter-spacing:0}
@@ -86,7 +86,7 @@ input[type=date]{background:var(--sf2);border-radius:1.2rem;padding:.65rem 1rem;
 textarea{width:100%;height:6rem;border-radius:1.2rem;border:0;background:var(--sf2);color:var(--ink);font:500 .85rem/1.4 ui-monospace,monospace;padding:.8rem 1rem;resize:none;-webkit-user-select:text;user-select:text}
 /* statistiche */
 .chr{display:grid;grid-template-columns:1.9rem 1fr 3rem;gap:.7rem;align-items:center;padding:.6rem 0} .chr>b{font:800 1.25rem/1 Gabarito,sans-serif;color:var(--blueT)} .chr .bar{margin-top:.38rem;height:.55rem} .chr .v{text-align:right;font-weight:600}
-.trend{width:100%;height:9.5rem;display:block} .plan{display:grid;gap:0} .plan div{display:grid;grid-template-columns:6.2rem 1fr;gap:.8rem;padding:.8rem 0;border-bottom:1.5px solid var(--line);line-height:1.42} .plan div:last-child{border:0} .plan b{font-weight:650;font-weight:600}
+.trend{width:100%;height:9.5rem;display:block} .plan{display:grid;gap:0} .plan div{display:grid;grid-template-columns:6.7rem 1fr;gap:.8rem;padding:.8rem 0;border-bottom:1.5px solid var(--line);line-height:1.42} .plan div:last-child{border:0} .plan b{font-weight:650;font-weight:600}
 /* matematica */
 .m{font-family:"STIX Two Text",serif;font-style:italic;font-size:1.05em} .m.u{font-style:normal} sub,sup{font-family:"STIX Two Text",serif;font-size:.72em;line-height:0} .ss{display:inline-flex;flex-direction:column;vertical-align:middle;font-size:.72em;line-height:1.02;font-family:"STIX Two Text",serif} .ss sub,.ss sup{font-size:1em;line-height:1.02;vertical-align:baseline;position:static}
 .fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.24;font-size:.88em;margin:0 .14em} .fr>span:first-child{border-bottom:1.4px solid currentColor;padding:0 .22em .1em} .fr>span:last-child{padding:.1em .22em 0} .rt{border-top:1.4px solid currentColor;padding:0 .1em;margin-left:-.05em}
@@ -377,7 +377,7 @@ function home(dir=-1){closeSheet(true);const x=t(),r=ready(),p=plan(),k=QM.filte
  const left=Math.max(0,p.q-p.doneT),oleft=Math.max(0,p.o-p.opT);let td;
  if(S.cur&&S.cur.i<S.cur.ids.length)td=['resume',x.resume,x.resumeS(S.cur.i+1,S.cur.ids.length)];else if(p.simDay&&!S.sess.some(z=>z.sim&&dk(z.t)===dk()))td=['simrnd',x.goSim,x.goSimS];else if(left<=0&&oleft>0)td=['open',x.goO,x.goOS(oleft,p.min(0,oleft))];else if(left<=0)td=['today',x.goDone,x.goDoneS];else td=['today',x.go,x.goS(left,oleft,p.min(left,oleft))];
  const a=avgG();
- show(`<header class="top"><div><div class="word">OPTO</div></div><div class="days">${x.daysTo(p.dl)}</div></header><div class="scroll" style="padding-top:0"><canvas class="curve nost" aria-hidden="true"></canvas><div class="ready"><div class="big num">${pc}<small>%</small></div><p>${!any?x.start0:pc>=99?x.full:r>=.6?x.above:x.below}</p></div>
+ show(`<header class="top"><div><div class="word">OPTO</div></div><button class="days p" data-a="plan">${x.daysTo(p.dl)}</button></header><div class="scroll" style="padding-top:0"><canvas class="curve nost" aria-hidden="true"></canvas><div class="ready"><div class="big num">${pc}<small>%</small></div><p>${!any?x.start0:pc>=99?x.full:r>=.6?x.above:x.below}</p></div>
  <button class="today p" data-a="${td[0]}"><div class="t"><b>${td[1]}</b><span class="num">${td[2]}</span></div><i>${IC.play}</i></button>
  <nav class="menu">${[['quiz',x.quiz,x.sure(k,QM.length)],['open',x.open,x.known(ok,OM.length)],['stats',x.stats,a==null?x.none:x.avg(a)],['extra',x.extra,x.sure(QX.filter(q=>sure(q.id)).length,QX.length)],['set',x.set,S.sy&&S.sy.err&&S.sy.err!=='net'?x.syStop:lg()==='it'?'Italiano':'English']].map(m=>`<button class="row p" data-a="${m[0]}"><span class="n">${m[1]}</span><span class="r num">${m[2]}</span></button>`).join('')}</nav></div>`,{dir,name:'home',after:n=>{curve($('.curve',n),r,{from:lastR,delay:180});lastR=r}})}
 let qs={tab:0,ch:0,n:10,w:0},xq={tab:0,ch:0,n:10,w:0};
@@ -448,12 +448,12 @@ const weakH=(ws,ex)=>`<div class="sec"><h2>${t().weak}</h2>${ws.length?ws.map(w=
 const byH=chs=>`<div class="sec"><h2>${t().byC}</h2>${chs.map(c=>{const r=chReady(c);return`<div class="chr"><b>${c}</b><div><span class="sm">${CN[lg()][c]}</span><div class="bar"><i data-w="${r}"></i></div></div><span class="v num">${Math.round(r*100)}%</span></div>`}).join('')}</div>`;
 const trendH=ss=>`<div class="sec"><h2>${t().trend}</h2>${ss.length?trSvg(ss):`<p class="mut">${t().trendN}</p>`}</div>`;
 const dash=n=>{const l=$('polyline',n);if(l&&l.getTotalLength){const k=l.getTotalLength();l.style.strokeDasharray=k;an(l,[{strokeDashoffset:k},{strokeDashoffset:0}],{duration:900,easing:'cubic-bezier(.4,0,.2,1)',delay:250}).finished.then(()=>l.style.strokeDasharray='').catch(()=>{})}};
-function statsS(dir=1){const x=t(),e=estimate(),p=plan(),ws=weakTopics().slice(0,6),ss=S.sess.filter(z=>z.g!=null&&!z.x).slice(-14),tot=Object.values(S.day),ans=tot.reduce((a,d)=>a+d.n,0),sec=tot.reduce((a,d)=>a+d.s,0);let st=0;for(let d=mid(now());;d=mid(d.getTime()-DAY/2)){const y=S.day[dk(d)];if(y&&(y.n||y.o))st++;else if(dk(d)!==dk())break;if(st>400)break}
- const D0=n=>{const d=new Date();d.setDate(d.getDate()+n);return x.day(d)};
+function statsS(dir=1,to){const x=t(),e=estimate(),p=plan(),ws=weakTopics().slice(0,6),ss=S.sess.filter(z=>z.g!=null&&!z.x).slice(-14),tot=Object.values(S.day),ans=tot.reduce((a,d)=>a+d.n,0),sec=tot.reduce((a,d)=>a+d.s,0);let st=0;for(let d=mid(now());;d=mid(d.getTime()-DAY/2)){const y=S.day[dk(d)];if(y&&(y.n||y.o))st++;else if(dk(d)!==dk())break;if(st>400)break}
+ const D0=n=>{const d=new Date();d.setDate(d.getDate()+n);return x.day(d).replace(/ /g,'\u00a0')};
  const pl=p.dl<0?`<p class="mut">${x.pPast}</p>`:`<div class="plan num">${p.dl>p.last?`<div><b>${x.today}${p.dl-p.last>1?' – '+D0(p.dl-p.last-1):''}</b><span>${x.p1(p.q,p.o,p.min(p.q,p.o))}</span></div>`:''}${p.last&&p.dl?`<div><b>${p.dl<=p.last?x.today:D0(p.dl-p.last)}${p.dl>1&&p.last>1?' – '+D0(p.dl-1):''}</b><span>${p.dl<=p.last&&p.work>40?x.p2o:x.p2}</span></div>`:''}<div><b>${p.dl?D0(p.dl):x.today}</b><span>${x.p3}</span></div></div>`;
  show(top(x.stats)+`<div class="scroll">${triS([[ans,x.ans],[mins(sec),x.mins],[st,x.streak(st)]])}
  <div class="sec"><h2>${x.est}</h2><div class="ready">${e==null?'':`<div class="big num">${e}<small>/30</small></div>`}<p>${e==null?x.estN:x.estS}</p></div></div>
- <div class="sec"><h2>${x.plan}</h2>${pl}</div>${weakH(ws,0)}${byH(CH)}${trendH(ss)}</div>`,{dir,name:'stats',after:dash})}
+ <div class="sec" data-plan><h2>${x.plan}</h2>${pl}</div>${weakH(ws,0)}${byH(CH)}${trendH(ss)}</div>`,{dir,name:'stats',after:n=>{dash(n);if(to){const c=$('.scroll',n);c.scrollTop=$('[data-plan]',n).offsetTop-c.offsetTop-12}}})}
 /* ---------- impostazioni ---------- */
 function setS(dir=1){const x=t(),s=S.set,sl=(k,l)=>`<div class="setr"><div class="l"><span>${l}</span><span class="mut num" data-v="${k}">${Math.round(s[k]*100)}</span></div><div class="sl" data-sl="${k}" role="slider" tabindex="0" aria-label="${l}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${Math.round(s[k]*100)}"><i style="transform:${TX(s[k])}"></i></div></div>`;
  const y=dir===0?$('.scroll').scrollTop:0;show(top(x.set)+`<div class="scroll"><div class="setr"><div class="l">${x.lang}</div>${segH('lang',['Italiano','English'],s.lang==='it'?0:1)}</div>${sl('v1',x.vol1)}${sl('v2',x.vol2)}<div class="setr"><div class="l">${x.theme}</div>${segH('theme',[x.auto,x.light,x.dark],['auto','light','dark'].indexOf(s.theme))}</div>
@@ -479,7 +479,7 @@ function syS(fresh2){const x=t(),bad=syBad();if(!S.sy||bad)sheet(`<div class="in
 const nv=f=>{A.ev('tap');hap('light');f()};
 const b64=o=>btoa(unescape(encodeURIComponent(JSON.stringify(o)))),unb=c=>JSON.parse(decodeURIComponent(escape(atob(c.trim()))));
 const pack=()=>b64(doc());
-const act={home:()=>{A.ev('back');home(-1)},quiz:()=>nv(()=>quizS()),extra:()=>{const b=route==='opend'||route==='report';A.ev(b?'back':'tap');hap('light');extraS(b?-1:1)},open:()=>{const b=route==='opend';A.ev(b?'back':'tap');openS(b?-1:1)},stats:()=>nv(()=>statsS()),set:()=>nv(()=>setS()),
+const act={home:()=>{A.ev('back');home(-1)},quiz:()=>nv(()=>quizS()),extra:()=>{const b=route==='opend'||route==='report';A.ev(b?'back':'tap');hap('light');extraS(b?-1:1)},open:()=>{const b=route==='opend';A.ev(b?'back':'tap');openS(b?-1:1)},stats:()=>nv(()=>statsS()),plan:()=>nv(()=>statsS(1,true)),set:()=>nv(()=>setS()),
  today:b=>{const p=plan(),n=Math.max(0,p.q-p.doneT)||10;begin(todayList(Math.min(n,40)),{},b)},simrnd:b=>act.sim(b,0,'rnd'),resume:b=>{A.ev('go');blob(b,'',()=>quest(0))},
  seg:(b,e,id,i)=>{i=+i;if(b.classList.contains('on'))return;A.ev('tog');hap('light');$$('button',b.parentNode).forEach(z=>z.classList.toggle('on',z===b));segP(cur,true);if(id==='tab'){qs.tab=i;quizS(0)}else if(id==='xt'){xq.tab=i;extraS(0)}else if(id==='w'){qz().w=i;dockUp()}else if(id==='n'){qz().n=[10,20,999][i];dockUp()}else if(id==='of'){of=i?CH[i-1]:0;openS(0)}else if(id==='lang'){S.set.lang=i?'en':'it';save();theme();setS(0)}else if(id==='theme'){S.set.theme=['auto','light','dark'][i];save();theme()}},
  ch:(b,e,c)=>{qz().ch=+c;A.ev('pick');hap('light');$$('.pick').forEach(p=>p.classList.toggle('on',p===b));dockUp()},
